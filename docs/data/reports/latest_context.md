@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T08:52:26.277933+00:00`
-- Market context score: `59.88`
-- News risk score: `26.57`
-- Macro risk score: `29.14`
-- Risk-on score: `44.29`
-- Articles: `8`
+- Generated: `2026-11-29T09:07:27.067479+00:00`
+- Market context score: `63.52`
+- News risk score: `23.0`
+- Macro risk score: `22.0`
+- Risk-on score: `46.67`
+- Articles: `7`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T08:45:00+00:00`
+- Day/swing latest: `2026-11-29T09:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
@@ -34,4 +34,3 @@
 - [macro] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty (BBC News)
 - [macro] Watch: Flight aborts landing at LAX due to earthquake (BBC News)
 - [macro] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war (BBC News)
-- [macro] Costa Rica bars UN Special Rapporteur from entering country for award (BBC News)
