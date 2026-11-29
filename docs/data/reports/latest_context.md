@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T06:52:22.514889+00:00`
-- Market context score: `21.6`
-- News risk score: `73.45`
-- Macro risk score: `32.27`
-- Risk-on score: `0`
-- Articles: `8`
+- Generated: `2026-11-29T07:07:24.857467+00:00`
+- Market context score: `59.88`
+- News risk score: `26.57`
+- Macro risk score: `29.14`
+- Risk-on score: `44.29`
+- Articles: `7`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,10 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T06:45:00+00:00`
+- Day/swing latest: `2026-11-29T07:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `1`
 - macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
@@ -34,4 +33,3 @@
 - [macro] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war (BBC News)
 - [macro] Costa Rica bars UN Special Rapporteur from entering country for award (BBC News)
 - [macro] Macy's Thanksgiving Day Parade returns for 100th year after historic postponement (BBC News)
-- [crypto] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
