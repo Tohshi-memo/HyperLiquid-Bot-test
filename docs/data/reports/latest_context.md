@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T23:07:25.422116+00:00`
-- Market context score: `60.42`
-- News risk score: `28.18`
+- Generated: `2026-11-29T23:22:26.457815+00:00`
+- Market context score: `60.97`
+- News risk score: `27.38`
 - Macro risk score: `19.5`
-- Risk-on score: `43.21`
-- Articles: `15`
+- Risk-on score: `43.75`
+- Articles: `16`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T23:00:00+00:00`
+- Day/swing latest: `2026-11-29T23:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- crypto: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 - macro: articles `6`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest (Cointelegraph.com News)
 - [crypto] Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Prediction market court moves will take some time: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Houthis say they targeted Saudi gas facilities and port of Jeddah (BBC News)
@@ -37,4 +38,3 @@
 - [macro] About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say (BBC News)
 - [macro] Israeli leadership rivals discuss differences but no more talks planned, reports say (BBC News)
 - [macro] Why solo dining is a rising self-care trend (BBC News)
-- [commodity] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports (Energy)
