@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T04:07:25.574106+00:00`
-- Market context score: `21.64`
-- News risk score: `73.36`
-- Macro risk score: `32.27`
+- Generated: `2026-11-29T04:22:26.878116+00:00`
+- Market context score: `20.83`
+- News risk score: `74.5`
+- Macro risk score: `34.5`
 - Risk-on score: `0`
-- Articles: `11`
+- Articles: `10`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T04:00:00+00:00`
+- Day/swing latest: `2026-11-29T04:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `1`
-- macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
+- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [macro] Israeli leadership rivals to hold critical talks to break election deadlock (BBC News)
 - [macro] Google halts 'illegal construction' of Belgian AI data centre (BBC News)
 - [macro] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty (BBC News)
 - [macro] Watch: Flight aborts landing at LAX due to earthquake (BBC News)
-- [macro] Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first (BBC News)
 - [macro] 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war (BBC News)
 - [macro] Costa Rica bars UN Special Rapporteur from entering country for award (BBC News)
 - [macro] Macy's Thanksgiving Day Parade returns for 100th year after historic postponement (BBC News)
