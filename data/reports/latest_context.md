@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T17:37:29.963965+00:00`
-- Market context score: `46.87`
-- News risk score: `33.0`
-- Macro risk score: `27.0`
-- Risk-on score: `20.0`
+- Generated: `2026-11-29T17:52:32.469886+00:00`
+- Market context score: `50.7`
+- News risk score: `29.25`
+- Macro risk score: `19.5`
+- Risk-on score: `22.5`
 - Articles: `14`
 - Polymarket markets: `390`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T17:30:00+00:00`
+- Day/swing latest: `2026-11-29T17:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
-- macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [macro] About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say (BBC News)
 - [macro] Israeli leadership rivals discuss differences but no more talks planned, reports say (BBC News)
 - [macro] Why solo dining is a rising self-care trend (BBC News)
 - [commodity] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports (Energy)
@@ -37,4 +38,3 @@
 - [crypto] Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’ (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] AI agents can already move money — who is accountable when they get it wrong? (Cointelegraph.com News)
 - [macro] The Beach Boys co-founder Mike Love dies aged 85 (BBC News)
-- [crypto] Pots Money IBS exploit drains $5.71M in USDT on BNB Chain (Cointelegraph.com News)
