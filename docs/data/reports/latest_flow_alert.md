@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-29T15:35:36.708320+00:00`
+- Generated: `2026-11-29T15:40:24.879851+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `7294108.14`
-- Polymarket volume z-score: `-0.95`
+- Polymarket 24h volume: `7186210.12`
+- Polymarket volume z-score: `-0.99`
 
 ## Top Polymarket Markets
 
-- Predict.fun FDV above $1B one day after launch? | 24h volume: `562329.480059` | liquidity: `49644.23528`
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `549591.4608130001` | liquidity: `289187.0686`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `461191.532` | liquidity: `303019.24134`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `434829.344` | liquidity: `1260118.10165`
-- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `388242.20677800005` | liquidity: `118671.1189`
-- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `371657.07341799996` | liquidity: `164755.0683`
-- Will JD Vance win the 2028 US Presidential Election? | 24h volume: `344749.9934890001` | liquidity: `776262.6609`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `303047.42133000004` | liquidity: `176778.87931`
+- Predict.fun FDV above $1B one day after launch? | 24h volume: `562329.4800590001` | liquidity: `49644.83815`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `553582.1142710001` | liquidity: `286623.20976`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `455477.091` | liquidity: `303388.21834`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `435154.5569999999` | liquidity: `1257065.73095`
+- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `402478.66184400005` | liquidity: `111713.87`
+- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `386684.43010699993` | liquidity: `166169.4494`
+- Will JD Vance win the 2028 US Presidential Election? | 24h volume: `344749.9934889999` | liquidity: `771796.28571`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `304409.79133000004` | liquidity: `176958.0827`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
