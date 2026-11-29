@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T09:07:27.067479+00:00`
+- Generated: `2026-11-29T09:22:29.086170+00:00`
 - Market context score: `63.52`
 - News risk score: `23.0`
 - Macro risk score: `22.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T09:00:00+00:00`
+- Day/swing latest: `2026-11-29T09:15:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] Israeli leadership rivals begin talks to break election deadlock (BBC News)
 - [macro] Spaniards vote in general election with PM Sanchez in tight race (BBC News)
 - [crypto] Musk says Google is interested in renting more computing capacity from SpaceX (Cointelegraph.com News)
-- [macro] Israeli leadership rivals to hold critical talks to break election deadlock (BBC News)
 - [macro] Google halts 'illegal construction' of Belgian AI data centre (BBC News)
 - [macro] Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty (BBC News)
 - [macro] Watch: Flight aborts landing at LAX due to earthquake (BBC News)
