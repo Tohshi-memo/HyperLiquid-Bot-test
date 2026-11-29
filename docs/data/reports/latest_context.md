@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T14:22:29.994041+00:00`
-- Market context score: `48.4`
-- News risk score: `31.5`
-- Macro risk score: `24.0`
-- Risk-on score: `21.0`
-- Articles: `16`
-- Polymarket markets: `393`
+- Generated: `2026-11-29T14:37:31.923393+00:00`
+- Market context score: `47.72`
+- News risk score: `32.17`
+- Macro risk score: `25.33`
+- Risk-on score: `20.56`
+- Articles: `15`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T14:15:00+00:00`
+- Day/swing latest: `2026-11-29T14:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
-- macro: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
+- macro: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
-- [macro] Switzerland votes to ease strict arms export rules, exit polls suggest (BBC News)
 - [commodity] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports (Energy)
+- [macro] Switzerland votes to ease strict arms export rules, exit polls suggest (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Crypto ATM kiosks face potential January deadline in Massachusetts: Report (Cointelegraph.com News)
 - [macro] Israeli leadership rivals seek to 'bridge substantial differences' in talks (BBC News)
