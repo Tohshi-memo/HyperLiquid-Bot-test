@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T02:07:35.723378+00:00`
-- Market context score: `30.66`
-- News risk score: `54.64`
-- Macro risk score: `39.57`
-- Risk-on score: `7.0`
-- Articles: `7`
+- Generated: `2026-11-29T02:22:26.036801+00:00`
+- Market context score: `27.36`
+- News risk score: `58.0`
+- Macro risk score: `46.17`
+- Risk-on score: `5.0`
+- Articles: `6`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T02:00:00+00:00`
+- Day/swing latest: `2026-11-29T02:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
-- macro: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
+- macro: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
@@ -34,4 +34,3 @@
 - [macro] A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested (BBC News)
 - [crypto] Tether adds $10 million in Bitdeer stock after holding through an 87% drop (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] The Iran war could shatter rising expectations of surplus oil supply in coming months (Energy)
-- [macro] Afghanistan explosion kills 10 students and injures more than 100, official says (BBC News)
