@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T15:37:30.129265+00:00`
+- Generated: `2026-11-29T15:52:25.491871+00:00`
 - Market context score: `46.87`
 - News risk score: `33.0`
 - Macro risk score: `27.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T15:30:00+00:00`
+- Day/swing latest: `2026-11-29T15:45:00+00:00`
 
 ## News Categories
 
@@ -31,7 +31,7 @@
 - [macro] Israeli leadership rivals discuss differences but no more talks planned, reports say (BBC News)
 - [macro] Why solo dining is a rising self-care trend (BBC News)
 - [commodity] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports (Energy)
-- [macro] Switzerland votes to ease strict arms export rules, exit polls suggest (BBC News)
+- [macro] Switzerland votes to ease strict arms export rules (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Crypto ATM kiosks face potential January deadline in Massachusetts: Report (Cointelegraph.com News)
 - [crypto] Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’ (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
