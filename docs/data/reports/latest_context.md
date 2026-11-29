@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T04:52:29.194831+00:00`
-- Market context score: `20.83`
-- News risk score: `74.5`
-- Macro risk score: `34.5`
+- Generated: `2026-11-29T05:07:29.866886+00:00`
+- Market context score: `19.81`
+- News risk score: `75.92`
+- Macro risk score: `37.28`
 - Risk-on score: `0`
-- Articles: `10`
+- Articles: `9`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T04:45:00+00:00`
+- Day/swing latest: `2026-11-29T05:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `1`
-- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
+- macro: articles `8`, risk hits `3`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
@@ -36,4 +36,3 @@
 - [macro] Macy's Thanksgiving Day Parade returns for 100th year after historic postponement (BBC News)
 - [crypto] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Argentina's bid to stop Falklands oil drilling rejected (BBC News)
-- [macro] Dozens killed in Myanmar military strikes on wedding venue and school (BBC News)
