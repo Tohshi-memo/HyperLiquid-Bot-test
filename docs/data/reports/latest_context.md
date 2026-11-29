@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T08:07:28.140067+00:00`
-- Market context score: `58.42`
-- News risk score: `28.0`
-- Macro risk score: `32.0`
-- Risk-on score: `43.33`
-- Articles: `7`
+- Generated: `2026-11-29T08:22:30.431579+00:00`
+- Market context score: `59.88`
+- News risk score: `26.57`
+- Macro risk score: `29.14`
+- Risk-on score: `44.29`
+- Articles: `8`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T08:00:00+00:00`
+- Day/swing latest: `2026-11-29T08:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `6`, risk hits `2`, risk headline rate `0.3333`, policy hits `0`
+- macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [macro] Polls open in Spanish general election (BBC News)
 - [crypto] Musk says Google is interested in renting more computing capacity from SpaceX (Cointelegraph.com News)
 - [macro] Israeli leadership rivals to hold critical talks to break election deadlock (BBC News)
 - [macro] Google halts 'illegal construction' of Belgian AI data centre (BBC News)
