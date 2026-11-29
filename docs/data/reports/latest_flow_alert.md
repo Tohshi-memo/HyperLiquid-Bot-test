@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-29T20:20:26.190073+00:00`
+- Generated: `2026-11-29T20:25:29.991024+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `7593613.68`
-- Polymarket volume z-score: `-0.89`
+- Polymarket 24h volume: `8129922.17`
+- Polymarket volume z-score: `-0.67`
 
 ## Top Polymarket Markets
 
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `1049432.9958930004` | liquidity: `158835.0001`
-- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `751744.722401` | liquidity: `90106.91267`
-- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `728155.678473` | liquidity: `61517.0153`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `432824.768` | liquidity: `323419.05522`
-- Will PSOE win the most seats in the 2026 Spanish general election? | 24h volume: `414611.64207700005` | liquidity: `92137.95136`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `315076.479` | liquidity: `1281385.78294`
-- Will Santiago Abascal be the next Prime Minister of Spain? | 24h volume: `313385.09806100006` | liquidity: `96378.58673`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `225437.222907` | liquidity: `678353.09189`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `1214188.302319` | liquidity: `155855.60563`
+- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `882563.0483639999` | liquidity: `135744.6643`
+- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `853553.4467010001` | liquidity: `48378.93704`
+- Will PSOE win the most seats in the 2026 Spanish general election? | 24h volume: `523142.000094` | liquidity: `137943.93234`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `432814.768` | liquidity: `323009.37732`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `321691.479` | liquidity: `1281938.89173`
+- Will Santiago Abascal be the next Prime Minister of Spain? | 24h volume: `313045.04806099995` | liquidity: `99768.77363`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `222167.127482` | liquidity: `682408.93972`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
