@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T08:22:30.431579+00:00`
+- Generated: `2026-11-29T08:37:25.423905+00:00`
 - Market context score: `59.88`
 - News risk score: `26.57`
 - Macro risk score: `29.14`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T08:15:00+00:00`
+- Day/swing latest: `2026-11-29T08:30:00+00:00`
 
 ## News Categories
 
@@ -27,7 +27,7 @@
 
 ## Headlines
 
-- [macro] Polls open in Spanish general election (BBC News)
+- [macro] Spaniards vote in general election with PM Sanchez in tight race (BBC News)
 - [crypto] Musk says Google is interested in renting more computing capacity from SpaceX (Cointelegraph.com News)
 - [macro] Israeli leadership rivals to hold critical talks to break election deadlock (BBC News)
 - [macro] Google halts 'illegal construction' of Belgian AI data centre (BBC News)
