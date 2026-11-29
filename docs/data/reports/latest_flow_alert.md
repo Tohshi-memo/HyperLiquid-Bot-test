@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-29T04:50:33.782233+00:00`
+- Generated: `2026-11-29T04:55:29.007073+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `7413874.55`
-- Polymarket volume z-score: `-0.85`
+- Polymarket 24h volume: `7529676.03`
+- Polymarket volume z-score: `-0.8`
 
 ## Top Polymarket Markets
 
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `591353.384` | liquidity: `1130101.67335`
-- Predict.fun FDV above $1B one day after launch? | 24h volume: `560835.8539489999` | liquidity: `48463.94069`
-- Will JD Vance win the 2028 US Presidential Election? | 24h volume: `326720.655489` | liquidity: `813641.51237`
-- Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections? | 24h volume: `308492.77622500004` | liquidity: `31560.7774`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `305139.22164` | liquidity: `953199.05816`
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `286082.558031` | liquidity: `268752.65068`
-- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `282201.05941` | liquidity: `283653.8187`
-- Trump out as President before 2027? | 24h volume: `275647.065331` | liquidity: `357993.51153`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `591353.384` | liquidity: `1130044.29335`
+- Predict.fun FDV above $1B one day after launch? | 24h volume: `560840.0216319999` | liquidity: `48622.64436`
+- Will JD Vance win the 2028 US Presidential Election? | 24h volume: `326720.655489` | liquidity: `816324.17732`
+- Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections? | 24h volume: `308492.7762249999` | liquidity: `34548.1565`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `305159.276085` | liquidity: `960716.5938`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `295070.4495880001` | liquidity: `279652.09266`
+- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `283547.84392799996` | liquidity: `279606.8507`
+- Trump out as President before 2027? | 24h volume: `275647.065331` | liquidity: `358462.42847`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
