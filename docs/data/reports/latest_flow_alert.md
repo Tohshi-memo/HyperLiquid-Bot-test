@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-29T04:40:28.448483+00:00`
+- Generated: `2026-11-29T04:45:29.581186+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `591353.384` | liquidity: `1130213.95335`
-- Predict.fun FDV above $1B one day after launch? | 24h volume: `560835.8539489999` | liquidity: `49235.9944`
-- Will JD Vance win the 2028 US Presidential Election? | 24h volume: `326720.655489` | liquidity: `814267.90837`
-- Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections? | 24h volume: `308492.77622500004` | liquidity: `34633.4965`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `305139.22164` | liquidity: `953881.97232`
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `286082.558031` | liquidity: `268532.31233`
-- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `282201.05941` | liquidity: `284920.5468`
-- Trump out as President before 2027? | 24h volume: `275647.065331` | liquidity: `357993.43153`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `591353.384` | liquidity: `1130194.39335`
+- Predict.fun FDV above $1B one day after launch? | 24h volume: `560835.8539489999` | liquidity: `48091.85864`
+- Will JD Vance win the 2028 US Presidential Election? | 24h volume: `326720.655489` | liquidity: `813945.50332`
+- Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections? | 24h volume: `308492.77622500004` | liquidity: `32058.7823`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `305139.22164` | liquidity: `953044.59424`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `286082.558031` | liquidity: `274348.64968`
+- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `282201.05941` | liquidity: `284259.7172`
+- Trump out as President before 2027? | 24h volume: `275647.065331` | liquidity: `358462.42847`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
