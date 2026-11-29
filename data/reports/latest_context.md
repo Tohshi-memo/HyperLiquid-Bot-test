@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T21:22:27.233802+00:00`
-- Market context score: `50.7`
-- News risk score: `29.25`
-- Macro risk score: `19.5`
-- Risk-on score: `22.5`
-- Articles: `14`
+- Generated: `2026-11-29T21:37:23.463381+00:00`
+- Market context score: `51.12`
+- News risk score: `28.83`
+- Macro risk score: `18.67`
+- Risk-on score: `22.78`
+- Articles: `15`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T21:15:00+00:00`
+- Day/swing latest: `2026-11-29T21:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
-- macro: articles `6`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `7`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Houthis say they targeted Saudi gas facilities and port of Jeddah (BBC News)
 - [macro] Harry Styles fan injured after falling from balcony at concert (BBC News)
 - [commodity] Iran war could shatter rising expectations of surplus oil supply in coming months (Energy)
 - [crypto] Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [commodity] Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports (Energy)
 - [macro] Switzerland votes to ease strict arms export rules (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Crypto ATM kiosks face potential January deadline in Massachusetts: Report (Cointelegraph.com News)
