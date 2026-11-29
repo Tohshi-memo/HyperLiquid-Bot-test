@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T09:37:35.411768+00:00`
-- Market context score: `63.52`
-- News risk score: `23.0`
-- Macro risk score: `22.0`
-- Risk-on score: `46.67`
-- Articles: `7`
+- Generated: `2026-11-29T09:52:32.227886+00:00`
+- Market context score: `64.25`
+- News risk score: `22.29`
+- Macro risk score: `20.57`
+- Risk-on score: `47.14`
+- Articles: `8`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T09:30:00+00:00`
+- Day/swing latest: `2026-11-29T09:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
+- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [macro] I spend £200 a month on fancy meals by myself - would you dine solo? (BBC News)
 - [macro] Israeli leadership rivals begin talks to break election deadlock (BBC News)
 - [macro] Spaniards vote in general election with PM Sanchez in tight race (BBC News)
 - [crypto] Musk says Google is interested in renting more computing capacity from SpaceX (Cointelegraph.com News)
