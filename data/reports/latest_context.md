@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T18:37:44.114454+00:00`
-- Market context score: `56.82`
-- News risk score: `31.42`
-- Macro risk score: `29.55`
-- Risk-on score: `41.75`
+- Generated: `2026-11-30T18:52:32.730485+00:00`
+- Market context score: `58.94`
+- News risk score: `30.05`
+- Macro risk score: `26.9`
+- Risk-on score: `44.29`
 - Articles: `49`
 - Polymarket markets: `395`
 
@@ -18,18 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T18:30:00+00:00`
+- Day/swing latest: `2026-11-30T18:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
 - crypto: articles `21`, risk hits `1`, risk headline rate `0.0476`, policy hits `3`
-- macro: articles `25`, risk hits `10`, risk headline rate `0.24`, policy hits `3`
+- macro: articles `25`, risk hits `7`, risk headline rate `0.2`, policy hits `2`
 
 ## Headlines
 
+- [macro] New Israeli government is opportunity for reset, Unrwa chief tells BBC (BBC News)
+- [macro] Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident (BBC News)
 - [macro] East Midlands Railway to enter public ownership in May (BBC News)
-- [macro] Flights resume at Edinburgh Airport after EasyJet plane incident (BBC News)
 - [crypto] Bitcoin misses tech rally as Anthropic reclaims $100 (Cointelegraph.com News)
 - [crypto] Quantum-resistant signatures for bitcoin wallets proposed by Localhost (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving (Energy)
@@ -37,4 +38,3 @@
 - [crypto] Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Some Scots in higher council tax bands to get £100 energy payment (BBC News)
 - [crypto] DATs are attracting activist investors. Here’s what shareholders can expect (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Spain's right wing seeks coalition as PM resigns as party leader over election loss (BBC News)
