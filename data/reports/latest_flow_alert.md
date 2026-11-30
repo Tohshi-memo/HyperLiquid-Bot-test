@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-30T21:20:31.604025+00:00`
-- Flow alert score: `22.44`
+- Generated: `2026-11-30T21:25:32.834445+00:00`
+- Flow alert score: `22.12`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `13023853.12`
-- Polymarket volume z-score: `1.36`
+- Polymarket 24h volume: `12869272.42`
+- Polymarket volume z-score: `1.28`
 
 ## Top Polymarket Markets
 
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1884479.7841740001` | liquidity: `1097509.0002`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1769571.378865` | liquidity: `581744.95218`
-- Will Bitcoin dip to $50,000 by December 31, 2026? | 24h volume: `1585331.4910370002` | liquidity: `112765.92342`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1085655.3362500002` | liquidity: `956322.4091`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `796935.292334` | liquidity: `197917.16152`
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `681654.3267709999` | liquidity: `267994.06355`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `677890.6440000001` | liquidity: `1782047.54642`
-- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `297160.46720300004` | liquidity: `114737.56732`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1885594.410568` | liquidity: `1083088.2372`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1770723.9979130002` | liquidity: `561354.96463`
+- Will Bitcoin dip to $50,000 by December 31, 2026? | 24h volume: `1585342.491037` | liquidity: `114111.92626`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1098309.5640619998` | liquidity: `1013236.8473`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `796975.292334` | liquidity: `198491.07876`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `677930.6440000001` | liquidity: `1782606.77357`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `586113.9329159999` | liquidity: `267882.9326`
+- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `277051.781949` | liquidity: `115409.2667`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
