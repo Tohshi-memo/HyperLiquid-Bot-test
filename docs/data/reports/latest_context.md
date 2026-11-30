@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-29T23:52:27.750500+00:00`
-- Market context score: `60.42`
-- News risk score: `28.18`
-- Macro risk score: `19.5`
-- Risk-on score: `43.21`
-- Articles: `15`
+- Generated: `2026-11-30T00:07:34.187214+00:00`
+- Market context score: `61.19`
+- News risk score: `27.43`
+- Macro risk score: `18.0`
+- Risk-on score: `43.71`
+- Articles: `17`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-29T23:45:00+00:00`
+- Day/swing latest: `2026-11-30T00:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
-- macro: articles `6`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `8`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
+- [macro] What's a tax code? And why you should check yours (BBC News)
 - [crypto] Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest (Cointelegraph.com News)
 - [crypto] Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Prediction market court moves will take some time: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [commodity] Iran war could shatter rising expectations of surplus oil supply in coming months (Energy)
 - [crypto] Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say (BBC News)
-- [macro] Israeli leadership rivals discuss differences but no more talks planned, reports say (BBC News)
-- [macro] Why solo dining is a rising self-care trend (BBC News)
