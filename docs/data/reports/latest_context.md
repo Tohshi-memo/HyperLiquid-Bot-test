@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T01:37:23.207378+00:00`
-- Market context score: `55.41`
-- News risk score: `34.7`
-- Macro risk score: `22.91`
-- Risk-on score: `38.86`
-- Articles: `15`
+- Generated: `2026-11-30T01:52:24.318254+00:00`
+- Market context score: `44.32`
+- News risk score: `36.75`
+- Macro risk score: `27.0`
+- Risk-on score: `17.5`
+- Articles: `16`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T01:30:00+00:00`
+- Day/swing latest: `2026-11-30T01:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
+- macro: articles `10`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [macro] Bank of Japan flags core inflation could exceed 3% in 2027 (Economy)
 - [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
 - [macro] What's a tax code? And why you should check yours (BBC News)
 - [macro] North Korean barbecue boom points to cash influx from war and cyber-crime (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Houthis say they targeted Saudi gas facilities and port of Jeddah (BBC News)
 - [macro] Harry Styles fan injured after falling from balcony at concert (BBC News)
 - [commodity] Iran war could shatter rising expectations of surplus oil supply in coming months (Energy)
-- [crypto] Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
