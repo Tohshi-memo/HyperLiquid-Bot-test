@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T00:22:24.369797+00:00`
+- Generated: `2026-11-30T00:31:11.883965+00:00`
 - Market context score: `61.19`
 - News risk score: `27.43`
 - Macro risk score: `18.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T00:15:00+00:00`
+- Day/swing latest: `2026-11-30T00:30:00+00:00`
 
 ## News Categories
 
@@ -30,7 +30,7 @@
 
 - [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
 - [macro] What's a tax code? And why you should check yours (BBC News)
-- [crypto] Anthropic lattice ‘breakthrough’ report, K-shaped crypto recovery: Hodler’s Digest (Cointelegraph.com News)
+- [crypto] Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest (Cointelegraph.com News)
 - [crypto] Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Prediction market court moves will take some time: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Houthis say they targeted Saudi gas facilities and port of Jeddah (BBC News)
