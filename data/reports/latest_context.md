@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T13:52:34.329484+00:00`
-- Market context score: `51.58`
-- News risk score: `33.54`
-- Macro risk score: `34.62`
-- Risk-on score: `33.81`
+- Generated: `2026-11-30T14:07:30.066499+00:00`
+- Market context score: `49.62`
+- News risk score: `36.25`
+- Macro risk score: `35.33`
+- Risk-on score: `32.0`
 - Articles: `45`
 - Polymarket markets: `393`
 
@@ -17,17 +17,18 @@
 - Asset classes: `commodity:13, crypto_alt:239, crypto_major:8, equity:168, fx:6, index:27, metal:21, unknown:1291`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T13:45:00+00:00`
+- Day/swing records: `None`
+- Day/swing latest: `None`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `17`, risk hits `1`, risk headline rate `0.0588`, policy hits `3`
-- macro: articles `26`, risk hits `12`, risk headline rate `0.3077`, policy hits `4`
+- crypto: articles `18`, risk hits `2`, risk headline rate `0.1111`, policy hits `3`
+- macro: articles `25`, risk hits `12`, risk headline rate `0.32`, policy hits `4`
 
 ## Headlines
 
+- [crypto] Core Scientific secures $1.125B loan for AI data center expansion (Cointelegraph.com News)
 - [crypto] Strategy buys 1,195 Bitcoin ahead of MSCI index removal (Cointelegraph.com News)
 - [crypto] Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Chancellor to advise households to consider fixing energy prices ahead of January increase (BBC News)
 - [macro] Pregnant inmate who took police vehicle recaptured in New Mexico (BBC News)
 - [crypto] Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny (Cointelegraph.com News)
