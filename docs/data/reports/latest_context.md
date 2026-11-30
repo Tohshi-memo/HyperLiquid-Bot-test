@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T01:07:25.477588+00:00`
-- Market context score: `60.46`
-- News risk score: `28.5`
-- Macro risk score: `18.0`
-- Risk-on score: `43.0`
-- Articles: `16`
+- Generated: `2026-11-30T01:22:23.362071+00:00`
+- Market context score: `55.41`
+- News risk score: `34.7`
+- Macro risk score: `22.91`
+- Risk-on score: `38.86`
+- Articles: `15`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T01:00:00+00:00`
+- Day/swing latest: `2026-11-30T01:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
-- macro: articles `8`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
+- macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
 
 ## Headlines
 
 - [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
 - [macro] What's a tax code? And why you should check yours (BBC News)
+- [macro] North Korean barbecue boom points to cash influx from war and cyber-crime (BBC News)
 - [crypto] Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest (Cointelegraph.com News)
 - [crypto] Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Prediction market court moves will take some time: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] Harry Styles fan injured after falling from balcony at concert (BBC News)
 - [commodity] Iran war could shatter rising expectations of surplus oil supply in coming months (Energy)
 - [crypto] Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say (BBC News)
