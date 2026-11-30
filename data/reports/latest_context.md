@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T22:37:30.470828+00:00`
-- Market context score: `56.3`
-- News risk score: `33.65`
-- Macro risk score: `31.67`
-- Risk-on score: `43.26`
-- Articles: `46`
+- Generated: `2026-11-30T22:52:26.481112+00:00`
+- Market context score: `53.15`
+- News risk score: `35.78`
+- Macro risk score: `32.39`
+- Risk-on score: `38.34`
+- Articles: `47`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T22:30:00+00:00`
+- Day/swing latest: `2026-11-30T22:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
-- crypto: articles `22`, risk hits `2`, risk headline rate `0.0909`, policy hits `3`
-- macro: articles `21`, risk hits `9`, risk headline rate `0.2857`, policy hits `2`
+- crypto: articles `24`, risk hits `3`, risk headline rate `0.125`, policy hits `3`
+- macro: articles `20`, risk hits `9`, risk headline rate `0.3`, policy hits `2`
 
 ## Headlines
 
+- [crypto] USD1 recovered its peg, but can Gate’s customers get their tokens back on time? (Cointelegraph.com News)
+- [crypto] Mercado Bitcoin restores more trading services after $49M hack (Cointelegraph.com News)
 - [crypto] Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch (Cointelegraph.com News)
 - [macro] Kim Jong Un to visit China, says state media (BBC News)
 - [macro] Estonia's border shutdown with Russia poses dilemma for families (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Rihanna speaks about 'terrifying' drive-by shooting at her home for first time (BBC News)
 - [commodity] U.S. crude oil posts biggest monthly loss since March 2020 (Energy)
 - [commodity] Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving (Energy)
-- [macro] Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks (BBC News)
-- [crypto] XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds (Cointelegraph.com News)
