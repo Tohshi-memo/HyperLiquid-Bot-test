@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T20:07:30.950659+00:00`
-- Market context score: `56.99`
-- News risk score: `31.64`
-- Macro risk score: `28.89`
-- Risk-on score: `42.05`
-- Articles: `52`
+- Generated: `2026-11-30T20:22:35.864786+00:00`
+- Market context score: `56.8`
+- News risk score: `31.68`
+- Macro risk score: `29.45`
+- Risk-on score: `41.88`
+- Articles: `51`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,20 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T20:00:00+00:00`
+- Day/swing latest: `2026-11-30T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
 - crypto: articles `23`, risk hits `1`, risk headline rate `0.0435`, policy hits `4`
-- macro: articles `26`, risk hits `9`, risk headline rate `0.2308`, policy hits `2`
+- macro: articles `25`, risk hits `9`, risk headline rate `0.24`, policy hits `2`
 
 ## Headlines
 
+- [commodity] U.S. crude oil posts biggest monthly loss since March 2020 (Energy)
 - [commodity] Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving (Energy)
 - [macro] Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks (BBC News)
 - [crypto] XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds (Cointelegraph.com News)
-- [commodity] Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting (Energy)
 - [macro] What Spain's election means for Europe (BBC News)
 - [crypto] AI shopping agents reached half of Black Friday merchants but handled under 1% of orders (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] New Israeli government is opportunity for reset, Unrwa chief tells BBC (BBC News)
