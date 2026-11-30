@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T05:37:24.389446+00:00`
+- Generated: `2026-11-30T05:52:29.923110+00:00`
 - Market context score: `43.82`
 - News risk score: `37.5`
 - Macro risk score: `28.25`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T05:30:00+00:00`
+- Day/swing latest: `2026-11-30T05:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] 'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings (BBC News)
 - [crypto] Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Buda says hacker accessed 190K customers’ data by guessing a password (Cointelegraph.com News)
 - [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027 (Economy)
@@ -37,4 +38,3 @@
 - [macro] Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years (BBC News)
 - [commodity] Third tanker hits naval mine in Strait of Hormuz, IRGC claims (Energy)
 - [macro] What you need to know about Rodrigo Duterte’s historic ICC trial (BBC News)
-- [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
