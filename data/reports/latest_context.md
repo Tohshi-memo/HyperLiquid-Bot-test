@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T02:37:32.435684+00:00`
-- Market context score: `42.79`
-- News risk score: `38.25`
-- Macro risk score: `30.0`
-- Risk-on score: `16.5`
-- Articles: `14`
+- Generated: `2026-11-30T02:52:31.446551+00:00`
+- Market context score: `43.62`
+- News risk score: `37.43`
+- Macro risk score: `28.36`
+- Risk-on score: `17.05`
+- Articles: `15`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T02:30:00+00:00`
+- Day/swing latest: `2026-11-30T02:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - macro: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `0`
 
 ## Headlines
 
+- [macro] Kim Jong Un to visit China, says state media (BBC News)
+- [commodity] Third tanker hits naval mine in Strait of Hormuz, IRGC claims (Energy)
+- [macro] What you need to know about Rodrigo Duterte’s historic ICC trial (BBC News)
 - [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027 (Economy)
 - [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
 - [macro] What's a tax code? And why you should check yours (BBC News)
@@ -35,6 +38,3 @@
 - [crypto] Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest (Cointelegraph.com News)
 - [crypto] Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Prediction market court moves will take some time: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Houthis say they targeted Saudi gas facilities and port of Jeddah (BBC News)
-- [macro] Harry Styles fan injured after falling from balcony at concert (BBC News)
-- [commodity] Iran war could shatter rising expectations of surplus oil supply in coming months (Energy)
