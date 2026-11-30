@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T11:07:29.979226+00:00`
-- Market context score: `46.5`
-- News risk score: `35.42`
-- Macro risk score: `37.32`
-- Risk-on score: `25.13`
-- Articles: `39`
+- Generated: `2026-11-30T11:22:28.323904+00:00`
+- Market context score: `45.69`
+- News risk score: `36.41`
+- Macro risk score: `38.27`
+- Risk-on score: `24.52`
+- Articles: `37`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T11:00:00+00:00`
+- Day/swing latest: `2026-11-30T11:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `1`
-- macro: articles `27`, risk hits `13`, risk headline rate `0.3704`, policy hits `4`
+- crypto: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `1`
+- macro: articles `26`, risk hits `13`, risk headline rate `0.3846`, policy hits `4`
 
 ## Headlines
 
+- [macro] Chancellor to advise households to consider fixing energy prices ahead of January increase (BBC News)
 - [macro] India’s economy expands 7.9%, making room for a central bank rate hike (Economy)
 - [commodity] Third tanker hits naval mine in Strait of Hormuz, IRGC claims (Energy)
 - [macro] More than 100 aftershocks so far recorded after Los Angeles earthquake (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Should I fix my energy bill? Four things to consider as prices soar (BBC News)
 - [commodity] Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting (Energy)
 - [macro] Some Scots in higher council tax bands to get £100 energy payment (BBC News)
-- [crypto] U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
