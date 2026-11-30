@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T03:37:39.411772+00:00`
+- Generated: `2026-11-30T03:52:27.369639+00:00`
 - Market context score: `46.44`
 - News risk score: `33.92`
 - Macro risk score: `25.85`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T03:30:00+00:00`
+- Day/swing latest: `2026-11-30T03:45:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Kim Jong Un to visit China, says state media (BBC News)
 - [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027 (Economy)
 - [crypto] SpaceX, Tesla merger could come as early as year-end: WSJ (Cointelegraph.com News)
-- [macro] Kim Jong Un to visit China, says state media (BBC News)
 - [macro] Watch: Questions remain as People's Party claims victory in Spain's election (BBC News)
 - [commodity] Third tanker hits naval mine in Strait of Hormuz, IRGC claims (Energy)
 - [macro] What you need to know about Rodrigo Duterte’s historic ICC trial (BBC News)
