@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T17:37:31.914105+00:00`
+- Generated: `2026-11-30T17:52:27.776586+00:00`
 - Market context score: `55.56`
 - News risk score: `33.25`
 - Macro risk score: `31.23`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T17:30:00+00:00`
+- Day/swing latest: `2026-11-30T17:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] East Midlands Railway to enter public ownership in May (BBC News)
 - [macro] Flights resume at Edinburgh Airport after EasyJet plane incident (BBC News)
 - [crypto] Bitcoin misses tech rally as Anthropic reclaims $100 (Cointelegraph.com News)
 - [crypto] Quantum-resistant signatures for bitcoin wallets proposed by Localhost (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +37,4 @@
 - [crypto] Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Some Scots in higher council tax bands to get £100 energy payment (BBC News)
 - [crypto] DATs are attracting activist investors. Here’s what shareholders can expect (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss (BBC News)
-- [macro] Court rejects Sarkozy appeal in Libya campaign financing case (BBC News)
+- [macro] Spain's right wing seeks coalition as PM resigns as party leader over election loss (BBC News)
