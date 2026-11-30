@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-30T03:55:31.805871+00:00`
-- Flow alert score: `18.56`
+- Generated: `2026-11-30T04:00:34.921354+00:00`
+- Flow alert score: `19.72`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `10872850.23`
-- Polymarket volume z-score: `0.39`
+- Polymarket 24h volume: `11538288.79`
+- Polymarket volume z-score: `0.68`
 
 ## Top Polymarket Markets
 
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `1812353.386225` | liquidity: `249382.87865`
-- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `1075290.9224069996` | liquidity: `114932.91941`
-- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `1032741.788641` | liquidity: `97606.8077`
-- Will PSOE win the most seats in the 2026 Spanish general election? | 24h volume: `813612.7448229998` | liquidity: `83923.22388`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `333590.077` | liquidity: `388382.78237`
-- Will Gavin Newsom win the 2028 Democratic presidential nomination? | 24h volume: `290235.029295` | liquidity: `342864.61255`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `276429.548` | liquidity: `1324879.71215`
-- Will Santiago Abascal be the next Prime Minister of Spain? | 24h volume: `271493.963335` | liquidity: `87675.0929`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `1811756.9062250003` | liquidity: `249611.87565`
+- Will PP win the most seats in the 2026 Spanish general election? | 24h volume: `1068761.423198` | liquidity: `110789.88241`
+- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `1032623.358801` | liquidity: `97422.3309`
+- Will PSOE win the most seats in the 2026 Spanish general election? | 24h volume: `813612.744823` | liquidity: `83855.94067`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `684821.0133799999` | liquidity: `1621228.6083`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `341182.821` | liquidity: `394431.57145`
+- Will Gavin Newsom win the 2028 Democratic presidential nomination? | 24h volume: `290235.029295` | liquidity: `339456.70704`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `284939.709` | liquidity: `1330994.08619`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
