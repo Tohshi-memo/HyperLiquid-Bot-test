@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T09:07:28.795931+00:00`
-- Market context score: `45.74`
-- News risk score: `35.7`
-- Macro risk score: `24.58`
-- Risk-on score: `18.86`
-- Articles: `30`
+- Generated: `2026-11-30T09:22:28.581718+00:00`
+- Market context score: `47.12`
+- News risk score: `33.91`
+- Macro risk score: `23.52`
+- Risk-on score: `20.0`
+- Articles: `33`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T09:00:00+00:00`
+- Day/swing latest: `2026-11-30T09:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `21`, risk hits `6`, risk headline rate `0.1905`, policy hits `2`
+- crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
+- macro: articles `23`, risk hits `6`, risk headline rate `0.1739`, policy hits `2`
 
 ## Headlines
 
+- [macro] Chancellor to advise households to consider fixing energy prices ahead of January increase (BBC News)
+- [macro] Why is N Korea's Kim Jong Un going to China? (BBC News)
+- [crypto] Bitcoin ETFs near $6B in outflows before November’s final session (Cointelegraph.com News)
 - [macro] Brazil legend Neymar passes 500 career goals (BBC News)
 - [macro] Flop or fly? How did rugby union's Nations Championship fare in debut year? (BBC News)
-- [macro] Chancellor to advise households to fix energy prices ahead of January increase (BBC News)
 - [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations (Economy)
 - [macro] Kim Jong Un to visit China, says state media (BBC News)
 - [macro] Chile arrests 14 French athletes for allegedly desecrating archaeological site (BBC News)
 - [macro] Sandpapergate: Can ball-tracking stats tell us what happened and when? (BBC News)
 - [macro] 'My blood was boiling' - AI photos of broken items used in refund claims against small businesses (BBC News)
-- [macro] Spain's far right eyeing role in power for first time in 51 years (BBC News)
-- [macro] Three questions facing Nvidia's Jensen Huang as he appears before Congress (BBC News)
