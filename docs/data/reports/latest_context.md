@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T01:52:24.318254+00:00`
+- Generated: `2026-11-30T02:07:26.687463+00:00`
 - Market context score: `44.32`
 - News risk score: `36.75`
 - Macro risk score: `27.0`
 - Risk-on score: `17.5`
 - Articles: `16`
-- Polymarket markets: `389`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T01:45:00+00:00`
+- Day/swing latest: `2026-11-30T02:00:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Bank of Japan flags core inflation could exceed 3% in 2027 (Economy)
+- [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027 (Economy)
 - [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
 - [macro] What's a tax code? And why you should check yours (BBC News)
 - [macro] North Korean barbecue boom points to cash influx from war and cyber-crime (BBC News)
