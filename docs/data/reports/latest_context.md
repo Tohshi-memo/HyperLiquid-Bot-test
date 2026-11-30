@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T07:22:26.619963+00:00`
-- Market context score: `44.98`
-- News risk score: `36.55`
-- Macro risk score: `26.17`
-- Risk-on score: `18.5`
+- Generated: `2026-11-30T07:37:26.758989+00:00`
+- Market context score: `47.02`
+- News risk score: `34.55`
+- Macro risk score: `22.17`
+- Risk-on score: `19.83`
 - Articles: `23`
 - Polymarket markets: `393`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T07:15:00+00:00`
+- Day/swing latest: `2026-11-30T07:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `13`, risk hits `4`, risk headline rate `0.1538`, policy hits `2`
+- macro: articles `13`, risk hits `3`, risk headline rate `0.0769`, policy hits `2`
 
 ## Headlines
 
+- [macro] Chancellor to advise households to fix energy prices ahead of January increase (BBC News)
 - [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations (Economy)
 - [macro] Kim Jong Un to visit China, says state media (BBC News)
 - [macro] Spain's far right eyeing role in power for first time in 51 years (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Spain's conservatives celebrate win, but can they reach deal to govern with Vox? (BBC News)
 - [crypto] Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Buda says hacker accessed 190K customers’ data by guessing a password (Cointelegraph.com News)
-- [crypto] Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
