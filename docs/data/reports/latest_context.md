@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T04:37:23.865060+00:00`
-- Market context score: `46.93`
-- News risk score: `33.21`
-- Macro risk score: `27.16`
-- Risk-on score: `20.38`
-- Articles: `19`
+- Generated: `2026-11-30T04:52:29.539088+00:00`
+- Market context score: `43.32`
+- News risk score: `38.53`
+- Macro risk score: `27.1`
+- Risk-on score: `16.81`
+- Articles: `20`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T04:30:00+00:00`
+- Day/swing latest: `2026-11-30T04:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
+- crypto: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 - macro: articles `11`, risk hits `3`, risk headline rate `0.1818`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Buda says hacker accessed 190K customers’ data by guessing a password (Cointelegraph.com News)
 - [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027 (Economy)
 - [crypto] Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Kim Jong Un to visit China, says state media (BBC News)
@@ -37,4 +38,3 @@
 - [macro] What you need to know about Rodrigo Duterte’s historic ICC trial (BBC News)
 - [macro] Graduates from poor backgrounds earn thousands less over their careers, think tank says (BBC News)
 - [macro] 'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings (BBC News)
-- [macro] What's a tax code? And why you should check yours (BBC News)
