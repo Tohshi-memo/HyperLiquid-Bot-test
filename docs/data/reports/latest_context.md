@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T12:22:27.518421+00:00`
+- Generated: `2026-11-30T12:37:26.279366+00:00`
 - Market context score: `48.32`
 - News risk score: `32.96`
 - Macro risk score: `34.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T12:15:00+00:00`
+- Day/swing latest: `2026-11-30T12:30:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [commodity] Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting (Energy)
 - [macro] Chancellor to advise households to consider fixing energy prices ahead of January increase (BBC News)
-- [crypto] Live updates: Tech futures rise premarket as bitcoin holds near $59,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Live updates: Bitcoin holding near $59,000, with stocks set to open higher (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny (Cointelegraph.com News)
 - [macro] Some Scots in higher council tax bands to get £100 energy payment (BBC News)
 - [macro] Why Senegal's president is threatening to dissolve parliament (BBC News)
-- [crypto] Bitcoin set for November drop as stocks rebound, options traders turn to puts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bitcoin on course to close worst month since June 2022 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] YZi Labs invested more in robotics than crypto in 2025 and 2026 (Cointelegraph.com News)
 - [macro] India’s economy expands 7.9%, making room for a central bank rate hike (Economy)
 - [commodity] Third tanker hits naval mine in Strait of Hormuz, IRGC claims (Energy)
-- [macro] More than 100 aftershocks so far recorded after Los Angeles earthquake (BBC News)
