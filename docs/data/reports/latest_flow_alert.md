@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-11-30T16:05:32.860358+00:00`
-- Flow alert score: `22.36`
+- Generated: `2026-11-30T16:10:33.449326+00:00`
+- Flow alert score: `22.4`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `12959172.66`
-- Polymarket volume z-score: `1.34`
+- Polymarket 24h volume: `12974240.41`
+- Polymarket volume z-score: `1.35`
 
 ## Top Polymarket Markets
 
-- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `1707982.4193320004` | liquidity: `260428.44471`
-- Will Bitcoin dip to $50,000 by December 31, 2026? | 24h volume: `1505379.021347` | liquidity: `178767.04852`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1307030.0658850002` | liquidity: `1356284.93027`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1161612.479887` | liquidity: `464843.34992`
-- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `901871.3128759998` | liquidity: `97563.4972`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `586417.971533` | liquidity: `709431.43233`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `365627.774334` | liquidity: `351415.77432`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `334696.444` | liquidity: `1471525.638`
+- Will Pedro Sánchez be the next Prime Minister of Spain? | 24h volume: `1684951.2075560004` | liquidity: `263913.07723`
+- Will Bitcoin dip to $50,000 by December 31, 2026? | 24h volume: `1510261.011347` | liquidity: `197202.71704`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1312258.283265` | liquidity: `1436246.64964`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1166722.7598870003` | liquidity: `492041.51742`
+- Will Alberto Núñez Feijóo be the next Prime Minister of Spain? | 24h volume: `877888.1323519998` | liquidity: `97645.27552`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `592104.710584` | liquidity: `692973.20856`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `365627.774334` | liquidity: `355021.87651`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `335196.444` | liquidity: `1475109.74437`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
