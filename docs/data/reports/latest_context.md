@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T10:37:25.624347+00:00`
-- Market context score: `45.14`
-- News risk score: `34.13`
-- Macro risk score: `34.85`
-- Risk-on score: `20.08`
-- Articles: `36`
+- Generated: `2026-11-30T10:52:26.930733+00:00`
+- Market context score: `44.42`
+- News risk score: `34.83`
+- Macro risk score: `36.25`
+- Risk-on score: `19.59`
+- Articles: `37`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T10:30:00+00:00`
+- Day/swing latest: `2026-11-30T10:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `1`
-- macro: articles `24`, risk hits `10`, risk headline rate `0.3333`, policy hits `2`
+- macro: articles `25`, risk hits `11`, risk headline rate `0.36`, policy hits `2`
 
 ## Headlines
 
+- [macro] India’s economy expands 7.9% in the second quarter, beating estimates (Economy)
 - [crypto] Worst November since 2018: Three things to know in Bitcoin this week (Cointelegraph.com News)
 - [macro] Did Nvidia's boss threaten national security? Questions Jensen Huang must answer (BBC News)
 - [macro] Did Nvidia's boss threaten national security? Questions Jensen Huang must answer (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] French Senate advances 2027 budget with higher proposed crypto fines (Cointelegraph.com News)
 - [macro] Kim Jong Un to visit China, says state media (BBC News)
 - [macro] Powerful Alaska earthquake prompts brief tsunami warning (BBC News)
-- [macro] Are you paying too much tax? Here's how to check (BBC News)
