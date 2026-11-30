@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-11-30T09:52:31.267042+00:00`
-- Market context score: `43.29`
-- News risk score: `37.66`
-- Macro risk score: `31.02`
-- Risk-on score: `17.5`
-- Articles: `33`
+- Generated: `2026-11-30T10:07:31.975242+00:00`
+- Market context score: `46.83`
+- News risk score: `33.72`
+- Macro risk score: `26.64`
+- Risk-on score: `20.38`
+- Articles: `35`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-11-30T09:45:00+00:00`
+- Day/swing latest: `2026-11-30T10:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
-- macro: articles `22`, risk hits `8`, risk headline rate `0.2727`, policy hits `2`
+- crypto: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `1`
+- macro: articles `22`, risk hits `6`, risk headline rate `0.1818`, policy hits `2`
 
 ## Headlines
 
-- [macro] Did Jensen Huang threaten national security? Questions Nvidia's boss must answer (BBC News)
-- [macro] Did Jensen Huang threaten national security? Questions Nvidia's boss must answer (BBC News)
+- [crypto] U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] French Senate advances 2027 budget with higher proposed crypto fines (Cointelegraph.com News)
+- [macro] Kim Jong Un to visit China, says state media (BBC News)
+- [macro] Three questions facing Nvidia's Jensen Huang as he appears before Congress (BBC News)
+- [macro] Three questions facing Nvidia's Jensen Huang as he appears before Congress (BBC News)
 - [macro] Are you paying too much tax? Here's how to check (BBC News)
 - [commodity] Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting (Energy)
 - [macro] Chancellor to advise households to consider fixing energy prices ahead of January increase (BBC News)
 - [macro] Why is N Korea's Kim Jong Un going to China? (BBC News)
 - [crypto] Bitcoin ETFs near $6B in outflows before November’s final session (Cointelegraph.com News)
-- [macro] Brazil legend Neymar passes 500 career goals (BBC News)
-- [macro] Flop or fly? How did rugby union's Nations Championship fare in debut year? (BBC News)
-- [macro] Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations (Economy)
