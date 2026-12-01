@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T08:07:32.598387+00:00`
+- Generated: `2026-12-01T08:22:32.758824+00:00`
 - Market context score: `38.44`
 - News risk score: `51.23`
 - Macro risk score: `39.74`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T08:00:00+00:00`
+- Day/swing latest: `2026-12-01T08:15:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `0`
-- macro: articles `18`, risk hits `8`, risk headline rate `0.3889`, policy hits `1`
+- macro: articles `19`, risk hits `10`, risk headline rate `0.4211`, policy hits `1`
 
 ## Headlines
 
-- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
-- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Thames Water's lenders submit last ditch rescue plan (BBC News)
+- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
+- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Pakistan asks Netflix to block Indian content in tit-for-tat move (BBC News)
 - [macro] Post Office Horizon scandal investigation focused on 15 suspects, police say (BBC News)
 - [macro] Eight people arrested in Australia for allegedly assisting fugitive who gunned down police (BBC News)
