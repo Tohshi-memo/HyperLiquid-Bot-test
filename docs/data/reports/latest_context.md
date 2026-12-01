@@ -1,9 +1,9 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T07:52:27.415570+00:00`
-- Market context score: `38.74`
-- News risk score: `50.79`
-- Macro risk score: `39.0`
+- Generated: `2026-12-01T08:07:32.598387+00:00`
+- Market context score: `38.44`
+- News risk score: `51.23`
+- Macro risk score: `39.74`
 - Risk-on score: `21.48`
 - Articles: `34`
 - Polymarket markets: `396`
@@ -18,20 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T07:45:00+00:00`
+- Day/swing latest: `2026-12-01T08:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `0`
-- macro: articles `17`, risk hits `8`, risk headline rate `0.4118`, policy hits `0`
+- macro: articles `18`, risk hits `8`, risk headline rate `0.3889`, policy hits `1`
 
 ## Headlines
 
+- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
+- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Thames Water's lenders submit last ditch rescue plan (BBC News)
 - [macro] Pakistan asks Netflix to block Indian content in tit-for-tat move (BBC News)
-- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
-- [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Post Office Horizon scandal investigation focused on 15 suspects, police say (BBC News)
 - [macro] Eight people arrested in Australia for allegedly assisting fugitive who gunned down police (BBC News)
 - [crypto] Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
