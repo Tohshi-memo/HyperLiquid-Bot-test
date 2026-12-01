@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T17:52:33.285607+00:00`
-- Market context score: `47.5`
-- News risk score: `42.33`
-- Macro risk score: `26.72`
-- Risk-on score: `29.17`
+- Generated: `2026-12-01T18:07:30.294964+00:00`
+- Market context score: `46.03`
+- News risk score: `43.44`
+- Macro risk score: `28.94`
+- Risk-on score: `27.69`
 - Articles: `54`
 - Polymarket markets: `394`
 
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T17:45:00+00:00`
+- Day/swing latest: `2026-12-01T18:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `27`, risk hits `9`, risk headline rate `0.2963`, policy hits `2`
-- macro: articles `27`, risk hits `9`, risk headline rate `0.2222`, policy hits `1`
+- macro: articles `27`, risk hits `12`, risk headline rate `0.2593`, policy hits `1`
 
 ## Headlines
 
+- [macro] UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict (BBC News)
 - [macro] More than 220 migrants die after boat capsizes off Mauritania, official says (BBC News)
 - [crypto] Nvidia CEO faces closed-door congressional panel over China security concerns (Cointelegraph.com News)
 - [crypto] Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [crypto] WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Below-inflation public sector pay would be a 'disgrace', union says (BBC News)
-- [macro] New Ghana banknote to be changed after complaints it featured wrong sister (BBC News)
