@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T22:52:28.945066+00:00`
+- Generated: `2026-12-01T23:07:29.147899+00:00`
 - Market context score: `39.11`
 - News risk score: `49.3`
 - Macro risk score: `33.2`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T22:45:00+00:00`
+- Day/swing latest: `2026-12-01T23:00:00+00:00`
 
 ## News Categories
 
@@ -29,8 +29,8 @@
 
 ## Headlines
 
+- [commodity] House passes BAAJA permitting bill sought by energy, tech sectors (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [commodity] BAAJA permitting bill speeds toward Trump's desk after crucial House vote (Energy)
 - [macro] Mass trial of more than 560 alleged gang members begins in El Salvador (BBC News)
 - [crypto] Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date (Cointelegraph.com News)
 - [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
