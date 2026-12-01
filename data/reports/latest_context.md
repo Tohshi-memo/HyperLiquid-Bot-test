@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T08:22:32.758824+00:00`
-- Market context score: `38.44`
-- News risk score: `51.23`
-- Macro risk score: `39.74`
-- Risk-on score: `21.48`
-- Articles: `34`
+- Generated: `2026-12-01T08:37:27.518161+00:00`
+- Market context score: `38.08`
+- News risk score: `51.0`
+- Macro risk score: `42.0`
+- Risk-on score: `21.33`
+- Articles: `33`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T08:15:00+00:00`
+- Day/swing latest: `2026-12-01T08:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `0`
-- macro: articles `19`, risk hits `10`, risk headline rate `0.4211`, policy hits `1`
+- crypto: articles `15`, risk hits `6`, risk headline rate `0.4`, policy hits `0`
+- macro: articles `17`, risk hits `10`, risk headline rate `0.4706`, policy hits `0`
 
 ## Headlines
 
 - [macro] Thames Water's lenders submit last ditch rescue plan (BBC News)
+- [crypto] Trump Media borrows $450M against Bitcoin to repay convertible debt (Cointelegraph.com News)
 - [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Pakistan asks Netflix to block Indian content in tit-for-tat move (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] The retired Israeli generals protecting Palestinians from West Bank settler attacks (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
