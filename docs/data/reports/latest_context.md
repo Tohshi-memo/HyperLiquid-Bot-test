@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T19:52:38.520291+00:00`
+- Generated: `2026-12-01T20:07:42.242935+00:00`
 - Market context score: `47.65`
 - News risk score: `42.33`
 - Macro risk score: `26.22`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T19:45:00+00:00`
+- Day/swing latest: `2026-12-01T20:00:00+00:00`
 
 ## News Categories
 
@@ -27,8 +27,8 @@
 
 ## Headlines
 
-- [crypto] Cypherpunk brings Zcash mining home with $8M data center deal (Cointelegraph.com News)
 - [macro] Trump’s immigration crackdown is slowing the economy and shrinking the population, report says (Economy)
+- [crypto] Cypherpunk brings Zcash mining home with $8M data center deal (Cointelegraph.com News)
 - [macro] UN tells BBC it's ending support for third country migrants deported from US to Cameroon (BBC News)
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
