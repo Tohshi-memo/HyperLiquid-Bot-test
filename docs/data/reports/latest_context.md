@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T20:52:34.891981+00:00`
-- Market context score: `44.21`
-- News risk score: `44.41`
-- Macro risk score: `27.87`
-- Risk-on score: `24.05`
-- Articles: `51`
+- Generated: `2026-12-01T21:07:41.375643+00:00`
+- Market context score: `42.74`
+- News risk score: `45.81`
+- Macro risk score: `30.08`
+- Risk-on score: `22.8`
+- Articles: `52`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T20:45:00+00:00`
+- Day/swing latest: `2026-12-01T21:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `26`, risk hits `10`, risk headline rate `0.3462`, policy hits `2`
 - macro: articles `25`, risk hits `10`, risk headline rate `0.24`, policy hits `1`
+- policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [policy] Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure (FRB: Press Release - All Releases)
 - [crypto] New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto? (Cointelegraph.com News)
 - [macro] Trump’s immigration crackdown is slowing the economy and shrinking the population, report says (Economy)
 - [crypto] Cypherpunk brings Zcash mining home with $8M data center deal (Cointelegraph.com News)
@@ -36,4 +38,3 @@
 - [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
 - [macro] UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict (BBC News)
 - [macro] More than 220 migrants die after boat capsizes off Mauritania, official says (BBC News)
-- [crypto] Nvidia CEO faces closed-door congressional panel over China security concerns (Cointelegraph.com News)
