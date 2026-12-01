@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-01T16:20:48.872269+00:00`
+- Generated: `2026-12-01T16:25:32.435720+00:00`
 - Flow alert score: `22.32`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `13567295.47`
+- Polymarket 24h volume: `13578905.46`
 - Polymarket volume z-score: `1.33`
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1938943.7155389993` | liquidity: `1066553.08922`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1877496.086312` | liquidity: `308372.20587`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1594927.6812869995` | liquidity: `627812.59525`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `830212.7989999999` | liquidity: `2331012.24323`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `651071.217` | liquidity: `1194136.50578`
-- Will Chuck Schumer be the next Senate Majority Leader? | 24h volume: `293026.00530099997` | liquidity: `112468.35096`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `282597.72924599994` | liquidity: `161958.90118`
-- Will Bitcoin dip to $45,000 by December 31, 2026? | 24h volume: `258009.35414799998` | liquidity: `130864.56347`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1904096.8569679996` | liquidity: `1068250.16229`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1882130.7838930003` | liquidity: `316242.86337`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1668173.6375839994` | liquidity: `620021.39195`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `828780.9909999999` | liquidity: `2330938.06635`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `649348.911` | liquidity: `1195507.4394`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `294898.475693` | liquidity: `166746.07147`
+- Will Chuck Schumer be the next Senate Majority Leader? | 24h volume: `293442.605301` | liquidity: `112020.34535`
+- Will Bitcoin dip to $45,000 by December 31, 2026? | 24h volume: `258197.604148` | liquidity: `130040.66534`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
