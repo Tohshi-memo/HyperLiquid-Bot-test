@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T13:37:26.871537+00:00`
+- Generated: `2026-12-01T13:52:26.825367+00:00`
 - Market context score: `41.8`
 - News risk score: `46.18`
 - Macro risk score: `40.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T13:30:00+00:00`
+- Day/swing latest: `2026-12-01T13:45:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' (BBC News)
+- [macro] Ex-president Duterte defence dismiss death squad accusations as 'folklore' (BBC News)
 - [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
-- [macro] Israeli extremists set fire to churches in West Bank, drawing outrage (BBC News)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan (Cointelegraph.com News)
 - [crypto] Judge backs six-week deadline to return crypto from Binance hack (Cointelegraph.com News)
 - [crypto] Uphold buys DLT Finance to expand into regulated tokenized securities in Europe (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit (BBC News)
 - [crypto] Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Live updates: Bitcoin bounces after disastrous November (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support (Cointelegraph.com News)
