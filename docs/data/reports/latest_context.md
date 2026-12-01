@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T18:52:31.668205+00:00`
+- Generated: `2026-12-01T19:07:30.716344+00:00`
 - Market context score: `47.05`
 - News risk score: `42.63`
 - Macro risk score: `27.29`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T18:45:00+00:00`
+- Day/swing latest: `2026-12-01T19:00:00+00:00`
 
 ## News Categories
 
@@ -27,13 +27,13 @@
 
 ## Headlines
 
+- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
+- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
 - [macro] UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict (BBC News)
 - [macro] More than 220 migrants die after boat capsizes off Mauritania, official says (BBC News)
 - [crypto] Nvidia CEO faces closed-door congressional panel over China security concerns (Cointelegraph.com News)
 - [crypto] Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high (Cointelegraph.com News)
 - [macro] Job openings rose in October to highest level in more than two years (Economy)
-- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
-- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [crypto] WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Below-inflation public sector pay would be a 'disgrace', union says (BBC News)
