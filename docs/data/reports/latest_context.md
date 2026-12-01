@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T05:37:24.570542+00:00`
-- Market context score: `43.83`
-- News risk score: `45.28`
-- Macro risk score: `31.81`
-- Risk-on score: `25.43`
-- Articles: `35`
+- Generated: `2026-12-01T05:52:27.383524+00:00`
+- Market context score: `42.49`
+- News risk score: `47.25`
+- Macro risk score: `31.79`
+- Risk-on score: `24.11`
+- Articles: `36`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T05:30:00+00:00`
+- Day/swing latest: `2026-12-01T05:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- crypto: articles `13`, risk hits `5`, risk headline rate `0.3846`, policy hits `1`
+- crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `1`
 - macro: articles `19`, risk hits `6`, risk headline rate `0.2632`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] China tightens grip on outbound investment as firms grow more cautious of going abroad (Economy)
 - [macro] Greens become official opposition in Australian state for first time (BBC News)
 - [macro] Post Office Horizon scandal investigation focused on 15 suspects, police say (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Pregnant inmate who took police vehicle recaptured in New Mexico (BBC News)
 - [macro] Los Angeles braces for 'life-threatening' storms and flash floods (BBC News)
 - [macro] US issues rare warning over risks of doing business in China (BBC News)
-- [macro] North Korea's Kim Jong Un heads to China for state visit (BBC News)
