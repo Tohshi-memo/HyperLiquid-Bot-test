@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T08:37:27.518161+00:00`
-- Market context score: `38.08`
-- News risk score: `51.0`
-- Macro risk score: `42.0`
-- Risk-on score: `21.33`
+- Generated: `2026-12-01T08:52:38.222395+00:00`
+- Market context score: `39.73`
+- News risk score: `51.5`
+- Macro risk score: `40.42`
+- Risk-on score: `24.81`
 - Articles: `33`
 - Polymarket markets: `396`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T08:30:00+00:00`
+- Day/swing latest: `2026-12-01T08:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `15`, risk hits `6`, risk headline rate `0.4`, policy hits `0`
-- macro: articles `17`, risk hits `10`, risk headline rate `0.4706`, policy hits `0`
+- crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `0`
+- macro: articles `18`, risk hits `10`, risk headline rate `0.4444`, policy hits `0`
 
 ## Headlines
 
 - [macro] Thames Water's lenders submit last ditch rescue plan (BBC News)
+- [macro] South Korea exports more than double in November as chip shipments surge 265% (Economy)
 - [crypto] Trump Media borrows $450M against Bitcoin to repay convertible debt (Cointelegraph.com News)
 - [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
 - [macro] Nvidia's Huang faces national security questions from Congress over alleged China spy (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Eight people arrested in Australia for allegedly assisting fugitive who gunned down police (BBC News)
 - [crypto] Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] The retired Israeli generals protecting Palestinians from West Bank settler attacks (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
