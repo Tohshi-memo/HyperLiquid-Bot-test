@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T10:22:27.436314+00:00`
-- Market context score: `40.26`
-- News risk score: `49.69`
-- Macro risk score: `39.1`
-- Risk-on score: `23.97`
-- Articles: `36`
+- Generated: `2026-12-01T10:37:33.579895+00:00`
+- Market context score: `40.87`
+- News risk score: `49.08`
+- Macro risk score: `37.9`
+- Risk-on score: `24.36`
+- Articles: `37`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T10:15:00+00:00`
+- Day/swing latest: `2026-12-01T10:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `15`, risk hits `7`, risk headline rate `0.4`, policy hits `1`
-- macro: articles `20`, risk hits `11`, risk headline rate `0.4`, policy hits `1`
+- macro: articles `21`, risk hits `11`, risk headline rate `0.381`, policy hits `1`
 
 ## Headlines
 
 - [macro] Euro zone inflation eases from three-year high — but rate hike still looms (Economy)
+- [macro] U2 say death of ex-manager Paul McGuinness is 'incalculable loss' (BBC News)
+- [macro] How Nvidia became a money-making machine worth trillions (BBC News)
+- [macro] How Nvidia became a money-making machine worth trillions (BBC News)
 - [macro] US judge pauses planned firing squad execution of Fort Hood attacker (BBC News)
 - [crypto] WisdomTree wins UK regulatory approval to operate as a registered crypto provider (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects (BBC News)
 - [crypto] French bank’s $133M hack tops November crypto-linked thefts: PeckShield (Cointelegraph.com News)
 - [macro] Below-inflation public sector pay would be a 'disgrace', union says (BBC News)
 - [macro] Thames Water's lenders submit last ditch rescue plan (BBC News)
-- [macro] Nvidia's extraordinary rise from start-up to multi-trillion-dollar company (BBC News)
-- [macro] Nvidia's extraordinary rise from start-up to multi-trillion-dollar company (BBC News)
-- [crypto] Bitcoin ETFs post worst month on record with $6.2B in outflows (Cointelegraph.com News)
