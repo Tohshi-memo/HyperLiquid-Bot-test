@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T15:22:40.055718+00:00`
+- Generated: `2026-12-01T15:37:30.810871+00:00`
 - Market context score: `46.02`
 - News risk score: `43.21`
 - Macro risk score: `29.94`
 - Risk-on score: `27.85`
 - Articles: `54`
-- Polymarket markets: `395`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T15:15:00+00:00`
+- Day/swing latest: `2026-12-01T15:30:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
 - [macro] Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] 'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso (BBC News)
-- [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
 - [crypto] Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Ex-president Duterte defence dismiss death squad accusations as 'folklore' (BBC News)
 - [crypto] Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
