@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T19:37:31.011163+00:00`
-- Market context score: `47.5`
+- Generated: `2026-12-01T19:52:38.520291+00:00`
+- Market context score: `47.65`
 - News risk score: `42.33`
-- Macro risk score: `26.72`
-- Risk-on score: `29.17`
-- Articles: `54`
+- Macro risk score: `26.22`
+- Risk-on score: `29.33`
+- Articles: `55`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T19:30:00+00:00`
+- Day/swing latest: `2026-12-01T19:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `27`, risk hits `9`, risk headline rate `0.2963`, policy hits `2`
-- macro: articles `27`, risk hits `10`, risk headline rate `0.2222`, policy hits `1`
+- macro: articles `28`, risk hits `10`, risk headline rate `0.2143`, policy hits `1`
 
 ## Headlines
 
 - [crypto] Cypherpunk brings Zcash mining home with $8M data center deal (Cointelegraph.com News)
+- [macro] Trump’s immigration crackdown is slowing the economy and shrinking the population, report says (Economy)
 - [macro] UN tells BBC it's ending support for third country migrants deported from US to Cameroon (BBC News)
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
@@ -36,4 +37,3 @@
 - [macro] More than 220 migrants die after boat capsizes off Mauritania, official says (BBC News)
 - [crypto] Nvidia CEO faces closed-door congressional panel over China security concerns (Cointelegraph.com News)
 - [crypto] Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high (Cointelegraph.com News)
-- [macro] Job openings rose in October to highest level in more than two years (Economy)
