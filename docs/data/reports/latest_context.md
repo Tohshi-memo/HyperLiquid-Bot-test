@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T05:52:27.383524+00:00`
-- Market context score: `42.49`
-- News risk score: `47.25`
-- Macro risk score: `31.79`
-- Risk-on score: `24.11`
-- Articles: `36`
+- Generated: `2026-12-01T06:07:28.585035+00:00`
+- Market context score: `43.37`
+- News risk score: `45.95`
+- Macro risk score: `31.77`
+- Risk-on score: `24.97`
+- Articles: `37`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T05:45:00+00:00`
+- Day/swing latest: `2026-12-01T06:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `1`
+- crypto: articles `15`, risk hits `6`, risk headline rate `0.4`, policy hits `1`
 - macro: articles `19`, risk hits `6`, risk headline rate `0.2632`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] China tightens grip on outbound investment as firms grow more cautious of going abroad (Economy)
 - [macro] Greens become official opposition in Australian state for first time (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates (Energy)
 - [macro] Pregnant inmate who took police vehicle recaptured in New Mexico (BBC News)
 - [macro] Los Angeles braces for 'life-threatening' storms and flash floods (BBC News)
-- [macro] US issues rare warning over risks of doing business in China (BBC News)
