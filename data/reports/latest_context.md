@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-01T06:37:28.871561+00:00`
-- Market context score: `40.77`
-- News risk score: `47.29`
-- Macro risk score: `36.69`
-- Risk-on score: `22.18`
-- Articles: `36`
+- Generated: `2026-12-01T06:52:35.977363+00:00`
+- Market context score: `39.4`
+- News risk score: `48.65`
+- Macro risk score: `39.4`
+- Risk-on score: `21.29`
+- Articles: `34`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-01T06:30:00+00:00`
+- Day/swing latest: `2026-12-01T06:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
 - crypto: articles `16`, risk hits `6`, risk headline rate `0.375`, policy hits `1`
-- macro: articles `17`, risk hits `8`, risk headline rate `0.3529`, policy hits `0`
+- macro: articles `15`, risk hits `8`, risk headline rate `0.4`, policy hits `0`
 
 ## Headlines
 
+- [macro] Eight people arrested in Australia for allegedly assisting fugitive who gunned down police (BBC News)
 - [crypto] Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] The retired Israeli generals protecting Palestinians from West Bank settler attacks (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant (Cointelegraph.com News)
 - [crypto] Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates (Energy)
-- [macro] Pregnant inmate who took police vehicle recaptured in New Mexico (BBC News)
