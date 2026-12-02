@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T05:52:33.941190+00:00`
+- Generated: `2026-12-02T06:07:29.910873+00:00`
 - Market context score: `44.25`
 - News risk score: `44.84`
 - Macro risk score: `32.54`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T05:45:00+00:00`
+- Day/swing latest: `2026-12-02T06:00:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [macro] From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich (BBC News)
 - [crypto] Hedge funds have dumped their bitcoin shorts and its not necessarily bullish (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] New York judge bars Kalshi from offering sports contracts to under-21s (Cointelegraph.com News)
 - [crypto] Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,6 +37,5 @@
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [crypto] Ripple and XRP Ledger validators pause lending launch after last-minute checks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich (BBC News)
 - [crypto] Amazon enters open-weight AI race with first frontier model, Ergo (Cointelegraph.com News)
 - [macro] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates (Economy)
