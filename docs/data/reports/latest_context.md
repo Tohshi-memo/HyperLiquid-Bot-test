@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T17:07:38.164345+00:00`
-- Market context score: `39.3`
+- Generated: `2026-12-02T17:22:30.391496+00:00`
+- Market context score: `38.51`
 - News risk score: `50.14`
 - Macro risk score: `40.8`
-- Risk-on score: `22.88`
+- Risk-on score: `21.11`
 - Articles: `53`
 - Polymarket markets: `392`
 
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T17:00:00+00:00`
+- Day/swing latest: `2026-12-02T17:15:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
+- [macro] Paraguay's ex-first lady charged with money laundering after Ueno bank collapse (BBC News)
+- [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
+- [crypto] Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks (Cointelegraph.com News)
 - [commodity] Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade (Energy)
 - [macro] Chile judge frees French athletes held after posing at off-bounds geoglyph (BBC News)
 - [crypto] Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
 - [macro] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Two children and police officer killed by man in New Jersey (BBC News)
-- [crypto] Crypto Long & Short: Stablecoin supply is flat, but payments are up 45% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
