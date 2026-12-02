@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T16:07:37.259160+00:00`
+- Generated: `2026-12-02T16:22:49.471725+00:00`
 - Market context score: `42.09`
 - News risk score: `47.44`
 - Macro risk score: `38.88`
 - Risk-on score: `26.06`
 - Articles: `57`
-- Polymarket markets: `391`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T16:00:00+00:00`
+- Day/swing latest: `2026-12-02T16:15:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
+- [macro] Two children and police officer killed by man in New Jersey (BBC News)
 - [crypto] Crypto Long & Short: Stablecoin supply is flat, but payments are up 45% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Two children and police officer killed by man in New Jersey (BBC News)
-- [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
 - [crypto] SBI-backed B2C2 wins New York crypto license as it expands on Wall Street (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Private companies added 76,000 jobs in November, close to expectations (Economy)
