@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T00:07:45.506853+00:00`
-- Market context score: `38.24`
-- News risk score: `50.65`
-- Macro risk score: `32.72`
-- Risk-on score: `17.89`
-- Articles: `46`
+- Generated: `2026-12-02T00:22:38.845719+00:00`
+- Market context score: `36.36`
+- News risk score: `52.85`
+- Macro risk score: `33.98`
+- Risk-on score: `16.04`
+- Articles: `45`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T00:00:00+00:00`
+- Day/swing latest: `2026-12-02T00:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `24`, risk hits `11`, risk headline rate `0.4583`, policy hits `2`
-- macro: articles `20`, risk hits `8`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `22`, risk hits `11`, risk headline rate `0.5`, policy hits `1`
+- macro: articles `21`, risk hits `9`, risk headline rate `0.2857`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away (BBC News)
 - [crypto] Warren Buffett, billionaire investor and Berkshire icon, dies at 96 (Cointelegraph.com News)
 - [commodity] House passes BAAJA permitting bill sought by energy, tech sectors (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,5 +38,4 @@
 - [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
 - [crypto] U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Binance admits delay in firing executive over suspicious transfers (Cointelegraph.com News)
-- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
 - [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
