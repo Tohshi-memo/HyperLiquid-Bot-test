@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T13:37:30.697772+00:00`
-- Market context score: `48.76`
-- News risk score: `41.65`
-- Macro risk score: `38.45`
-- Risk-on score: `35.82`
-- Articles: `47`
+- Generated: `2026-12-02T13:52:42.752959+00:00`
+- Market context score: `46.69`
+- News risk score: `43.56`
+- Macro risk score: `37.49`
+- Risk-on score: `32.49`
+- Articles: `48`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T13:30:00+00:00`
+- Day/swing latest: `2026-12-02T13:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `21`, risk hits `4`, risk headline rate `0.1905`, policy hits `2`
-- macro: articles `25`, risk hits `12`, risk headline rate `0.4`, policy hits `1`
+- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `2`
+- macro: articles `26`, risk hits `12`, risk headline rate `0.3846`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung (Cointelegraph.com News)
+- [macro] Private companies added 76,000 jobs in November, close to expectations (Economy)
 - [macro] Where will Warren Buffett's billions go? (BBC News)
 - [macro] Where will Warren Buffett's billions go? (BBC News)
 - [crypto] Live updates: Bitcoin holding near $60,000 with interest rates back on the rise (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] At least a fifth of French adults have dabbled in crypto, AMF finds (Cointelegraph.com News)
 - [crypto] Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] California officials vote to strip John Wayne's name from airport (BBC News)
-- [macro] Why a campaign for children to pray at dawn is dividing Algeria (BBC News)
-- [crypto] Dutch cop jailed for stealing crypto using police records (Cointelegraph.com News)
-- [crypto] Russia's top stock exchange logs only 50 crypto trades on first day (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
