@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T17:52:34.024179+00:00`
-- Market context score: `38.51`
-- News risk score: `50.14`
-- Macro risk score: `40.8`
-- Risk-on score: `21.11`
-- Articles: `53`
-- Polymarket markets: `392`
+- Generated: `2026-12-02T18:07:34.590978+00:00`
+- Market context score: `37.36`
+- News risk score: `51.56`
+- Macro risk score: `40.78`
+- Risk-on score: `19.74`
+- Articles: `54`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T17:45:00+00:00`
+- Day/swing latest: `2026-12-02T18:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `2`
+- crypto: articles `26`, risk hits `9`, risk headline rate `0.3462`, policy hits `2`
 - macro: articles `27`, risk hits `15`, risk headline rate `0.4444`, policy hits `1`
 
 ## Headlines
 
+- [macro] Trump condemns decision to strip John Wayne's name from California airport (BBC News)
 - [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
+- [crypto] Frozen USD1 from Binance hack returned to exchange (Cointelegraph.com News)
 - [macro] Paraguay's ex-first lady charged with money laundering after Ueno bank collapse (BBC News)
 - [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
 - [crypto] Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Chile judge frees French athletes held after posing at off-bounds geoglyph (BBC News)
 - [crypto] Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says (BBC News)
-- [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
-- [macro] Two children and police officer killed by man in New Jersey (BBC News)
