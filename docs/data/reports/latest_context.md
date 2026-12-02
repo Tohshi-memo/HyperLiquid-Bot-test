@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T19:37:37.754040+00:00`
-- Market context score: `38.91`
-- News risk score: `49.9`
-- Macro risk score: `39.82`
-- Risk-on score: `21.43`
-- Articles: `54`
+- Generated: `2026-12-02T19:52:39.356824+00:00`
+- Market context score: `38.06`
+- News risk score: `50.98`
+- Macro risk score: `39.79`
+- Risk-on score: `20.45`
+- Articles: `56`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T19:30:00+00:00`
+- Day/swing latest: `2026-12-02T19:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `2`
+- crypto: articles `27`, risk hits `9`, risk headline rate `0.3333`, policy hits `2`
 - macro: articles `27`, risk hits `15`, risk headline rate `0.4444`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] California calls out Kalshi as illegal gambling operation in latest state lawsuit (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform (Energy)
 - [crypto] South Korean parliament passes bill delaying crypto tax until 2029 (Cointelegraph.com News)
 - [macro] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Frozen USD1 from Binance hack returned to exchange (Cointelegraph.com News)
 - [macro] Paraguay's ex-first lady charged with money laundering after Ueno bank collapse (BBC News)
 - [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
-- [crypto] Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks (Cointelegraph.com News)
-- [commodity] Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade (Energy)
