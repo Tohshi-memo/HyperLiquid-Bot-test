@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T09:22:29.387069+00:00`
+- Generated: `2026-12-02T09:37:33.380296+00:00`
 - Market context score: `45.41`
 - News risk score: `44.5`
 - Macro risk score: `32.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T09:15:00+00:00`
+- Day/swing latest: `2026-12-02T09:30:00+00:00`
 
 ## News Categories
 
@@ -28,11 +28,11 @@
 
 ## Headlines
 
+- [macro] Ugandan music legend Jose Chameleone dies aged 47 (BBC News)
 - [crypto] Bitcoin ETF outflow streak nears record as holders face 25% losses (Cointelegraph.com News)
 - [macro] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates (Economy)
 - [macro] Chinese cuisine gains Unesco cultural heritage status (BBC News)
 - [crypto] World’s second-largest Perp DEX opens registrations for its VAR token airdrop (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Ugandan music legend Jose Chameleone dies aged 47 (BBC News)
 - [macro] Chinese man to be charged with murder after pushing woman onto Tokyo train tracks (BBC News)
 - [crypto] Kalshi to stop taking sports bets from New Yorkers under 21 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
