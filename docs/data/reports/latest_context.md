@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T10:52:34.759299+00:00`
+- Generated: `2026-12-02T11:07:27.037286+00:00`
 - Market context score: `41.83`
 - News risk score: `46.08`
 - Macro risk score: `40.33`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T10:45:00+00:00`
+- Day/swing latest: `2026-12-02T11:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `0`
-- macro: articles `24`, risk hits `12`, risk headline rate `0.4167`, policy hits `1`
+- macro: articles `25`, risk hits `13`, risk headline rate `0.44`, policy hits `1`
 
 ## Headlines
 
+- [macro] Open second bank account in case of cyber shutdown, Britons told (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
+- [macro] UK to sanction 'Russia's answer' to Starlink satellite system (BBC News)
 - [crypto] Trump-backed World Liberty faces OCC review over USD1 depeg (Cointelegraph.com News)
 - [macro] US considering new Arctic strategy that would push allies to ramp up security spending (BBC News)
 - [macro] Several injured in fire at Central African Republic facility housing US-deported migrants (BBC News)
 - [crypto] Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs (Cointelegraph.com News)
 - [macro] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (BBC News)
 - [macro] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (BBC News)
-- [macro] Ugandan music legend Jose Chameleone dies aged 47 (BBC News)
-- [macro] North Korea vows to make China ties top foreign policy priority in historic meeting (Economy)
