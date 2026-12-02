@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T14:22:37.239822+00:00`
+- Generated: `2026-12-02T14:37:50.140832+00:00`
 - Market context score: `47.14`
 - News risk score: `43.95`
 - Macro risk score: `35.22`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T14:15:00+00:00`
+- Day/swing latest: `2026-12-02T14:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
+- [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [crypto] Why crypto companies are rushing to get national bank status (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Open second bank account in case of cyber shutdown, Britons told (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung (Cointelegraph.com News)
-- [macro] Where will Warren Buffett's billions go? (BBC News)
-- [macro] Where will Warren Buffett's billions go? (BBC News)
