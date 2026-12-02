@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T22:52:25.382064+00:00`
-- Market context score: `35.95`
-- News risk score: `52.7`
-- Macro risk score: `38.77`
-- Risk-on score: `16.81`
-- Articles: `54`
+- Generated: `2026-12-02T23:07:26.826703+00:00`
+- Market context score: `34.66`
+- News risk score: `53.12`
+- Macro risk score: `38.8`
+- Risk-on score: `14.32`
+- Articles: `53`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T22:45:00+00:00`
+- Day/swing latest: `2026-12-02T23:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `28`, risk hits `11`, risk headline rate `0.3929`, policy hits `4`
+- crypto: articles `27`, risk hits `11`, risk headline rate `0.4074`, policy hits `4`
 - macro: articles `24`, risk hits `13`, risk headline rate `0.4167`, policy hits `0`
 
 ## Headlines
 
+- [macro] US Supreme Court weighs state bans on assault-style rifles (BBC News)
 - [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
 - [macro] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say (BBC News)
-- [macro] US Supreme Court weighs state bans on assault-style rifles (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares (Cointelegraph.com News)
 - [macro] Government confirm 'historic' £1.7bn rail fleet deal (BBC News)
