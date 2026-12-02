@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T00:37:29.973782+00:00`
-- Market context score: `37.57`
-- News risk score: `51.55`
-- Macro risk score: `34.01`
-- Risk-on score: `17.65`
-- Articles: `44`
+- Generated: `2026-12-02T00:52:24.404072+00:00`
+- Market context score: `36.9`
+- News risk score: `52.01`
+- Macro risk score: `35.66`
+- Risk-on score: `17.18`
+- Articles: `43`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T00:30:00+00:00`
+- Day/swing latest: `2026-12-02T00:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `21`, risk hits `10`, risk headline rate `0.4762`, policy hits `1`
-- macro: articles `21`, risk hits `9`, risk headline rate `0.2857`, policy hits `0`
+- crypto: articles `19`, risk hits `9`, risk headline rate `0.4737`, policy hits `1`
+- macro: articles `22`, risk hits `10`, risk headline rate `0.3182`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Could hackers take control of your car? (BBC News)
 - [macro] Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away (BBC News)
 - [crypto] Warren Buffett, billionaire investor and Berkshire icon, dies at 96 (Cointelegraph.com News)
 - [commodity] House passes BAAJA permitting bill sought by energy, tech sectors (Energy)
@@ -38,4 +39,3 @@
 - [macro] Discount retailer Poundstretcher up for sale, boss tells staff (BBC News)
 - [crypto] U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Binance admits delay in firing executive over suspicious transfers (Cointelegraph.com News)
-- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
