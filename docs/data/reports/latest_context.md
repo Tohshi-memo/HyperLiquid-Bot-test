@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T15:52:33.024779+00:00`
-- Market context score: `41.63`
-- News risk score: `47.9`
-- Macro risk score: `38.91`
-- Risk-on score: `25.43`
-- Articles: `55`
-- Polymarket markets: `392`
+- Generated: `2026-12-02T16:07:37.259160+00:00`
+- Market context score: `42.09`
+- News risk score: `47.44`
+- Macro risk score: `38.88`
+- Risk-on score: `26.06`
+- Articles: `57`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T15:45:00+00:00`
+- Day/swing latest: `2026-12-02T16:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `25`, risk hits `7`, risk headline rate `0.28`, policy hits `2`
+- crypto: articles `27`, risk hits `7`, risk headline rate `0.2593`, policy hits `2`
 - macro: articles `29`, risk hits `15`, risk headline rate `0.4138`, policy hits `1`
 
 ## Headlines
 
-- [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
+- [crypto] Crypto Long & Short: Stablecoin supply is flat, but payments are up 45% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Two children and police officer killed by man in New Jersey (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
 - [crypto] SBI-backed B2C2 wins New York crypto license as it expands on Wall Street (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [macro] Paraguay's ex-first lady arrested in wake of bank collapse (BBC News)
 - [macro] Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars (BBC News)
 - [crypto] EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack (Cointelegraph.com News)
-- [macro] South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town (BBC News)
-- [macro] Decision on Rosebank oil field likely to be pushed into next year, MPs believe (BBC News)
