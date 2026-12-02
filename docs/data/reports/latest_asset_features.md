@@ -2,8 +2,8 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2026-12-02T06:52:27.864665+00:00`
-- Observed: `2026-12-02T06:45:00+00:00`
+- Generated: `2026-12-02T07:07:29.568913+00:00`
+- Observed: `2026-12-02T07:00:00+00:00`
 - Assets: `1774`
 
 ## Top Activity
@@ -13,18 +13,18 @@ Individual asset screen for drilling down from class-level signals.
 - `#493090` unknown price `0.49972` 4h `0.0` vol `0.0` relationship `market_context_high->#493090_24h`
 - `@1043` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1043_4h`
 - `#14890` unknown price `0.006375` 4h `0.0` vol `0.0` relationship `market_context_high->#14890_4h`
-- `#525130` unknown price `0.093395` 4h `4.5388` vol `0.0` relationship `market_context_high->#525130_1h`
+- `#525130` unknown price `0.094125` 4h `5.3559` vol `0.0` relationship `market_context_high->#525130_1h`
 - `#493101` unknown price `0.239855` 4h `0.0` vol `0.0` relationship `market_context_high->#493101_24h`
 - `@1050` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1050_24h`
 - `#199890` unknown price `0.004` 4h `0.0` vol `0.0` relationship `market_context_high->#199890_24h`
-- `#114990` unknown price `0.01819` 4h `0.0` vol `0.0` relationship `market_context_high->#114990_1h`
+- `#114990` unknown price `0.017795` 4h `-2.1715` vol `0.0` relationship `market_context_high->#114990_1h`
 - `#493050` unknown price `0.49972` 4h `0.0` vol `0.0` relationship `market_context_high->#493050_24h`
-- `#493810` unknown price `0.5` 4h `232.2259` vol `0.0` relationship `market_context_high->#493810_4h`
+- `#525870` unknown price `0.77173` 4h `0.0992` vol `0.0` relationship `market_context_high->#525870_4h`
+- `#493810` unknown price `0.5` 4h `257.1429` vol `0.0` relationship `market_context_high->#493810_4h`
 - `#493820` unknown price `0.49972` 4h `490.2321` vol `0.0` relationship `market_context_high->#493820_4h`
-- `#525870` unknown price `0.768595` 4h `-0.1727` vol `0.0` relationship `market_context_high->#525870_4h`
 - `@1041` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1041_4h`
-- `#493830` unknown price `0.5` 4h `3.7344` vol `0.0` relationship `market_context_high->#493830_4h`
+- `#493830` unknown price `0.48` 4h `4.2345` vol `0.0` relationship `market_context_high->#493830_4h`
 - `@1042` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1042_24h`
-- `@1055` unknown price `0.13` 4h `0.0` vol `0.0` relationship `market_context_high->@1055_24h`
 - `#493061` unknown price `0.49972` 4h `0.0` vol `0.0` relationship `market_context_high->#493061_24h`
-- `#525860` unknown price `0.833095` 4h `-0.394` vol `0.0` relationship `market_context_high->#525860_4h`
+- `@1055` unknown price `0.13` 4h `0.0` vol `0.0` relationship `market_context_high->@1055_24h`
+- `#525860` unknown price `0.833315` 4h `-0.2203` vol `0.0` relationship `market_context_high->#525860_4h`
