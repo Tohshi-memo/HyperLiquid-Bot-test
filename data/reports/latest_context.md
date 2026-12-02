@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T23:22:25.987613+00:00`
-- Market context score: `35.02`
-- News risk score: `52.47`
+- Generated: `2026-12-02T23:37:29.801783+00:00`
+- Market context score: `33.76`
+- News risk score: `54.13`
 - Macro risk score: `38.47`
-- Risk-on score: `14.44`
+- Risk-on score: `13.04`
 - Articles: `51`
 - Polymarket markets: `393`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T23:15:00+00:00`
+- Day/swing latest: `2026-12-02T23:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `27`, risk hits `11`, risk headline rate `0.4074`, policy hits `4`
+- crypto: articles `27`, risk hits `12`, risk headline rate `0.4444`, policy hits `4`
 - macro: articles `22`, risk hits `12`, risk headline rate `0.4091`, policy hits `0`
 
 ## Headlines
 
+- [macro] What we've learned and what we still don't know as Jensen Huang appears for public hearing (BBC News)
+- [crypto] ApeCoin drops 18% after exploiter turns 1 APE into $9.9M (Cointelegraph.com News)
 - [macro] US Supreme Court divided over bans on assault-style rifles used in many mass shootings (BBC News)
 - [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
 - [macro] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Government confirm 'historic' £1.7bn rail fleet deal (BBC News)
 - [crypto] NSA urges immediate shift to quantum-resistant security after AI breakthroughs (Cointelegraph.com News)
 - [macro] Ford recalls more than 700,000 cars due to potential carbon monoxide leaks (BBC News)
-- [crypto] Brazil probes former economy minister over alleged crypto Ponzi scheme: Report (Cointelegraph.com News)
-- [macro] Confusion as hundreds feared dead in boat incident off Mauritania (BBC News)
