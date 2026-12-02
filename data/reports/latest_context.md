@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T14:52:29.416102+00:00`
-- Market context score: `47.14`
-- News risk score: `43.95`
-- Macro risk score: `35.22`
-- Risk-on score: `32.95`
-- Articles: `50`
+- Generated: `2026-12-02T15:07:36.662183+00:00`
+- Market context score: `45.74`
+- News risk score: `45.42`
+- Macro risk score: `34.39`
+- Risk-on score: `30.77`
+- Articles: `52`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T14:45:00+00:00`
+- Day/swing latest: `2026-12-02T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `23`, risk hits `6`, risk headline rate `0.2609`, policy hits `2`
-- macro: articles `26`, risk hits `11`, risk headline rate `0.3462`, policy hits `1`
+- crypto: articles `24`, risk hits `7`, risk headline rate `0.2917`, policy hits `2`
+- macro: articles `27`, risk hits `11`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [crypto] EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack (Cointelegraph.com News)
+- [macro] South Africa police investigate after 122 bodies found in Cape Town (BBC News)
 - [macro] Open second bank account in case of cyber shutdown, Britons told (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Private companies added 76,000 jobs in November, close to expectations (Economy)
 - [macro] EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung (Cointelegraph.com News)
