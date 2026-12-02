@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T16:22:49.471725+00:00`
+- Generated: `2026-12-02T16:37:36.994749+00:00`
 - Market context score: `42.09`
 - News risk score: `47.44`
 - Macro risk score: `38.88`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T16:15:00+00:00`
+- Day/swing latest: `2026-12-02T16:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Two children and police officer killed by man in New Jersey (BBC News)
 - [crypto] Crypto Long & Short: Stablecoin supply is flat, but payments are up 45% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] Private companies added 76,000 jobs in November, close to expectations (Economy)
 - [macro] Paraguay's ex-first lady arrested in wake of bank collapse (BBC News)
 - [macro] Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars (BBC News)
-- [crypto] EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack (Cointelegraph.com News)
