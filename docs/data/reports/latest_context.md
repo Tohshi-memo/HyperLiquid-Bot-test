@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T13:22:43.141787+00:00`
-- Market context score: `48.55`
-- News risk score: `41.84`
-- Macro risk score: `38.47`
-- Risk-on score: `35.54`
-- Articles: `46`
-- Polymarket markets: `392`
+- Generated: `2026-12-02T13:37:30.697772+00:00`
+- Market context score: `48.76`
+- News risk score: `41.65`
+- Macro risk score: `38.45`
+- Risk-on score: `35.82`
+- Articles: `47`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T13:15:00+00:00`
+- Day/swing latest: `2026-12-02T13:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `20`, risk hits `4`, risk headline rate `0.2`, policy hits `2`
+- crypto: articles `21`, risk hits `4`, risk headline rate `0.1905`, policy hits `2`
 - macro: articles `25`, risk hits `12`, risk headline rate `0.4`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung (Cointelegraph.com News)
 - [macro] Where will Warren Buffett's billions go? (BBC News)
 - [macro] Where will Warren Buffett's billions go? (BBC News)
 - [crypto] Live updates: Bitcoin holding near $60,000 with interest rates back on the rise (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] Why a campaign for children to pray at dawn is dividing Algeria (BBC News)
 - [crypto] Dutch cop jailed for stealing crypto using police records (Cointelegraph.com News)
 - [crypto] Russia's top stock exchange logs only 50 crypto trades on first day (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Spot bitcoin ETF outflow streak hits 10 days as price rebound fades (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
