@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T09:37:33.380296+00:00`
-- Market context score: `45.41`
-- News risk score: `44.5`
-- Macro risk score: `32.71`
-- Risk-on score: `28.62`
-- Articles: `35`
-- Polymarket markets: `394`
+- Generated: `2026-12-02T09:52:32.175589+00:00`
+- Market context score: `41.5`
+- News risk score: `47.14`
+- Macro risk score: `38.01`
+- Risk-on score: `24.16`
+- Articles: `40`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T09:30:00+00:00`
+- Day/swing latest: `2026-12-02T09:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `14`, risk hits `5`, risk headline rate `0.3571`, policy hits `1`
-- macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `0`
+- macro: articles `24`, risk hits `11`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
+- [macro] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (BBC News)
+- [macro] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (BBC News)
 - [macro] Ugandan music legend Jose Chameleone dies aged 47 (BBC News)
+- [macro] North Korea vows to make China ties top foreign policy priority in historic meeting (Economy)
+- [macro] Britons advised to open second bank account in case of cyber attack (BBC News)
 - [crypto] Bitcoin ETF outflow streak nears record as holders face 25% losses (Cointelegraph.com News)
 - [macro] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates (Economy)
 - [macro] Chinese cuisine gains Unesco cultural heritage status (BBC News)
 - [crypto] World’s second-largest Perp DEX opens registrations for its VAR token airdrop (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Chinese man to be charged with murder after pushing woman onto Tokyo train tracks (BBC News)
-- [crypto] Kalshi to stop taking sports bets from New Yorkers under 21 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [commodity] Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade (Energy)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
+- [macro] 'Like Hogwarts' - why rising female tennis stars are off to US colleges (BBC News)
