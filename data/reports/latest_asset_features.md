@@ -2,8 +2,8 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2026-12-02T07:22:26.135922+00:00`
-- Observed: `2026-12-02T07:15:00+00:00`
+- Generated: `2026-12-02T07:37:33.469497+00:00`
+- Observed: `2026-12-02T07:30:00+00:00`
 - Assets: `1774`
 
 ## Top Activity
@@ -19,12 +19,12 @@ Individual asset screen for drilling down from class-level signals.
 - `#199890` unknown price `0.004` 4h `0.0` vol `0.0` relationship `market_context_high->#199890_24h`
 - `#114990` unknown price `0.017795` 4h `-2.1715` vol `0.0` relationship `market_context_high->#114990_1h`
 - `#493050` unknown price `0.49972` 4h `0.0` vol `0.0` relationship `market_context_high->#493050_24h`
-- `#525870` unknown price `0.77126` 4h `-0.7968` vol `0.0` relationship `market_context_high->#525870_4h`
+- `#525870` unknown price `0.774615` 4h `0.117` vol `0.0` relationship `market_context_high->#525870_4h`
 - `#493810` unknown price `0.5` 4h `287.5969` vol `0.0` relationship `market_context_high->#493810_4h`
-- `#493820` unknown price `0.49972` 4h `490.2321` vol `0.0` relationship `market_context_high->#493820_4h`
 - `@1041` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1041_4h`
-- `#493830` unknown price `0.456` 4h `2.5872` vol `0.0` relationship `market_context_high->#493830_4h`
+- `#493830` unknown price `0.5` 4h `12.3596` vol `0.0` relationship `market_context_high->#493830_4h`
+- `#493820` unknown price `0.49972` 4h `490.2321` vol `0.0` relationship `market_context_high->#493820_4h`
 - `@1042` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1042_24h`
 - `#493061` unknown price `0.49972` 4h `0.0` vol `0.0` relationship `market_context_high->#493061_24h`
 - `@1055` unknown price `0.13` 4h `0.0` vol `0.0` relationship `market_context_high->@1055_24h`
-- `#525860` unknown price `0.833185` 4h `-0.2932` vol `0.0` relationship `market_context_high->#525860_4h`
+- `#525860` unknown price `0.834255` 4h `0.1663` vol `0.0` relationship `market_context_high->#525860_4h`
