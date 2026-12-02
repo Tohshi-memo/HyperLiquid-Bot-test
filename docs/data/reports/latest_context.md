@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T21:07:28.545144+00:00`
-- Market context score: `35.53`
-- News risk score: `53.44`
-- Macro risk score: `41.68`
-- Risk-on score: `17.6`
-- Articles: `55`
+- Generated: `2026-12-02T21:22:29.367307+00:00`
+- Market context score: `35.09`
+- News risk score: `53.72`
+- Macro risk score: `42.74`
+- Risk-on score: `17.26`
+- Articles: `54`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T21:00:00+00:00`
+- Day/swing latest: `2026-12-02T21:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `27`, risk hits `10`, risk headline rate `0.3704`, policy hits `4`
-- macro: articles `26`, risk hits `15`, risk headline rate `0.4615`, policy hits `1`
+- macro: articles `25`, risk hits `15`, risk headline rate `0.48`, policy hits `1`
 
 ## Headlines
 
+- [macro] German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say (BBC News)
 - [macro] Confusion as hundreds feared dead in boat incident off Mauritania (BBC News)
 - [commodity] Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform (Energy)
 - [crypto] Why Coinbase took its stablecoin rewards case to the Fed (Cointelegraph.com News)
@@ -35,6 +36,5 @@
 - [crypto] Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] California calls out Kalshi as illegal gambling operation in latest state lawsuit (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] South Korean parliament passes bill delaying crypto tax until 2029 (Cointelegraph.com News)
-- [macro] German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says (BBC News)
 - [macro] Trump condemns decision to strip John Wayne's name from California airport (BBC News)
 - [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
