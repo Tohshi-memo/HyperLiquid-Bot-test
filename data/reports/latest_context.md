@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T10:07:27.948670+00:00`
-- Market context score: `42.14`
-- News risk score: `46.31`
-- Macro risk score: `37.99`
-- Risk-on score: `24.87`
-- Articles: `41`
+- Generated: `2026-12-02T10:22:28.141875+00:00`
+- Market context score: `43.49`
+- News risk score: `44.44`
+- Macro risk score: `37.07`
+- Risk-on score: `25.95`
+- Articles: `40`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T10:00:00+00:00`
+- Day/swing latest: `2026-12-02T10:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
-- macro: articles `24`, risk hits `11`, risk headline rate `0.375`, policy hits `0`
+- crypto: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
+- macro: articles `25`, risk hits `11`, risk headline rate `0.36`, policy hits `0`
 
 ## Headlines
 
+- [macro] Several injured in fire at Central African Republic facility housing US-deported migrants (BBC News)
 - [crypto] Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs (Cointelegraph.com News)
 - [macro] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (BBC News)
 - [macro] Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin ETF outflow streak nears record as holders face 25% losses (Cointelegraph.com News)
 - [macro] Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates (Economy)
 - [macro] Chinese cuisine gains Unesco cultural heritage status (BBC News)
-- [crypto] World’s second-largest Perp DEX opens registrations for its VAR token airdrop (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
