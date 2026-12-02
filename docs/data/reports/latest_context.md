@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T14:37:50.140832+00:00`
+- Generated: `2026-12-02T14:52:29.416102+00:00`
 - Market context score: `47.14`
 - News risk score: `43.95`
 - Macro risk score: `35.22`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T14:30:00+00:00`
+- Day/swing latest: `2026-12-02T14:45:00+00:00`
 
 ## News Categories
 
@@ -28,11 +28,11 @@
 
 ## Headlines
 
+- [macro] Open second bank account in case of cyber shutdown, Britons told (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [macro] Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal (BBC News)
 - [crypto] Why crypto companies are rushing to get national bank status (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Open second bank account in case of cyber shutdown, Britons told (BBC News)
 - [macro] Private companies added 76,000 jobs in November, close to expectations (Economy)
 - [macro] EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
