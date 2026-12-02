@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T15:07:36.662183+00:00`
+- Generated: `2026-12-02T15:22:41.994109+00:00`
 - Market context score: `45.74`
 - News risk score: `45.42`
 - Macro risk score: `34.39`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T15:00:00+00:00`
+- Day/swing latest: `2026-12-02T15:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars (BBC News)
 - [crypto] EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack (Cointelegraph.com News)
 - [macro] South Africa police investigate after 122 bodies found in Cape Town (BBC News)
 - [macro] Open second bank account in case of cyber shutdown, Britons told (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Private companies added 76,000 jobs in November, close to expectations (Economy)
 - [macro] EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
