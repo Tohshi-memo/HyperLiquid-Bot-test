@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T06:37:24.684692+00:00`
-- Market context score: `42.21`
-- News risk score: `44.79`
-- Macro risk score: `35.29`
-- Risk-on score: `22.73`
-- Articles: `34`
+- Generated: `2026-12-02T06:52:27.864665+00:00`
+- Market context score: `41.38`
+- News risk score: `45.6`
+- Macro risk score: `36.91`
+- Risk-on score: `22.17`
+- Articles: `35`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T06:30:00+00:00`
+- Day/swing latest: `2026-12-02T06:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `1`
 - macro: articles `20`, risk hits `6`, risk headline rate `0.3`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [commodity] Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich (BBC News)
 - [crypto] Hedge funds have dumped their bitcoin shorts and its not necessarily bullish (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -38,4 +39,3 @@
 - [macro] Watch: How Warren Buffett became a billionaire through investing (BBC News)
 - [macro] Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal (BBC News)
 - [macro] Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal (BBC News)
-- [macro] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy (BBC News)
