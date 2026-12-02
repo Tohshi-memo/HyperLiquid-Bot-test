@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-02T21:22:29.367307+00:00`
+- Generated: `2026-12-02T21:37:31.671054+00:00`
 - Market context score: `35.09`
 - News risk score: `53.72`
 - Macro risk score: `42.74`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-02T21:15:00+00:00`
+- Day/swing latest: `2026-12-02T21:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Ford recalls more than 700,000 cars due to potential carbon monoxide leaks (BBC News)
 - [macro] German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say (BBC News)
 - [macro] Confusion as hundreds feared dead in boat incident off Mauritania (BBC News)
 - [commodity] Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform (Energy)
@@ -37,4 +38,3 @@
 - [crypto] California calls out Kalshi as illegal gambling operation in latest state lawsuit (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] South Korean parliament passes bill delaying crypto tax until 2029 (Cointelegraph.com News)
 - [macro] Trump condemns decision to strip John Wayne's name from California airport (BBC News)
-- [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
