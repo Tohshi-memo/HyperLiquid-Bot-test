@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T03:07:30.874731+00:00`
+- Generated: `2026-12-03T03:22:42.372502+00:00`
 - Market context score: `37.75`
 - News risk score: `48.54`
 - Macro risk score: `30.46`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T03:00:00+00:00`
+- Day/swing latest: `2026-12-03T03:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (Economy)
 - [crypto] California becomes 14th state to sue Kalshi over sports contracts (Cointelegraph.com News)
 - [macro] What we've learned and what we still don't know as Jensen Huang appears for public hearing (BBC News)
 - [macro] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
 - [crypto] ApeCoin drops 18% after exploiter turns 1 APE into $9.9M (Cointelegraph.com News)
 - [macro] US Supreme Court divided over bans on assault-style rifles used in many mass shootings (BBC News)
-- [macro] Decision on Rosebank oil field likely to be pushed into next year (BBC News)
