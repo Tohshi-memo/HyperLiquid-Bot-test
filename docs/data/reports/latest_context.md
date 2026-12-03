@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T20:37:24.808519+00:00`
+- Generated: `2026-12-03T20:52:38.428231+00:00`
 - Market context score: `49.93`
 - News risk score: `40.84`
 - Macro risk score: `26.29`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T20:30:00+00:00`
+- Day/swing latest: `2026-12-03T20:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [crypto] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China (Cointelegraph.com News)
 - [commodity] Trump signs permit reform law to speed energy projects, streamline environmental reviews (Energy)
+- [crypto] Nvidia CEO tells Senate he believes company’s chips are being smuggled to China (Cointelegraph.com News)
 - [macro] Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing (BBC News)
 - [macro] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (BBC News)
 - [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
