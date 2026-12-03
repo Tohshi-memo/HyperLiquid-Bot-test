@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T07:22:25.960619+00:00`
-- Market context score: `44.0`
-- News risk score: `42.88`
-- Macro risk score: `27.61`
-- Risk-on score: `22.2`
-- Articles: `38`
+- Generated: `2026-12-03T07:37:28.634824+00:00`
+- Market context score: `43.36`
+- News risk score: `42.83`
+- Macro risk score: `29.53`
+- Risk-on score: `21.47`
+- Articles: `40`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T07:15:00+00:00`
+- Day/swing latest: `2026-12-03T07:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `6`, risk headline rate `0.375`, policy hits `3`
-- macro: articles `20`, risk hits `7`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `3`
+- macro: articles `21`, risk hits `8`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [crypto] U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] 'My seven siblings secretly left for Canary Islands, they all died' (BBC News)
 - [macro] 'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms (BBC News)
 - [macro] Petrol prices fall 16p in November in biggest monthly drop on record (BBC News)
 - [crypto] Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [crypto] Ex-White House crypto adviser leaves door open to partial CLARITY revival (Cointelegraph.com News)
 - [crypto] Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
-- [crypto] Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing (BBC News)
