@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T13:07:31.778555+00:00`
+- Generated: `2026-12-03T13:22:45.648662+00:00`
 - Market context score: `53.84`
 - News risk score: `39.47`
 - Macro risk score: `26.21`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T13:00:00+00:00`
+- Day/swing latest: `2026-12-03T13:15:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,8 @@
 
 ## Headlines
 
-- [macro] Electricity grid operator boss resigns as government backs change in leadership (BBC News)
+- [macro] Electricity grid operator boss resigns as government backs fresh leadership (BBC News)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] As bitcoin wilts, there’s one crypto-market sector that’s forging ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'Christmas arrives' for Alstom with £1.7bn rail deal (BBC News)
 - [macro] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Botswana investigates deaths of over 40 elephants after water pump failure (BBC News)
 - [crypto] Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy (Cointelegraph.com News)
-- [crypto] South Korea delays crypto income tax for fourth time (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
