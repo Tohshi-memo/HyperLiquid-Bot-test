@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T03:52:29.027513+00:00`
-- Market context score: `38.77`
-- News risk score: `48.99`
-- Macro risk score: `31.35`
-- Risk-on score: `17.16`
-- Articles: `37`
+- Generated: `2026-12-03T04:07:24.686365+00:00`
+- Market context score: `37.28`
+- News risk score: `51.4`
+- Macro risk score: `30.53`
+- Risk-on score: `15.56`
+- Articles: `36`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T03:45:00+00:00`
+- Day/swing latest: `2026-12-03T04:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `17`, risk hits `8`, risk headline rate `0.4706`, policy hits `2`
-- macro: articles `18`, risk hits `6`, risk headline rate `0.2778`, policy hits `0`
+- crypto: articles `15`, risk hits `8`, risk headline rate `0.5333`, policy hits `2`
+- macro: articles `19`, risk hits `6`, risk headline rate `0.2632`, policy hits `0`
 
 ## Headlines
 
@@ -33,8 +33,8 @@
 - [macro] Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (Economy)
 - [crypto] California becomes 14th state to sue Kalshi over sports contracts (Cointelegraph.com News)
 - [macro] What we've learned and what we still don't know as Jensen Huang appears for public hearing (BBC News)
+- [macro] Huang's Nvidia comeback sends troubling message to women, tech leaders say (BBC News)
 - [macro] German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say (BBC News)
 - [macro] 'It used to be against my morals': The young defence entrepreneurs (BBC News)
 - [macro] Made in Chelsea's Jamie Laing: It took me a long time to gain credibility (BBC News)
 - [macro] Petrol prices fall 16p in November in biggest monthly drop on record (BBC News)
-- [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
