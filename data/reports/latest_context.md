@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T19:37:27.314701+00:00`
+- Generated: `2026-12-03T19:52:40.440149+00:00`
 - Market context score: `48.71`
 - News risk score: `42.64`
 - Macro risk score: `26.29`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T19:30:00+00:00`
+- Day/swing latest: `2026-12-03T19:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
 - [commodity] Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews (Energy)
+- [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
 - [macro] Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack (BBC News)
 - [macro] China seeks to regulate relationships between humans and robots (BBC News)
 - [macro] China seeks to regulate relationships between humans and robots (BBC News)
