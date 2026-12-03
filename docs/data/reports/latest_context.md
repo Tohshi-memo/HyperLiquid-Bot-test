@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T06:22:27.545568+00:00`
-- Market context score: `44.06`
-- News risk score: `43.78`
-- Macro risk score: `29.34`
-- Risk-on score: `23.75`
-- Articles: `32`
+- Generated: `2026-12-03T06:37:28.092501+00:00`
+- Market context score: `45.7`
+- News risk score: `42.12`
+- Macro risk score: `26.08`
+- Risk-on score: `24.75`
+- Articles: `36`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T06:15:00+00:00`
+- Day/swing latest: `2026-12-03T06:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `16`, risk hits `6`, risk headline rate `0.375`, policy hits `3`
-- macro: articles `14`, risk hits `5`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `18`, risk hits `5`, risk headline rate `0.2222`, policy hits `0`
 
 ## Headlines
 
+- [macro] Nepal confirms thousands more deaths from August floods (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Ex-White House crypto adviser leaves door open to partial CLARITY revival (Cointelegraph.com News)
 - [crypto] Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
 - [crypto] Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing (BBC News)
+- [macro] Watch: Moment drone strike hits near Kyiv Opera House (BBC News)
 - [crypto] Nvidia's General Counsel contradicts CEO Jensen Huang before Congress (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Trump condemns decision to strip John Wayne's name from California airport (BBC News)
-- [crypto] Cash is getting tight again and the Dollar Index is rallying (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (Economy)
+- [macro] Norway ousts Nobel Peace Prize chair in rare move (BBC News)
