@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T14:07:38.711632+00:00`
+- Generated: `2026-12-03T14:22:39.593591+00:00`
 - Market context score: `53.31`
 - News risk score: `40.72`
 - Macro risk score: `25.59`
 - Risk-on score: `40.29`
 - Articles: `46`
-- Polymarket markets: `394`
+- Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T14:00:00+00:00`
+- Day/swing latest: `2026-12-03T14:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Electricity grid operator boss resigns as government backs fresh leadership (BBC News)
 - [crypto] Sequoia backs new crypto trading platform Twilight (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Tech companies issue urgent call for advanced security over AI threat (BBC News)
 - [macro] Tech companies issue urgent call for advanced security over AI threat (BBC News)
@@ -35,6 +36,5 @@
 - [macro] Race to form new Israeli governing coalition hit by ultimatum (BBC News)
 - [crypto] Crypto teams set timelines for quantum defenses after NSA warning (Cointelegraph.com News)
 - [crypto] Polygon brings payments to rival Base, even though its POL token gets no fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Electricity grid operator boss resigns as government backs fresh leadership (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] As bitcoin wilts, there’s one crypto-market sector that’s forging ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
