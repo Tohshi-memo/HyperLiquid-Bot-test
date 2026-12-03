@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T03:37:33.349624+00:00`
+- Generated: `2026-12-03T03:52:29.027513+00:00`
 - Market context score: `38.77`
 - News risk score: `48.99`
 - Macro risk score: `31.35`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T03:30:00+00:00`
+- Day/swing latest: `2026-12-03T03:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Trump condemns decision to strip John Wayne's name from California airport (BBC News)
 - [crypto] Cash is getting tight again and the Dollar Index is rallying (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (Economy)
 - [crypto] California becomes 14th state to sue Kalshi over sports contracts (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Made in Chelsea's Jamie Laing: It took me a long time to gain credibility (BBC News)
 - [macro] Petrol prices fall 16p in November in biggest monthly drop on record (BBC News)
 - [macro] Rubio warns Ukraine war risks spreading into other countries (BBC News)
-- [crypto] ApeCoin drops 18% after exploiter turns 1 APE into $9.9M (Cointelegraph.com News)
