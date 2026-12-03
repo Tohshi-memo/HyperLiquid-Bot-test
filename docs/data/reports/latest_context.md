@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T23:07:32.225747+00:00`
-- Market context score: `47.43`
-- News risk score: `42.06`
-- Macro risk score: `29.6`
-- Risk-on score: `29.87`
+- Generated: `2026-12-03T23:22:38.649308+00:00`
+- Market context score: `47.4`
+- News risk score: `42.24`
+- Macro risk score: `29.0`
+- Risk-on score: `29.75`
 - Articles: `52`
 - Polymarket markets: `397`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T23:00:00+00:00`
+- Day/swing latest: `2026-12-03T23:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `26`, risk hits `7`, risk headline rate `0.2692`, policy hits `1`
-- macro: articles `24`, risk hits `7`, risk headline rate `0.2917`, policy hits `2`
+- crypto: articles `25`, risk hits `7`, risk headline rate `0.28`, policy hits `1`
+- macro: articles `25`, risk hits `7`, risk headline rate `0.28`, policy hits `2`
 
 ## Headlines
 
+- [macro] Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication' (BBC News)
 - [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
 - [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
 - [macro] The biggest revelations of Jensen Huang's week in Washington (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Upbit parent co-founder tenders resignation over regulatory hurdles (Cointelegraph.com News)
 - [macro] Carney abandons 2030 climate target as his major projects bill advances (BBC News)
-- [crypto] STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier (Cointelegraph.com News)
