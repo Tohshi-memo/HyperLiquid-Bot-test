@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T05:52:38.461802+00:00`
+- Generated: `2026-12-03T06:07:36.404736+00:00`
 - Market context score: `43.52`
 - News risk score: `44.33`
 - Macro risk score: `30.42`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T05:45:00+00:00`
+- Day/swing latest: `2026-12-03T06:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,9 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Ex-White House crypto adviser leaves door open to partial CLARITY revival (Cointelegraph.com News)
-- [crypto] Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bitcoin falls under $58,000 on renewed 50bps Fed hike talk, Trump Media loan fallout (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing (BBC News)
 - [crypto] Nvidia's General Counsel contradicts CEO Jensen Huang before Congress (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Cash is getting tight again and the Dollar Index is rallying (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (Economy)
 - [crypto] California becomes 14th state to sue Kalshi over sports contracts (Cointelegraph.com News)
-- [macro] Huang's Nvidia comeback sends troubling message to women, tech leaders say (BBC News)
