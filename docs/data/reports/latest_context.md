@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T20:07:44.706871+00:00`
-- Market context score: `48.71`
-- News risk score: `42.64`
-- Macro risk score: `26.29`
-- Risk-on score: `31.96`
-- Articles: `52`
+- Generated: `2026-12-03T20:22:27.425410+00:00`
+- Market context score: `49.49`
+- News risk score: `41.15`
+- Macro risk score: `26.85`
+- Risk-on score: `32.63`
+- Articles: `50`
 - Polymarket markets: `397`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T20:00:00+00:00`
+- Day/swing latest: `2026-12-03T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `1`
-- macro: articles `25`, risk hits `6`, risk headline rate `0.24`, policy hits `1`
+- crypto: articles `24`, risk hits `7`, risk headline rate `0.2917`, policy hits `1`
+- macro: articles `24`, risk hits `6`, risk headline rate `0.25`, policy hits `1`
 
 ## Headlines
 
-- [commodity] Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews (Energy)
+- [commodity] Trump signs permit reform law to speed energy projects, streamline environmental reviews (Energy)
+- [macro] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (BBC News)
 - [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
 - [macro] Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack (BBC News)
 - [macro] China seeks to regulate relationships between humans and robots (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Crypto stocks plunge as cybersecurity shares rally on AI security fears (Cointelegraph.com News)
 - [crypto] CFTC proposes new protections for retail investors as it embraces prediction markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Trump Media reveals Bitcoin loan terms as sell-off pressures collateral (Cointelegraph.com News)
-- [macro] Electricity grid operator boss resigns as government backs fresh leadership (BBC News)
