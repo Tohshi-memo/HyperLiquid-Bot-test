@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T12:37:28.281385+00:00`
-- Market context score: `50.64`
-- News risk score: `38.88`
-- Macro risk score: `28.84`
-- Risk-on score: `34.03`
-- Articles: `42`
+- Generated: `2026-12-03T12:52:29.838133+00:00`
+- Market context score: `49.42`
+- News risk score: `40.77`
+- Macro risk score: `28.81`
+- Risk-on score: `32.93`
+- Articles: `43`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T12:30:00+00:00`
+- Day/swing latest: `2026-12-03T12:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `19`, risk hits `6`, risk headline rate `0.2632`, policy hits `1`
+- crypto: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `1`
 - macro: articles `22`, risk hits `7`, risk headline rate `0.2727`, policy hits `1`
 
 ## Headlines
 
+- [crypto] As bitcoin wilts, there’s one crypto-market sector that’s forging ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'Christmas arrives' for Alstom with £1.7bn rail deal (BBC News)
 - [macro] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (BBC News)
 - [crypto] Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy (Cointelegraph.com News)
 - [crypto] South Korea delays crypto income tax for fourth time (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US Supreme Court divided over bans on assault-style rifles used in many mass shootings (BBC News)
-- [macro] Tech companies issue urgent call for advanced security over AI threat (BBC News)
