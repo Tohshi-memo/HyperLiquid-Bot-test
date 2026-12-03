@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T22:52:27.664000+00:00`
-- Market context score: `45.02`
-- News risk score: `43.1`
-- Macro risk score: `31.19`
-- Risk-on score: `26.0`
-- Articles: `53`
+- Generated: `2026-12-03T23:07:32.225747+00:00`
+- Market context score: `47.43`
+- News risk score: `42.06`
+- Macro risk score: `29.6`
+- Risk-on score: `29.87`
+- Articles: `52`
 - Polymarket markets: `397`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T22:45:00+00:00`
+- Day/swing latest: `2026-12-03T23:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `26`, risk hits `7`, risk headline rate `0.2692`, policy hits `1`
-- macro: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `2`
+- macro: articles `24`, risk hits `7`, risk headline rate `0.2917`, policy hits `2`
 
 ## Headlines
 
+- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
+- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
 - [macro] The biggest revelations of Jensen Huang's week in Washington (BBC News)
 - [macro] Trump says he received phone call from Warsh ahead of Fed meeting (Economy)
 - [crypto] Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [crypto] Upbit parent co-founder tenders resignation over regulatory hurdles (Cointelegraph.com News)
 - [macro] Carney abandons 2030 climate target as his major projects bill advances (BBC News)
 - [crypto] STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier (Cointelegraph.com News)
-- [crypto] Bitcoin Core developers promise quantum fix proposals by end of January 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
