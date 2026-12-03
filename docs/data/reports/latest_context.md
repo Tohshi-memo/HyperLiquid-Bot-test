@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T07:07:31.805306+00:00`
-- Market context score: `46.39`
-- News risk score: `41.1`
-- Macro risk score: `26.03`
-- Risk-on score: `25.41`
-- Articles: `37`
+- Generated: `2026-12-03T07:22:25.960619+00:00`
+- Market context score: `44.0`
+- News risk score: `42.88`
+- Macro risk score: `27.61`
+- Risk-on score: `22.2`
+- Articles: `38`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T07:00:00+00:00`
+- Day/swing latest: `2026-12-03T07:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `3`
-- macro: articles `18`, risk hits `5`, risk headline rate `0.2222`, policy hits `0`
+- crypto: articles `16`, risk hits `6`, risk headline rate `0.375`, policy hits `3`
+- macro: articles `20`, risk hits `7`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
+- [macro] 'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms (BBC News)
+- [macro] Petrol prices fall 16p in November in biggest monthly drop on record (BBC News)
 - [crypto] Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nepal confirms thousands more deaths from August floods (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
 - [crypto] Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing (BBC News)
-- [macro] Watch: Moment drone strike hits near Kyiv Opera House (BBC News)
-- [crypto] Nvidia's General Counsel contradicts CEO Jensen Huang before Congress (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
