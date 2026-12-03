@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T07:52:26.221664+00:00`
-- Market context score: `44.25`
-- News risk score: `42.01`
-- Macro risk score: `29.63`
-- Risk-on score: `22.78`
-- Articles: `38`
+- Generated: `2026-12-03T08:07:31.883641+00:00`
+- Market context score: `44.17`
+- News risk score: `42.71`
+- Macro risk score: `29.0`
+- Risk-on score: `22.96`
+- Articles: `37`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T07:45:00+00:00`
+- Day/swing latest: `2026-12-03T08:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `3`
+- crypto: articles `14`, risk hits `6`, risk headline rate `0.3571`, policy hits `2`
 - macro: articles `21`, risk hits `8`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
-- [crypto] U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] The U.S. just issued an AI security warning that could put bitcoin’s math to the test (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died' (BBC News)
 - [macro] 'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms (BBC News)
 - [macro] Petrol prices fall 16p in November in biggest monthly drop on record (BBC News)
