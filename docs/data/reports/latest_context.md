@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T17:37:32.767369+00:00`
-- Market context score: `50.25`
-- News risk score: `39.87`
-- Macro risk score: `27.2`
-- Risk-on score: `33.38`
-- Articles: `48`
+- Generated: `2026-12-03T17:53:08.531608+00:00`
+- Market context score: `49.69`
+- News risk score: `40.18`
+- Macro risk score: `27.4`
+- Risk-on score: `32.49`
+- Articles: `45`
 - Polymarket markets: `397`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T17:30:00+00:00`
+- Day/swing latest: `2026-12-03T17:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `26`, risk hits `8`, risk headline rate `0.2692`, policy hits `2`
+- crypto: articles `24`, risk hits `8`, risk headline rate `0.2917`, policy hits `1`
 - macro: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `1`
 
 ## Headlines
 
+- [macro] Electricity grid operator boss resigns as government backs fresh leadership (BBC News)
 - [crypto] Who gets paid when stablecoins reach Jamaica? (Cointelegraph.com News)
 - [macro] Watch: Key moments from Jensen Huang’s first public US Senate hearing (BBC News)
 - [crypto] Bitcoin slid on a cryptography warning that never said which systems were at risk (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +37,3 @@
 - [crypto] Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Norway ousts Nobel Peace Prize chair in rare move (BBC News)
-- [macro] Tech companies issue urgent call for advanced security over AI threat (BBC News)
