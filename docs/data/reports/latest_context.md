@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T06:52:35.253349+00:00`
+- Generated: `2026-12-03T07:07:31.805306+00:00`
 - Market context score: `46.39`
 - News risk score: `41.1`
 - Macro risk score: `26.03`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T06:45:00+00:00`
+- Day/swing latest: `2026-12-03T07:00:00+00:00`
 
 ## News Categories
 
@@ -32,7 +32,7 @@
 - [macro] Nepal confirms thousands more deaths from August floods (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Ex-White House crypto adviser leaves door open to partial CLARITY revival (Cointelegraph.com News)
-- [crypto] Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Iran threatens to retaliate regionwide if its energy sites are hit (Energy)
 - [crypto] Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing (BBC News)
