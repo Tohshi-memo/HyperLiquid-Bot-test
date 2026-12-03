@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-03T10:52:28.014553+00:00`
+- Generated: `2026-12-03T11:07:28.228159+00:00`
 - Market context score: `48.86`
 - News risk score: `38.99`
 - Macro risk score: `28.75`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-03T10:45:00+00:00`
+- Day/swing latest: `2026-12-03T11:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] US Supreme Court divided over bans on assault-style rifles used in many mass shootings (BBC News)
 - [macro] Tech companies issue urgent call for advanced security over AI threat (BBC News)
 - [macro] Tech companies issue urgent call for advanced security over AI threat (BBC News)
 - [macro] Norway ousts Nobel Peace Prize chair in rare move (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'Christmas arrives' for Alstom with £1.7bn rail deal (BBC News)
 - [macro] Record-breaking El Niño pushes global temperatures to new heights (BBC News)
-- [macro] What we've learned and what we still don't know as Jensen Huang appears for public hearing (BBC News)
