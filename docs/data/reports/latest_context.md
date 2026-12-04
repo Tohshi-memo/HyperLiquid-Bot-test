@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T00:37:37.924774+00:00`
-- Market context score: `48.13`
-- News risk score: `40.45`
-- Macro risk score: `30.67`
-- Risk-on score: `30.48`
-- Articles: `49`
-- Polymarket markets: `397`
+- Generated: `2026-12-04T00:52:47.578089+00:00`
+- Market context score: `49.34`
+- News risk score: `38.4`
+- Macro risk score: `31.34`
+- Risk-on score: `31.69`
+- Articles: `48`
+- Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T00:30:00+00:00`
+- Day/swing latest: `2026-12-04T00:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `1`
-- macro: articles `26`, risk hits `8`, risk headline rate `0.3077`, policy hits `2`
+- crypto: articles `21`, risk hits `4`, risk headline rate `0.1905`, policy hits `1`
+- macro: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Trump signs law making data centers pay their own grid costs (Cointelegraph.com News)
 - [macro] Why people see totally different social media comments (BBC News)
 - [macro] Three pairs of scissors? How to win at Secret Santa gifting (BBC News)
 - [macro] Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication' (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Trump says he received phone call from Warsh ahead of Fed meeting (Economy)
 - [crypto] Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express (Cointelegraph.com News)
 - [macro] Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
