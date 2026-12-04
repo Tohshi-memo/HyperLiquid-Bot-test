@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T15:22:35.436756+00:00`
-- Market context score: `42.06`
-- News risk score: `46.12`
-- Macro risk score: `31.73`
-- Risk-on score: `22.18`
-- Articles: `49`
+- Generated: `2026-12-04T15:37:30.836676+00:00`
+- Market context score: `42.3`
+- News risk score: `46.03`
+- Macro risk score: `31.06`
+- Risk-on score: `22.38`
+- Articles: `50`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T15:15:00+00:00`
+- Day/swing latest: `2026-12-04T15:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `1`
 - crypto: articles `23`, risk hits `8`, risk headline rate `0.3478`, policy hits `1`
-- macro: articles `23`, risk hits `7`, risk headline rate `0.2609`, policy hits `9`
+- macro: articles `24`, risk hits `7`, risk headline rate `0.25`, policy hits `9`
 
 ## Headlines
 
@@ -34,7 +34,7 @@
 - [macro] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision (BBC News)
 - [macro] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision (BBC News)
 - [macro] Botswana Star diamond set for world tour before it is cut up and auctioned (BBC News)
+- [macro] Two people and dog rescued from fast moving floodwaters in Arizona (BBC News)
 - [macro] What we know about deadly accident at Russian nuclear centre (BBC News)
 - [macro] World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth (Economy)
 - [crypto] Hyperliquid’s post-quantum technical proposal expected in Q1 2027 (Cointelegraph.com News)
-- [macro] Remains of another 21 infants found at former mother-and-baby home (BBC News)
