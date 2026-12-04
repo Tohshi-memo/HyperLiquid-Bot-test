@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T13:52:27.039479+00:00`
+- Generated: `2026-12-04T14:07:33.719340+00:00`
 - Market context score: `42.07`
 - News risk score: `44.46`
 - Macro risk score: `34.33`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T13:45:00+00:00`
+- Day/swing latest: `2026-12-04T14:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [crypto] Hyperliquid’s post-quantum technical proposal expected in Q1 2027 (Cointelegraph.com News)
 - [macro] Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4% (Economy)
+- [crypto] Hyperliquid’s post-quantum technical proposal expected in Q1 2027 (Cointelegraph.com News)
 - [macro] More infant remains recovered at former mother-and-babies home (BBC News)
 - [crypto] U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
