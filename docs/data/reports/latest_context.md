@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T21:52:25.754320+00:00`
+- Generated: `2026-12-04T22:07:25.561070+00:00`
 - Market context score: `41.62`
 - News risk score: `51.13`
 - Macro risk score: `32.98`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T21:45:00+00:00`
+- Day/swing latest: `2026-12-04T22:00:00+00:00`
 
 ## News Categories
 
@@ -29,13 +29,13 @@
 
 ## Headlines
 
-- [crypto] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (Cointelegraph.com News)
 - [macro] Trump posthumously pardons jazz legend Billie Holiday (BBC News)
+- [crypto] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (Cointelegraph.com News)
 - [macro] BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms (BBC News)
 - [policy] Federal Reserve Board announces approval of application by First Bancorp (FRB: Press Release - All Releases)
 - [crypto] Binance warns Chrome flaw could expose Android users’ saved passwords (Cointelegraph.com News)
 - [macro] Nvidia shares tumble and US markets slide on ongoing AI concerns (BBC News)
 - [macro] Nvidia shares tumble and US markets slide on ongoing AI concerns (BBC News)
 - [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
+- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [macro] US Supreme Court will not stop Fort Hood attacker's execution (BBC News)
-- [macro] Cuba condemns plane dropping leaflets for 'violation' of its airspace (BBC News)
