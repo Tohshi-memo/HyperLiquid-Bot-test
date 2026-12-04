@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T18:07:29.957617+00:00`
-- Market context score: `45.82`
-- News risk score: `45.43`
-- Macro risk score: `28.73`
-- Risk-on score: `28.82`
-- Articles: `55`
+- Generated: `2026-12-04T18:22:32.256971+00:00`
+- Market context score: `46.15`
+- News risk score: `45.05`
+- Macro risk score: `28.67`
+- Risk-on score: `29.22`
+- Articles: `56`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T18:00:00+00:00`
+- Day/swing latest: `2026-12-04T18:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `1`
-- crypto: articles `24`, risk hits `8`, risk headline rate `0.3333`, policy hits `3`
+- crypto: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `3`
 - macro: articles `27`, risk hits `5`, risk headline rate `0.1852`, policy hits `6`
 
 ## Headlines
 
+- [macro] Five killed in explosion at Russian nuclear centre, officials say (BBC News)
 - [crypto] CFTC sets out public-interest test for prediction markets (Cointelegraph.com News)
 - [macro] Russia's claims of Burnham-Macron call 'a new low', say UK and France (BBC News)
 - [crypto] US economy loses 6,000 jobs in November ahead of Fed rate decision (Cointelegraph.com News)
@@ -36,5 +37,4 @@
 - [macro] Nvidia shares tumble and US markets slide on ongoing AI concerns (BBC News)
 - [macro] Nvidia shares tumble and US markets slide on ongoing AI concerns (BBC News)
 - [macro] From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria (BBC News)
-- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
-- [macro] How deadly riots in Indonesia's Papua region unfolded (BBC News)
+- [crypto] Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
