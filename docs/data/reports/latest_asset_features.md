@@ -2,8 +2,8 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2026-12-04T13:22:26.162164+00:00`
-- Observed: `2026-12-04T13:15:00+00:00`
+- Generated: `2026-12-04T13:37:27.885636+00:00`
+- Observed: `2026-12-04T13:30:00+00:00`
 - Assets: `1775`
 
 ## Top Activity
@@ -16,15 +16,15 @@ Individual asset screen for drilling down from class-level signals.
 - `#530400` unknown price `0.072665` 4h `0.0` vol `0.0` relationship `market_context_high->#530400_24h`
 - `#530431` unknown price `0.938835` 4h `0.0` vol `0.0` relationship `market_context_high->#530431_24h`
 - `#114990` unknown price `0.017945` 4h `-0.0279` vol `0.0` relationship `market_context_high->#114990_1h`
-- `#499991` unknown price `0.01167` 4h `-0.1284` vol `0.0` relationship `news_risk_high->#499991_1h`
-- `#498400` unknown price `0.027815` 4h `-29.3767` vol `0.0` relationship `market_context_high->#498400_24h`
+- `#499991` unknown price `0.01167` 4h `-0.0856` vol `0.0` relationship `news_risk_high->#499991_1h`
+- `#498400` unknown price `0.027815` 4h `-34.6452` vol `0.0` relationship `market_context_high->#498400_24h`
 - `#530411` unknown price `0.937835` 4h `0.0` vol `0.0` relationship `market_context_high->#530411_24h`
 - `#500191` unknown price `0.5` 4h `0.0` vol `0.0` relationship `news_risk_high->#500191_4h`
-- `#530510` unknown price `0.1605` 4h `44.38` vol `0.0` relationship `market_context_high->#530510_24h`
+- `#530510` unknown price `0.1575` 4h `41.6813` vol `0.0` relationship `market_context_high->#530510_24h`
 - `#199890` unknown price `0.00308` 4h `-0.1621` vol `0.0` relationship `market_context_high->#199890_24h`
 - `#530430` unknown price `0.061165` 4h `0.0` vol `0.0` relationship `news_risk_high->#530430_24h`
-- `#498390` unknown price `0.147345` 4h `-18.1667` vol `0.0` relationship `market_context_high->#498390_24h`
-- `CASHCAT` crypto_alt price `0.050077` 4h `4.5187` vol `5197859.36` relationship `news_risk_high->CASHCAT_24h`
-- `#498381` unknown price `0.08124` 4h `-28.5645` vol `0.0` relationship `market_context_high->#498381_24h`
+- `#498390` unknown price `0.14968` 4h `-18.5947` vol `0.0` relationship `market_context_high->#498390_24h`
+- `CASHCAT` crypto_alt price `0.050759` 4h `5.7589` vol `5189098.96` relationship `news_risk_high->CASHCAT_24h`
+- `#498381` unknown price `0.02581` 4h `-76.9131` vol `0.0` relationship `market_context_high->#498381_24h`
 - `#14920` unknown price `0.00795` 4h `0.0` vol `0.0` relationship `news_risk_high->#14920_24h`
 - `#500161` unknown price `0.5` 4h `0.0` vol `0.0` relationship `news_risk_high->#500161_4h`
