@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T07:07:35.711540+00:00`
-- Market context score: `42.0`
-- News risk score: `42.1`
-- Macro risk score: `39.03`
-- Risk-on score: `21.41`
-- Articles: `37`
+- Generated: `2026-12-04T07:22:32.827624+00:00`
+- Market context score: `43.76`
+- News risk score: `40.37`
+- Macro risk score: `35.57`
+- Risk-on score: `22.54`
+- Articles: `38`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T07:00:00+00:00`
+- Day/swing latest: `2026-12-04T07:15:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- commodity: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
-- macro: articles `21`, risk hits `13`, risk headline rate `0.4762`, policy hits `5`
+- macro: articles `21`, risk hits `12`, risk headline rate `0.4286`, policy hits `5`
 
 ## Headlines
 
+- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
+- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
+- [macro] US 'concerned' by reported plans to extend BBC licence fee to streaming platforms (BBC News)
+- [commodity] U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait (Energy)
 - [commodity] Indonesia discovers over $200 billion in rare earth reserves, Prabowo says (Energy)
 - [crypto] Quantum scare makes bitcoin nearly 3 times more risky than gold (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Who are the winners and losers from the Scottish Budget? (BBC News)
 - [crypto] Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise (Economy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Bitcoin hits two-year low over AI encryption fears (BBC News)
-- [macro] Australian grocery giant Woolworths misled customers with fake discounts, court rules (BBC News)
-- [crypto] Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ (Cointelegraph.com News)
-- [macro] Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder (BBC News)
