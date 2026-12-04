@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T08:52:26.609660+00:00`
+- Generated: `2026-12-04T09:07:27.871175+00:00`
 - Market context score: `42.8`
 - News risk score: `41.18`
 - Macro risk score: `38.56`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T08:45:00+00:00`
+- Day/swing latest: `2026-12-04T09:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `1`
+- commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `1`
 - crypto: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `0`
-- macro: articles `21`, risk hits `12`, risk headline rate `0.4286`, policy hits `5`
+- macro: articles `22`, risk hits `12`, risk headline rate `0.4091`, policy hits `5`
 
 ## Headlines
 
+- [macro] Five reported dead in serious incident at Russian nuclear centre (BBC News)
 - [macro] Bitcoin hits two-year low over AI encryption fears (BBC News)
 - [commodity] Indonesia’s sovereign wealth fund courts global investors across strategic sectors (Energy)
 - [crypto] Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] US 'concerned' by reported plans to extend BBC licence fee to streaming platforms (BBC News)
 - [commodity] U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait (Energy)
 - [commodity] Indonesia discovers over $200 billion in rare earth reserves, Prabowo says (Energy)
-- [crypto] Quantum scare makes bitcoin nearly 3 times more risky than gold (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
