@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T09:07:27.871175+00:00`
-- Market context score: `42.8`
-- News risk score: `41.18`
-- Macro risk score: `38.56`
-- Risk-on score: `22.24`
-- Articles: `39`
+- Generated: `2026-12-04T09:22:26.910874+00:00`
+- Market context score: `42.27`
+- News risk score: `41.96`
+- Macro risk score: `38.63`
+- Risk-on score: `21.74`
+- Articles: `38`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T09:00:00+00:00`
+- Day/swing latest: `2026-12-04T09:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `1`
-- crypto: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `0`
+- crypto: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
 - macro: articles `22`, risk hits `12`, risk headline rate `0.4091`, policy hits `5`
 
 ## Headlines
 
-- [macro] Five reported dead in serious incident at Russian nuclear centre (BBC News)
+- [macro] Five dead in serious incident at Russian nuclear centre - officials (BBC News)
 - [macro] Bitcoin hits two-year low over AI encryption fears (BBC News)
 - [commodity] Indonesia’s sovereign wealth fund courts global investors across strategic sectors (Energy)
 - [crypto] Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (Cointelegraph.com News)
