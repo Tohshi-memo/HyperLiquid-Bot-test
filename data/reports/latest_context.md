@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T14:07:33.719340+00:00`
-- Market context score: `42.07`
-- News risk score: `44.46`
-- Macro risk score: `34.33`
-- Risk-on score: `21.79`
-- Articles: `43`
+- Generated: `2026-12-04T14:22:31.691107+00:00`
+- Market context score: `42.59`
+- News risk score: `44.37`
+- Macro risk score: `33.04`
+- Risk-on score: `22.37`
+- Articles: `45`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T14:00:00+00:00`
+- Day/swing latest: `2026-12-04T14:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `1`
 - crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `1`
-- macro: articles `18`, risk hits `7`, risk headline rate `0.3333`, policy hits `4`
+- macro: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `5`
 
 ## Headlines
 
-- [macro] Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4% (Economy)
+- [macro] US unexpectedly sheds 6,000 jobs in November (BBC News)
+- [macro] Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed (Economy)
+- [macro] World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth (Economy)
 - [crypto] Hyperliquid’s post-quantum technical proposal expected in Q1 2027 (Cointelegraph.com News)
 - [macro] More infant remains recovered at former mother-and-babies home (BBC News)
 - [crypto] U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [macro] Five killed in explosives accident at Russian nuclear centre, officials say (BBC News)
 - [macro] Trump says he received phone call from Warsh ahead of Fed meeting (Economy)
 - [crypto] BlackRock says L2 fee sharing may improve Ether value accrual (Cointelegraph.com News)
-- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
-- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
