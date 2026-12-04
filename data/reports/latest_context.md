@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T16:07:38.066403+00:00`
-- Market context score: `40.97`
-- News risk score: `48.32`
-- Macro risk score: `31.24`
-- Risk-on score: `21.42`
+- Generated: `2026-12-04T16:22:29.317787+00:00`
+- Market context score: `42.46`
+- News risk score: `46.84`
+- Macro risk score: `30.72`
+- Risk-on score: `23.29`
 - Articles: `54`
 - Polymarket markets: `396`
 
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T16:00:00+00:00`
+- Day/swing latest: `2026-12-04T16:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `1`
-- crypto: articles `24`, risk hits `9`, risk headline rate `0.375`, policy hits `1`
-- macro: articles `26`, risk hits `7`, risk headline rate `0.2308`, policy hits `9`
+- crypto: articles `23`, risk hits `8`, risk headline rate `0.3478`, policy hits `1`
+- macro: articles `27`, risk hits `7`, risk headline rate `0.2222`, policy hits `9`
 
 ## Headlines
 
+- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
+- [macro] How Indonesia's deadly riots unfolded (BBC News)
 - [crypto] Espresso clocks 17-second average in quantum-resistant Bitcoin test (Cointelegraph.com News)
 - [macro] Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed (Economy)
 - [macro] Five killed in explosion at Russian nuclear centre, officials say (BBC News)
 - [commodity] Brian Sullivan: Why oil could fall to $60 a barrel next year (Energy)
 - [crypto] Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [macro] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision (BBC News)
 - [macro] Surprise 6,000 fall in US jobs in November ahead of Fed rate decision (BBC News)
 - [macro] Botswana Star diamond set for world tour before it is cut up and auctioned (BBC News)
-- [macro] Two people and dog rescued from fast moving floodwaters in Arizona (BBC News)
