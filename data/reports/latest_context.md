@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T06:22:46.015576+00:00`
-- Market context score: `38.85`
-- News risk score: `49.74`
-- Macro risk score: `36.05`
-- Risk-on score: `19.74`
-- Articles: `41`
+- Generated: `2026-12-04T06:37:25.103078+00:00`
+- Market context score: `42.63`
+- News risk score: `44.08`
+- Macro risk score: `36.1`
+- Risk-on score: `23.36`
+- Articles: `40`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T06:15:00+00:00`
+- Day/swing latest: `2026-12-04T06:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `0`
+- crypto: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `0`
 - macro: articles `24`, risk hits `13`, risk headline rate `0.4167`, policy hits `5`
 
 ## Headlines
 
-- [crypto] Could someone steal your bitcoin without your keys? The math behind the NSA warning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise (Economy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [commodity] Indonesia discovers over $200 billion in rare earth reserves, Prabowo says (Energy)
