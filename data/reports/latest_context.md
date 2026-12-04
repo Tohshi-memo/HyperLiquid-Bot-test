@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T23:07:27.231931+00:00`
-- Market context score: `40.11`
-- News risk score: `53.48`
+- Generated: `2026-12-04T23:22:34.462615+00:00`
+- Market context score: `38.18`
+- News risk score: `55.52`
 - Macro risk score: `33.82`
-- Risk-on score: `24.85`
+- Risk-on score: `22.27`
 - Articles: `55`
 - Polymarket markets: `395`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T23:00:00+00:00`
+- Day/swing latest: `2026-12-04T23:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `22`, risk hits `10`, risk headline rate `0.4545`, policy hits `3`
+- crypto: articles `22`, risk hits `12`, risk headline rate `0.5`, policy hits `3`
 - macro: articles `31`, risk hits `8`, risk headline rate `0.2581`, policy hits `7`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Kraken parent Payward clears key hurdle to become U.S. crypto trust bank (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Why Metaplanet might sell Bitcoin to buy back its stock (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Ex-Trump adviser John Bolton jailed for mishandling classified material (BBC News)
@@ -37,5 +38,4 @@
 - [macro] BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms (BBC News)
 - [policy] Federal Reserve Board announces approval of application by First Bancorp (FRB: Press Release - All Releases)
 - [crypto] Binance warns Chrome flaw could expose Android users’ saved passwords (Cointelegraph.com News)
-- [macro] Nvidia shares tumble and US markets slide on ongoing AI concerns (BBC News)
 - [macro] Nvidia shares tumble and US markets slide on ongoing AI concerns (BBC News)
