@@ -2,7 +2,7 @@
 
 Read this first to save AI quota. It tells the analysis which compact files are enough, and when a full JSON file is justified.
 
-- Updated: `2026-12-04T18:22:32.256971+00:00`
+- Updated: `2026-12-04T18:37:25.910992+00:00`
 - Asset price active records: `672`
 - Day/swing records: `12000`
 - Macro indicators: `11`
@@ -13,16 +13,16 @@ Read this first to save AI quota. It tells the analysis which compact files are 
 
 ## First Read Files
 
-- `data/reports/latest_ai_context_index.md` (2781 bytes): Human-readable map.
-- `data/processed/ai_context_index.json` (62981 bytes): Machine-readable map.
-- `data/reports/latest_canary_signals.md` (2905 bytes): Current canary signals.
-- `data/reports/latest_ai_analysis_brief.md` (877 bytes): BTC/ETH/HYPE/SOL compact stats.
+- `data/reports/latest_ai_context_index.md` (2893 bytes): Human-readable map.
+- `data/processed/ai_context_index.json` (63123 bytes): Machine-readable map.
+- `data/reports/latest_canary_signals.md` (2793 bytes): Current canary signals.
+- `data/reports/latest_ai_analysis_brief.md` (878 bytes): BTC/ETH/HYPE/SOL compact stats.
 - `data/reports/latest_macro_indicators.md` (2100 bytes): Macro rates, employment, inflation, dollar, and risk overview.
-- `data/processed/ai_analysis_pack.json` (50598 bytes): Compact strategy stats.
-- `data/reports/latest_asset_universe.md` (5720 bytes): Asset-class overview.
-- `data/reports/latest_asset_features.md` (2330 bytes): Individual asset screen.
-- `data/reports/latest_hip4_outcome.md` (10558 bytes): HIP-4 outcome market overview.
-- `data/reports/latest_relationship_scan.md` (3644 bytes): Mechanical relationship candidates.
+- `data/processed/ai_analysis_pack.json` (50591 bytes): Compact strategy stats.
+- `data/reports/latest_asset_universe.md` (5724 bytes): Asset-class overview.
+- `data/reports/latest_asset_features.md` (2332 bytes): Individual asset screen.
+- `data/reports/latest_hip4_outcome.md` (10560 bytes): HIP-4 outcome market overview.
+- `data/reports/latest_relationship_scan.md` (3645 bytes): Mechanical relationship candidates.
 - `data/reports/latest_sector_reactions.md` (4593 bytes): Delayed sector reaction overview.
 
 ## Asset Classes
@@ -38,11 +38,10 @@ Read this first to save AI quota. It tells the analysis which compact files are 
 
 ## Canary Snapshot
 
-- 4h_crypto_metal_divergence: score `-3.5131` - Crypto majors and metals are diverging; useful for risk/hedge regime checks.
-- 4h_index_leads_crypto: score `3.1359` - Index perps are stronger than crypto majors; possible risk-on canary.
-- 4h_commodity_crypto_divergence: score `-3.1261` - Commodity perps and crypto are moving differently; check macro-linked stress.
-- 4h_crypto_equity_divergence: score `-2.8701` - Crypto majors and equity perps are diverging; watch lead/lag rotation.
-- 1h_index_leads_crypto: score `1.1393` - Index perps are stronger than crypto majors; possible risk-on canary.
+- 4h_crypto_metal_divergence: score `-2.4623` - Crypto majors and metals are diverging; useful for risk/hedge regime checks.
+- 4h_commodity_crypto_divergence: score `-2.2493` - Commodity perps and crypto are moving differently; check macro-linked stress.
+- 4h_index_leads_crypto: score `2.1881` - Index perps are stronger than crypto majors; possible risk-on canary.
+- 4h_crypto_equity_divergence: score `-2.1373` - Crypto majors and equity perps are diverging; watch lead/lag rotation.
 
 ## Full JSON Rule
 
