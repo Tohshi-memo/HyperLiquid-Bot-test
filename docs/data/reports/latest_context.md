@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T07:52:29.285534+00:00`
-- Market context score: `43.8`
-- News risk score: `40.08`
-- Macro risk score: `36.47`
-- Risk-on score: `22.74`
-- Articles: `38`
+- Generated: `2026-12-04T08:07:32.742235+00:00`
+- Market context score: `44.26`
+- News risk score: `39.4`
+- Macro risk score: `36.42`
+- Risk-on score: `23.17`
+- Articles: `39`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T07:45:00+00:00`
+- Day/swing latest: `2026-12-04T08:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `0`
+- crypto: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
 - macro: articles `21`, risk hits `12`, risk headline rate `0.4286`, policy hits `5`
 
 ## Headlines
 
 - [macro] Bitcoin hits two-year low over AI encryption fears (BBC News)
+- [crypto] Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (Cointelegraph.com News)
 - [crypto] Ethereum’s next post-quantum test puts 65,536 validators on the clock (Cointelegraph.com News)
 - [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
 - [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] Indonesia discovers over $200 billion in rare earth reserves, Prabowo says (Energy)
 - [crypto] Quantum scare makes bitcoin nearly 3 times more risky than gold (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Who are the winners and losers from the Scottish Budget? (BBC News)
-- [crypto] Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
