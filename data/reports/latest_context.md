@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T17:52:33.130965+00:00`
-- Market context score: `44.6`
-- News risk score: `44.77`
-- Macro risk score: `30.57`
-- Risk-on score: `26.25`
-- Articles: `56`
+- Generated: `2026-12-04T18:07:29.957617+00:00`
+- Market context score: `45.82`
+- News risk score: `45.43`
+- Macro risk score: `28.73`
+- Risk-on score: `28.82`
+- Articles: `55`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T17:45:00+00:00`
+- Day/swing latest: `2026-12-04T18:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `1`
-- crypto: articles `24`, risk hits `7`, risk headline rate `0.2917`, policy hits `3`
-- macro: articles `28`, risk hits `7`, risk headline rate `0.2143`, policy hits `9`
+- crypto: articles `24`, risk hits `8`, risk headline rate `0.3333`, policy hits `3`
+- macro: articles `27`, risk hits `5`, risk headline rate `0.1852`, policy hits `6`
 
 ## Headlines
 
+- [crypto] CFTC sets out public-interest test for prediction markets (Cointelegraph.com News)
 - [macro] Russia's claims of Burnham-Macron call 'a new low', say UK and France (BBC News)
 - [crypto] US economy loses 6,000 jobs in November ahead of Fed rate decision (Cointelegraph.com News)
 - [crypto] U.S. CFTC issues prediction markets rule to ensure trades are in public interest (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria (BBC News)
 - [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [macro] How deadly riots in Indonesia's Papua region unfolded (BBC News)
-- [crypto] Espresso clocks 17-second average in quantum-resistant Bitcoin test (Cointelegraph.com News)
