@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T09:37:32.074594+00:00`
-- Market context score: `41.73`
-- News risk score: `42.51`
-- Macro risk score: `39.7`
-- Risk-on score: `21.41`
-- Articles: `37`
+- Generated: `2026-12-04T09:52:29.305699+00:00`
+- Market context score: `41.11`
+- News risk score: `43.9`
+- Macro risk score: `37.58`
+- Risk-on score: `20.4`
+- Articles: `40`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T09:30:00+00:00`
+- Day/swing latest: `2026-12-04T09:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `1`
-- crypto: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
-- macro: articles `21`, risk hits `12`, risk headline rate `0.4286`, policy hits `5`
+- crypto: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `23`, risk hits `12`, risk headline rate `0.3913`, policy hits `5`
 
 ## Headlines
 
-- [macro] Five dead in serious incident at Russian nuclear centre, officials say (BBC News)
+- [macro] Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms (Economy)
+- [crypto] Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’ (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Hardware wallet implants may share a source, Mark Karpelès says (Cointelegraph.com News)
 - [macro] Bitcoin hits two-year low over AI encryption fears (BBC News)
+- [macro] From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria (BBC News)
+- [macro] Five dead in serious incident at Russian nuclear centre, officials say (BBC News)
 - [commodity] Indonesia’s sovereign wealth fund courts global investors across strategic sectors (Energy)
 - [crypto] Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (Cointelegraph.com News)
 - [crypto] Ethereum’s next post-quantum test puts 65,536 validators on the clock (Cointelegraph.com News)
 - [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
-- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
-- [macro] US 'concerned' by reported plans to extend BBC licence fee to streaming platforms (BBC News)
-- [commodity] U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait (Energy)
-- [commodity] Indonesia discovers over $200 billion in rare earth reserves, Prabowo says (Energy)
