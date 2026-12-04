@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-04T02:07:27.906612+00:00`
-- Market context score: `49.72`
-- News risk score: `37.52`
-- Macro risk score: `32.22`
-- Risk-on score: `32.13`
-- Articles: `47`
+- Generated: `2026-12-04T02:22:27.251031+00:00`
+- Market context score: `51.22`
+- News risk score: `37.73`
+- Macro risk score: `32.25`
+- Risk-on score: `35.64`
+- Articles: `46`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-04T02:00:00+00:00`
+- Day/swing latest: `2026-12-04T02:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `18`, risk hits `3`, risk headline rate `0.1667`, policy hits `1`
+- crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `1`
 - macro: articles `27`, risk hits `9`, risk headline rate `0.3333`, policy hits `2`
 
 ## Headlines
 
+- [macro] Number of billionaires hits record high, report says (BBC News)
 - [macro] Number of billionaires hits record high, report says (BBC News)
 - [macro] Carney abandons 2030 climate target as his major projects bill advances (BBC News)
 - [crypto] Trump signs law making data centers pay their own grid costs (Cointelegraph.com News)
@@ -36,5 +37,4 @@
 - [macro] Why people see totally different social media comments (BBC News)
 - [macro] Three pairs of scissors? How to win at Secret Santa gifting (BBC News)
 - [macro] Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication' (BBC News)
-- [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
 - [macro] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing (BBC News)
