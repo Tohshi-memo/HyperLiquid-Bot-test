@@ -2,7 +2,7 @@
 
 Public macro indicators for rates, employment, inflation, dollar, and risk context. These are inputs for analysis, not trade signals.
 
-- Generated: `2026-12-03T23:18:28.492729+00:00`
+- Generated: `2026-12-04T14:18:30.682293+00:00`
 - Indicators: `11`
 
 ## Providers
@@ -19,9 +19,9 @@ Public macro indicators for rates, employment, inflation, dollar, and risk conte
 
 ## Indicators
 
-- `us_average_hourly_earnings` US Average Hourly Earnings: `38.0` usd at `2026-10-01` (BLS)
-- `us_nonfarm_payrolls` US Nonfarm Payrolls: `159293.0` thousands at `2026-10-01` (BLS)
-- `us_unemployment_rate` US Unemployment Rate: `4.1` percent at `2026-10-01` (BLS)
+- `us_average_hourly_earnings` US Average Hourly Earnings: `38.1` usd at `2026-11-01` (BLS)
+- `us_nonfarm_payrolls` US Nonfarm Payrolls: `159209.0` thousands at `2026-11-01` (BLS)
+- `us_unemployment_rate` US Unemployment Rate: `4.0` percent at `2026-11-01` (BLS)
 - `us_core_cpi_u` US Core CPI-U: `339.921` index at `2026-10-01` (BLS)
 - `us_cpi_u` US CPI-U: `337.511` index at `2026-10-01` (BLS)
 - `us_ppi_final_demand` US PPI Final Demand: `160.248` index at `2026-10-01` (BLS)
