@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T17:22:34.549920+00:00`
+- Generated: `2026-12-05T17:37:27.024935+00:00`
 - Market context score: `30.85`
 - News risk score: `56.06`
 - Macro risk score: `31.42`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T17:15:00+00:00`
+- Day/swing latest: `2026-12-05T17:30:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
-- [macro] Trump renames California forest after John Wayne after airport removes actor's name (BBC News)
+- [macro] Trump renames California forest after John Wayne (BBC News)
 - [crypto] Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Cuba condemns plane dropping leaflets over 'violation' of its airspace (BBC News)
 - [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
