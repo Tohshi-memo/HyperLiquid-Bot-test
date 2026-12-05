@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T20:07:31.064404+00:00`
-- Market context score: `30.21`
-- News risk score: `56.79`
-- Macro risk score: `32.78`
-- Risk-on score: `5.25`
-- Articles: `18`
+- Generated: `2026-12-05T20:22:27.676196+00:00`
+- Market context score: `28.32`
+- News risk score: `58.61`
+- Macro risk score: `36.45`
+- Risk-on score: `3.98`
+- Articles: `19`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T20:00:00+00:00`
+- Day/swing latest: `2026-12-05T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `8`, risk hits `6`, risk headline rate `0.625`, policy hits `1`
-- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `1`
+- macro: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `1`
 
 ## Headlines
 
+- [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Hezbollah says it is launching political movement to defend its existence (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Cuba condemns plane dropping leaflets over 'violation' of its airspace (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
