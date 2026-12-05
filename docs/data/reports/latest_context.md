@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T02:22:26.196415+00:00`
+- Generated: `2026-12-05T02:37:26.915636+00:00`
 - Market context score: `41.48`
 - News risk score: `49.9`
 - Macro risk score: `32.13`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T02:15:00+00:00`
+- Day/swing latest: `2026-12-05T02:30:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,8 @@
 
 ## Headlines
 
+- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
+- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [crypto] Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] The biggest revelations of Jensen Huang's week in Washington (BBC News)
 - [macro] US Supreme Court will not stop Fort Hood attacker's execution (BBC News)
@@ -37,5 +39,3 @@
 - [crypto] Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Kraken parent Payward clears key hurdle to become U.S. crypto trust bank (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Why Metaplanet might sell Bitcoin to buy back its stock (Cointelegraph.com News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
