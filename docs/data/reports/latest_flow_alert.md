@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-05T19:15:32.746849+00:00`
+- Generated: `2026-12-05T19:20:40.461453+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `6024772.555294998` | liquidity: `261350.67631`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1899053.2274019998` | liquidity: `826806.09859`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1446905.1700469996` | liquidity: `144160.48188`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1335441.270431` | liquidity: `770021.67588`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1256290.092` | liquidity: `216967.62881`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `994797.679109` | liquidity: `117691.18664`
-- Will Bitcoin dip to $35,000 by December 31, 2026? | 24h volume: `760339.3073100001` | liquidity: `101792.71954`
-- UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card) | 24h volume: `560100.7130699999` | liquidity: `260165.684`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `6024772.555294998` | liquidity: `251055.38919`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1899053.2274019998` | liquidity: `826260.0019`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1446905.1700469996` | liquidity: `143796.14768`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1335441.270431` | liquidity: `758181.6249`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1256290.092` | liquidity: `214087.06587`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `994797.679109` | liquidity: `113504.70846`
+- Will Bitcoin dip to $35,000 by December 31, 2026? | 24h volume: `760339.3073100001` | liquidity: `107165.40079`
+- UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card) | 24h volume: `560100.7130699999` | liquidity: `235917.753`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
