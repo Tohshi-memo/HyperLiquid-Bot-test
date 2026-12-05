@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T03:22:24.503257+00:00`
-- Market context score: `42.54`
-- News risk score: `47.49`
-- Macro risk score: `32.56`
-- Risk-on score: `24.7`
-- Articles: `39`
+- Generated: `2026-12-05T03:37:32.765724+00:00`
+- Market context score: `43.04`
+- News risk score: `46.03`
+- Macro risk score: `29.76`
+- Risk-on score: `23.53`
+- Articles: `38`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T03:15:00+00:00`
+- Day/swing latest: `2026-12-05T03:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `19`, risk hits `9`, risk headline rate `0.4211`, policy hits `2`
 - macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `2`
-- policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Ex-Trump adviser John Bolton jailed for mishandling classified material (BBC News)
 - [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [crypto] Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +37,3 @@
 - [macro] Second US judge blocks Trump's plan to build giant arch (BBC News)
 - [crypto] Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Kraken parent Payward clears key hurdle to become U.S. crypto trust bank (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
