@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T21:07:21.777171+00:00`
+- Generated: `2026-12-05T21:22:23.611635+00:00`
 - Market context score: `25.53`
 - News risk score: `62.72`
 - Macro risk score: `36.6`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T21:00:00+00:00`
+- Day/swing latest: `2026-12-05T21:15:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
-- [macro] Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character (BBC News)
+- [macro] Luigi Mangione's lawyers ask for 25-year maximum sentence (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
