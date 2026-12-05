@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T07:37:29.880590+00:00`
+- Generated: `2026-12-05T07:52:27.630485+00:00`
 - Market context score: `43.3`
 - News risk score: `44.87`
 - Macro risk score: `30.85`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T07:30:00+00:00`
+- Day/swing latest: `2026-12-05T07:45:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (Cointelegraph.com News)
 - [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
 - [macro] Meet the face behind a viral AI chatbot (BBC News)
 - [macro] Highway tunnel fire in China kills 26, state media reports (BBC News)
@@ -37,5 +38,4 @@
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Ex-Trump adviser John Bolton jailed for mishandling classified material (BBC News)
 - [macro] Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony (BBC News)
-- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
 - [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
