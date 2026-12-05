@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T10:22:22.969488+00:00`
-- Market context score: `47.12`
-- News risk score: `38.0`
+- Generated: `2026-12-05T10:37:28.207485+00:00`
+- Market context score: `42.82`
+- News risk score: `43.0`
 - Macro risk score: `32.0`
-- Risk-on score: `26.67`
+- Risk-on score: `21.33`
 - Articles: `30`
 - Polymarket markets: `394`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T10:15:00+00:00`
+- Day/swing latest: `2026-12-05T10:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `0`
+- crypto: articles `9`, risk hits `4`, risk headline rate `0.3333`, policy hits `0`
 - macro: articles `20`, risk hits `7`, risk headline rate `0.35`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (Cointelegraph.com News)
 - [crypto] Lottura unveils blockchain-based transparent global lottery powered by crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'There's no way to prepare': The Americans who have witnessed firing squad executions (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Meet the face behind a viral AI chatbot (BBC News)
 - [macro] Highway tunnel fire in China kills 26, state media reports (BBC News)
 - [macro] New questions raised by BBC investigation into couple's limoncello poisoning deaths (BBC News)
-- [commodity] China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles (Energy)
