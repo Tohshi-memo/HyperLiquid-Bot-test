@@ -1,7 +1,7 @@
 # Latest Day Swing Dataset
 
-- Updated: `2026-12-05T06:52:26.071280+00:00`
-- Latest observed: `2026-12-05T06:45:00+00:00`
+- Updated: `2026-12-05T07:07:30.361755+00:00`
+- Latest observed: `2026-12-05T07:00:00+00:00`
 - Records: `12000`
 - Symbols: `BTC, ETH, HYPE, SOL`
 - Intervals: `15m, 1h, 4h`
@@ -14,10 +14,10 @@
 
 ## Latest Prices
 
-- BTC: `45029.5`
-- ETH: `1409.65`
-- HYPE: `59.401`
-- SOL: `57.713`
+- BTC: `44859.5`
+- ETH: `1402.95`
+- HYPE: `59.9715`
+- SOL: `57.5465`
 
 ## Label Progress
 
@@ -28,7 +28,7 @@
 
 ## Quick Features
 
-- BTC: 1h rsi `20.32`, 1h return_12 `-8.0714`
-- ETH: 1h rsi `23.53`, 1h return_12 `-8.4821`
-- HYPE: 1h rsi `37.73`, 1h return_12 `-4.5726`
-- SOL: 1h rsi `27.5`, 1h return_12 `-7.4886`
+- BTC: 1h rsi `20.66`, 1h return_12 `-8.0183`
+- ETH: 1h rsi `22.45`, 1h return_12 `-9.3891`
+- HYPE: 1h rsi `41.73`, 1h return_12 `-4.3523`
+- SOL: 1h rsi `26.99`, 1h return_12 `-7.3354`
