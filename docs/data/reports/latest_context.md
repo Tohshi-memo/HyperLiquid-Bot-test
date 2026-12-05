@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T20:37:37.712644+00:00`
+- Generated: `2026-12-05T20:52:21.705115+00:00`
 - Market context score: `28.32`
 - News risk score: `58.61`
 - Macro risk score: `36.45`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T20:30:00+00:00`
+- Day/swing latest: `2026-12-05T20:45:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
-- [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Hezbollah says it is launching political movement to defend its existence (BBC News)
 - [crypto] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
