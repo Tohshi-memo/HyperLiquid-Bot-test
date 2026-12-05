@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T21:51:43.760750+00:00`
-- Market context score: `25.53`
-- News risk score: `62.72`
-- Macro risk score: `36.6`
-- Risk-on score: `1.3`
-- Articles: `18`
+- Generated: `2026-12-05T22:07:36.990847+00:00`
+- Market context score: `27.41`
+- News risk score: `60.91`
+- Macro risk score: `32.94`
+- Risk-on score: `2.57`
+- Articles: `17`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T21:45:00+00:00`
+- Day/swing latest: `2026-12-05T22:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `7`, risk hits `6`, risk headline rate `0.7143`, policy hits `1`
-- macro: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `1`
+- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Luigi Mangione's lawyers ask for 25-year maximum sentence (BBC News)
-- [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Hezbollah says it is launching political movement to defend its existence (BBC News)
