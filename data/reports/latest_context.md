@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T14:37:22.984881+00:00`
-- Market context score: `29.98`
-- News risk score: `57.32`
-- Macro risk score: `30.39`
-- Risk-on score: `4.29`
-- Articles: `20`
+- Generated: `2026-12-05T14:52:26.424818+00:00`
+- Market context score: `32.92`
+- News risk score: `53.0`
+- Macro risk score: `30.33`
+- Risk-on score: `7.14`
+- Articles: `21`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T14:30:00+00:00`
+- Day/swing latest: `2026-12-05T14:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `6`, risk hits `5`, risk headline rate `0.6667`, policy hits `1`
+- crypto: articles `7`, risk hits `5`, risk headline rate `0.5714`, policy hits `1`
 - macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Binance announces post-quantum upgrade for blockchain security (Cointelegraph.com News)
 - [macro] AI is changing the labor market — even if it’s not killing jobs (Economy)
@@ -37,4 +38,3 @@
 - [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [macro] Five killed and foreign hostages seized in militant attack on Pakistan mine (BBC News)
 - [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
-- [crypto] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (Cointelegraph.com News)
