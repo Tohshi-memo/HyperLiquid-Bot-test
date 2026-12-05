@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T12:22:31.798244+00:00`
+- Generated: `2026-12-05T12:37:23.590525+00:00`
 - Market context score: `43.84`
 - News risk score: `36.47`
 - Macro risk score: `30.95`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T12:15:00+00:00`
+- Day/swing latest: `2026-12-05T12:30:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [macro] Five killed and foreign hostages seized in militant attack on Pakistan mine (BBC News)
-- [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
 - [crypto] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (Cointelegraph.com News)
 - [macro] From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? (BBC News)
