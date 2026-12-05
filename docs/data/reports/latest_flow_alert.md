@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-05T15:05:30.493186+00:00`
+- Generated: `2026-12-05T15:10:26.495895+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `20772387.73`
-- Polymarket volume z-score: `2.36`
+- Polymarket 24h volume: `20575144.71`
+- Polymarket volume z-score: `2.3`
 
 ## Top Polymarket Markets
 
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `3922370.9897239986` | liquidity: `170167.47079`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2090076.488779` | liquidity: `899858.11824`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1731661.9080520002` | liquidity: `795242.40323`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1715860.766317` | liquidity: `225652.26904`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1180957.56` | liquidity: `257538.83212`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `963214.4505250001` | liquidity: `73902.92382`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `962811.8330519999` | liquidity: `1374951.19639`
-- Exact Score: Manchester United FC 0 - 0 Coventry City FC? | 24h volume: `713381.046262` | liquidity: `16027.18391`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `3980529.9331219983` | liquidity: `175931.93517`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2045547.943031` | liquidity: `901197.70909`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1718627.3322779997` | liquidity: `864773.70791`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1587535.7663170001` | liquidity: `251767.01085`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1180957.56` | liquidity: `262731.35745`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `968110.275218` | liquidity: `110436.33081`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `965684.0230519997` | liquidity: `1450877.12742`
+- Exact Score: Manchester United FC 0 - 0 Coventry City FC? | 24h volume: `765336.3879549998` | liquidity: `6839.60786`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
