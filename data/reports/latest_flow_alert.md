@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-05T06:00:30.779202+00:00`
+- Generated: `2026-12-05T06:05:30.877396+00:00`
 - Flow alert score: `24.72`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `3446237.8446019995` | liquidity: `944363.64126`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `2431381.084026` | liquidity: `835398.17368`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1884523.3812509987` | liquidity: `1456345.95454`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1724266.131` | liquidity: `308054.84704`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `667632.75` | liquidity: `1066097.06583`
-- Will Bitcoin dip to $35,000 by December 31, 2026? | 24h volume: `461819.65197` | liquidity: `144712.93269`
-- Another Fed rate hike in 2026? | 24h volume: `450026.869709` | liquidity: `477977.79343`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `442300.217684` | liquidity: `252457.79227`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `3446237.8446019995` | liquidity: `993544.60368`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `2431381.084026` | liquidity: `831335.82974`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1884523.3812509987` | liquidity: `1507526.23008`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1724266.131` | liquidity: `347844.14584`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `667632.75` | liquidity: `1070415.90311`
+- Will Bitcoin dip to $35,000 by December 31, 2026? | 24h volume: `461819.65197` | liquidity: `145502.20875`
+- Another Fed rate hike in 2026? | 24h volume: `450026.869709` | liquidity: `477130.83543`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `442300.217684` | liquidity: `250737.92207`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
