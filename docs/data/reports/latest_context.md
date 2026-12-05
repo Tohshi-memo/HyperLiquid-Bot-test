@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T02:07:28.217077+00:00`
-- Market context score: `40.82`
-- News risk score: `50.76`
-- Macro risk score: `32.21`
-- Risk-on score: `23.52`
-- Articles: `44`
-- Polymarket markets: `393`
+- Generated: `2026-12-05T02:22:26.196415+00:00`
+- Market context score: `41.48`
+- News risk score: `49.9`
+- Macro risk score: `32.13`
+- Risk-on score: `24.23`
+- Articles: `45`
+- Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T02:00:00+00:00`
+- Day/swing latest: `2026-12-05T02:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `19`, risk hits `10`, risk headline rate `0.4737`, policy hits `2`
+- crypto: articles `20`, risk hits `10`, risk headline rate `0.45`, policy hits `2`
 - macro: articles `23`, risk hits `5`, risk headline rate `0.2174`, policy hits `6`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] The biggest revelations of Jensen Huang's week in Washington (BBC News)
 - [macro] US Supreme Court will not stop Fort Hood attacker's execution (BBC News)
 - [crypto] Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Second US judge blocks Trump's plan to build giant arch (BBC News)
@@ -37,5 +39,3 @@
 - [crypto] Kraken parent Payward clears key hurdle to become U.S. crypto trust bank (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Why Metaplanet might sell Bitcoin to buy back its stock (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Ex-Trump adviser John Bolton jailed for mishandling classified material (BBC News)
-- [macro] Trump posthumously pardons jazz legend Billie Holiday (BBC News)
