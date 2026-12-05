@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T18:52:30.862321+00:00`
-- Market context score: `30.5`
-- News risk score: `55.41`
-- Macro risk score: `36.32`
-- Risk-on score: `6.06`
-- Articles: `20`
+- Generated: `2026-12-05T19:07:24.798860+00:00`
+- Market context score: `32.39`
+- News risk score: `53.58`
+- Macro risk score: `32.63`
+- Risk-on score: `7.33`
+- Articles: `19`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T18:45:00+00:00`
+- Day/swing latest: `2026-12-05T19:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `9`, risk hits `6`, risk headline rate `0.5556`, policy hits `1`
-- macro: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `1`
+- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
+- [macro] Hezbollah says it is launching political movement to defend its existence (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [crypto] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump renames California forest after film star John Wayne (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Binance announces post-quantum upgrade for blockchain security (Cointelegraph.com News)
-- [macro] AI is changing the labor market — even if it’s not killing jobs (Economy)
