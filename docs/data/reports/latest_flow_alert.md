@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-05T04:10:26.123434+00:00`
+- Generated: `2026-12-05T04:15:24.707592+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `3447080.382118` | liquidity: `1031893.38516`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `2423606.3454839992` | liquidity: `993375.5963`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1878062.3271289999` | liquidity: `1513958.91952`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1822748.62` | liquidity: `366096.69537`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `723662.75` | liquidity: `1054305.44022`
-- Another Fed rate hike in 2026? | 24h volume: `444418.122813` | liquidity: `475008.97573`
-- Will Bitcoin dip to $35,000 by December 31, 2026? | 24h volume: `428750.058094` | liquidity: `157753.33395`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `425853.56935000006` | liquidity: `51504.74174`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `3447080.382118` | liquidity: `1047927.97775`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `2423606.3454839992` | liquidity: `991306.13821`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1878062.3271289999` | liquidity: `1534534.39325`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1822748.62` | liquidity: `374739.43208`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `723662.75` | liquidity: `1054615.77978`
+- Another Fed rate hike in 2026? | 24h volume: `444418.122813` | liquidity: `484375.60868`
+- Will Bitcoin dip to $35,000 by December 31, 2026? | 24h volume: `428750.058094` | liquidity: `158939.39989`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `425853.56935000006` | liquidity: `50340.86704`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
