@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T15:07:40.574718+00:00`
+- Generated: `2026-12-05T15:22:32.414290+00:00`
 - Market context score: `32.92`
 - News risk score: `53.0`
 - Macro risk score: `30.33`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T15:00:00+00:00`
+- Day/swing latest: `2026-12-05T15:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [macro] Five killed and foreign hostages seized in militant attack on Pakistan mine (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +37,4 @@
 - [crypto] Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [commodity] Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC (Energy)
-- [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
