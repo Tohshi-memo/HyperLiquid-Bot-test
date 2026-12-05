@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T08:52:26.034008+00:00`
-- Market context score: `42.16`
-- News risk score: `46.48`
-- Macro risk score: `32.65`
-- Risk-on score: `23.06`
+- Generated: `2026-12-05T09:07:25.874308+00:00`
+- Market context score: `43.12`
+- News risk score: `44.83`
+- Macro risk score: `32.78`
+- Risk-on score: `23.85`
 - Articles: `32`
 - Polymarket markets: `395`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T08:45:00+00:00`
+- Day/swing latest: `2026-12-05T09:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `5`, risk headline rate `0.4`, policy hits `0`
-- macro: articles `20`, risk hits `6`, risk headline rate `0.3`, policy hits `1`
+- crypto: articles `11`, risk hits `5`, risk headline rate `0.3636`, policy hits `0`
+- macro: articles `19`, risk hits `6`, risk headline rate `0.3158`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Lottura unveils blockchain-based transparent global lottery powered by crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [crypto] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (Cointelegraph.com News)
 - [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
@@ -38,4 +39,3 @@
 - [macro] US Ambassador to UN Mike Waltz named as new White House press secretary (BBC News)
 - [macro] Ex-Trump adviser John Bolton jailed for mishandling classified material (BBC News)
 - [macro] Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony (BBC News)
-- [macro] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (BBC News)
