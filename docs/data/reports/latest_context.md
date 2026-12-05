@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T14:22:34.286568+00:00`
-- Market context score: `36.17`
-- News risk score: `48.75`
-- Macro risk score: `28.25`
-- Risk-on score: `10.0`
+- Generated: `2026-12-05T14:37:22.984881+00:00`
+- Market context score: `29.98`
+- News risk score: `57.32`
+- Macro risk score: `30.39`
+- Risk-on score: `4.29`
 - Articles: `20`
 - Polymarket markets: `394`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T14:15:00+00:00`
+- Day/swing latest: `2026-12-05T14:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `4`, risk hits `3`, risk headline rate `0.5`, policy hits `1`
-- macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `0`
+- crypto: articles `6`, risk hits `5`, risk headline rate `0.6667`, policy hits `1`
+- macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Binance announces post-quantum upgrade for blockchain security (Cointelegraph.com News)
 - [macro] AI is changing the labor market — even if it’s not killing jobs (Economy)
 - [crypto] Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Five killed and foreign hostages seized in militant attack on Pakistan mine (BBC News)
 - [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
 - [crypto] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (Cointelegraph.com News)
-- [macro] From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? (BBC News)
-- [crypto] Lottura unveils blockchain-based transparent global lottery powered by crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
