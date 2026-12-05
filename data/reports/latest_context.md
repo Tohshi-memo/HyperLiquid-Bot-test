@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T10:52:32.478994+00:00`
-- Market context score: `37.95`
-- News risk score: `44.88`
-- Macro risk score: `32.0`
-- Risk-on score: `12.08`
-- Articles: `29`
+- Generated: `2026-12-05T11:07:25.570231+00:00`
+- Market context score: `38.96`
+- News risk score: `43.88`
+- Macro risk score: `30.0`
+- Risk-on score: `12.75`
+- Articles: `28`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T10:45:00+00:00`
+- Day/swing latest: `2026-12-05T11:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
-- macro: articles `20`, risk hits `7`, risk headline rate `0.35`, policy hits `0`
+- macro: articles `19`, risk hits `6`, risk headline rate `0.3158`, policy hits `0`
 
 ## Headlines
 
+- [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
 - [crypto] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (Cointelegraph.com News)
 - [crypto] Lottura unveils blockchain-based transparent global lottery powered by crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'There's no way to prepare': The Americans who have witnessed firing squad executions (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Five killed and foreign hostages seized in militant attack on Pakistan mine (BBC News)
 - [crypto] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (Cointelegraph.com News)
-- [macro] Keep AI under human control or risk extinction, Anthropic investor warns (BBC News)
 - [macro] Meet the face behind a viral AI chatbot (BBC News)
 - [macro] Highway tunnel fire in China kills 26, state media reports (BBC News)
 - [macro] New questions raised by BBC investigation into couple's limoncello poisoning deaths (BBC News)
