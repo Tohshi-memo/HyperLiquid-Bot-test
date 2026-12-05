@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T15:37:24.962067+00:00`
-- Market context score: `32.92`
-- News risk score: `53.0`
-- Macro risk score: `30.33`
-- Risk-on score: `7.14`
-- Articles: `21`
+- Generated: `2026-12-05T15:52:26.257130+00:00`
+- Market context score: `31.41`
+- News risk score: `54.5`
+- Macro risk score: `33.32`
+- Risk-on score: `6.19`
+- Articles: `19`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T15:30:00+00:00`
+- Day/swing latest: `2026-12-05T15:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `7`, risk hits `5`, risk headline rate `0.5714`, policy hits `1`
-- macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `0`
+- macro: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `0`
 
 ## Headlines
 
-- [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [macro] Five killed and foreign hostages seized in militant attack on Pakistan mine (BBC News)
+- [macro] Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Binance announces post-quantum upgrade for blockchain security (Cointelegraph.com News)
