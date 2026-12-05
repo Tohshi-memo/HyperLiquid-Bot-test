@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-05T20:52:21.705115+00:00`
-- Market context score: `28.32`
-- News risk score: `58.61`
-- Macro risk score: `36.45`
-- Risk-on score: `3.98`
-- Articles: `19`
-- Polymarket markets: `394`
+- Generated: `2026-12-05T21:07:21.777171+00:00`
+- Market context score: `25.53`
+- News risk score: `62.72`
+- Macro risk score: `36.6`
+- Risk-on score: `1.3`
+- Articles: `18`
+- Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-05T20:45:00+00:00`
+- Day/swing latest: `2026-12-05T21:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `6`, risk headline rate `0.625`, policy hits `1`
+- crypto: articles `7`, risk hits `6`, risk headline rate `0.7143`, policy hits `1`
 - macro: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `1`
 
 ## Headlines
 
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
+- [macro] Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Trump renames California forest after film star John Wayne (BBC News)
 - [crypto] Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Cuba condemns plane dropping leaflets over 'violation' of its airspace (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
