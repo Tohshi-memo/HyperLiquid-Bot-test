@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T22:52:25.910231+00:00`
+- Generated: `2026-12-06T23:07:24.716581+00:00`
 - Market context score: `54.0`
 - News risk score: `35.33`
 - Macro risk score: `28.67`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T22:45:00+00:00`
+- Day/swing latest: `2026-12-06T23:00:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Watch: What hurdles remain before a new Israeli government forms? (BBC News)
 - [macro] Watch: Destruction as tornadoes hit southern US states (BBC News)
 - [macro] Runner hurt in Colombia crash improving, say team (BBC News)
 - [crypto] Unpacking the way AI threats to cryptography were disclosed: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [macro] French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival (BBC News)
 - [macro] Dozens killed in attacks in Nigerian plateau, local group says (BBC News)
 - [macro] Iran says women can ride motorcycles - but only if they wear a hijab (BBC News)
-- [macro] New Yorkers march to honour immigrant chef killed in subway attack (BBC News)
