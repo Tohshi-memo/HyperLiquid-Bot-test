@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T06:52:27.087720+00:00`
-- Market context score: `49.5`
-- News risk score: `36.75`
-- Macro risk score: `49.5`
-- Risk-on score: `37.5`
-- Articles: `8`
+- Generated: `2026-12-06T07:07:29.962554+00:00`
+- Market context score: `46.76`
+- News risk score: `39.43`
+- Macro risk score: `54.86`
+- Risk-on score: `35.71`
+- Articles: `7`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T06:45:00+00:00`
+- Day/swing latest: `2026-12-06T07:00:00+00:00`
 
 ## News Categories
 
-- macro: articles `8`, risk hits `5`, risk headline rate `0.625`, policy hits `0`
+- macro: articles `7`, risk hits `5`, risk headline rate `0.7143`, policy hits `0`
 
 ## Headlines
 
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
+- [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
 - [macro] Watch: What we know about attack on Pakistan mine (BBC News)
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Luigi Mangione's lawyers ask for 25-year maximum prison sentence (BBC News)
 - [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
-- [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
-- [macro] Hezbollah says it is launching political campaign to defend its existence (BBC News)
