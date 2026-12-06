@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-06T17:40:27.484420+00:00`
+- Generated: `2026-12-06T17:45:34.893496+00:00`
 - Flow alert score: `17.08`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `7100988.147439` | liquidity: `349955.46978`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `997193.620316` | liquidity: `1182566.61806`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `697293.4386419998` | liquidity: `312221.54529`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `611449.0219999999` | liquidity: `257967.07098`
-- Will the US confirm that aliens exist before 2027? | 24h volume: `572540.4006` | liquidity: `1394806.13526`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `502286.51102` | liquidity: `178002.35232`
-- Clarity Act (H.R.3633) signed into law in 2026? | 24h volume: `396336.37065299996` | liquidity: `237093.26876`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `331241.07275299996` | liquidity: `1025625.6769`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `7100988.147439` | liquidity: `349335.97375`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `997193.620316` | liquidity: `1179452.7677`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `697293.4386419998` | liquidity: `306849.74631`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `611449.0219999999` | liquidity: `250488.86958`
+- Will the US confirm that aliens exist before 2027? | 24h volume: `572540.4006` | liquidity: `1394885.34526`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `502286.51102` | liquidity: `184676.76317`
+- Clarity Act (H.R.3633) signed into law in 2026? | 24h volume: `396336.37065299996` | liquidity: `243313.09737`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `331241.07275299996` | liquidity: `1027413.38001`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
