@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T07:52:29.216934+00:00`
-- Market context score: `39.22`
-- News risk score: `38.0`
-- Macro risk score: `52.0`
-- Risk-on score: `16.67`
-- Articles: `10`
+- Generated: `2026-12-06T08:07:31.571830+00:00`
+- Market context score: `41.26`
+- News risk score: `36.0`
+- Macro risk score: `48.0`
+- Risk-on score: `18.0`
+- Articles: `11`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T07:45:00+00:00`
+- Day/swing latest: `2026-12-06T08:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `9`, risk hits `6`, risk headline rate `0.6667`, policy hits `0`
+- macro: articles `10`, risk hits `6`, risk headline rate `0.6`, policy hits `0`
 
 ## Headlines
 
 - [crypto] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (Cointelegraph.com News)
+- [macro] Two British men freed after 18 years in Dubai prison (BBC News)
 - [macro] Israel says it targeted Hamas military chief in overnight Gaza strike (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Watch: What we know about attack on Pakistan mine (BBC News)
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Luigi Mangione's lawyers ask for 25-year maximum prison sentence (BBC News)
-- [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
