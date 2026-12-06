@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T09:22:29.154726+00:00`
-- Market context score: `42.62`
-- News risk score: `34.67`
-- Macro risk score: `45.33`
-- Risk-on score: `18.89`
-- Articles: `10`
+- Generated: `2026-12-06T09:37:30.437543+00:00`
+- Market context score: `44.32`
+- News risk score: `33.0`
+- Macro risk score: `42.0`
+- Risk-on score: `20.0`
+- Articles: `11`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T09:15:00+00:00`
+- Day/swing latest: `2026-12-06T09:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `9`, risk hits `5`, risk headline rate `0.5556`, policy hits `0`
+- macro: articles `10`, risk hits `5`, risk headline rate `0.5`, policy hits `0`
 
 ## Headlines
 
@@ -34,6 +34,6 @@
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
 - [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
+- [macro] Jensen Huang's Senate grilling may be just a preview for what big tech has coming (BBC News)
 - [macro] Do you need a back-up bank account? Why millions of people already have one (BBC News)
 - [macro] Watch: What we know about attack on Pakistan mine (BBC News)
-- [macro] US military executes Fort Hood attacker by firing squad (BBC News)
