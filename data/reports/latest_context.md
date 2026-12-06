@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T22:37:25.130316+00:00`
-- Market context score: `48.12`
-- News risk score: `41.33`
+- Generated: `2026-12-06T22:52:25.910231+00:00`
+- Market context score: `54.0`
+- News risk score: `35.33`
 - Macro risk score: `28.67`
-- Risk-on score: `30.44`
-- Articles: `24`
+- Risk-on score: `38.44`
+- Articles: `23`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T22:30:00+00:00`
+- Day/swing latest: `2026-12-06T22:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `5`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
 - macro: articles `18`, risk hits `6`, risk headline rate `0.2778`, policy hits `0`
 
 ## Headlines
@@ -31,9 +31,9 @@
 - [macro] Runner hurt in Colombia crash improving, say team (BBC News)
 - [crypto] Unpacking the way AI threats to cryptography were disclosed: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Gambian president wins third term in tight election (BBC News)
+- [macro] The powerful figures and detail behind Man City deception - over 958 pages (BBC News)
 - [macro] Democratic Senate leader Chuck Schumer will not seek re-election in 2028 (BBC News)
 - [macro] French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival (BBC News)
 - [macro] Dozens killed in attacks in Nigerian plateau, local group says (BBC News)
 - [macro] Iran says women can ride motorcycles - but only if they wear a hijab (BBC News)
 - [macro] New Yorkers march to honour immigrant chef killed in subway attack (BBC News)
-- [crypto] Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
