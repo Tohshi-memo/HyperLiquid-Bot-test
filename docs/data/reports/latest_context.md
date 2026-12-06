@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T14:52:29.017824+00:00`
-- Market context score: `44.2`
-- News risk score: `45.0`
-- Macro risk score: `30.0`
-- Risk-on score: `25.33`
-- Articles: `15`
+- Generated: `2026-12-06T15:07:23.827902+00:00`
+- Market context score: `45.03`
+- News risk score: `44.18`
+- Macro risk score: `28.36`
+- Risk-on score: `25.88`
+- Articles: `16`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T14:45:00+00:00`
+- Day/swing latest: `2026-12-06T15:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `5`, risk hits `3`, risk headline rate `0.4`, policy hits `0`
-- macro: articles `10`, risk hits `4`, risk headline rate `0.3`, policy hits `0`
+- macro: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
 
 ## Headlines
 
+- [macro] AI is changing the labor market — even if it’s not killing jobs (Economy)
 - [macro] Business secretary warns against laws to slow AI development (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Payward wins conditional OCC approval for US national trust bank (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] Burnham's meetings with Man City to be published 'shortly', minister says (BBC News)
 - [macro] Hamas military chief killed in overnight Gaza strike (BBC News)
 - [macro] Chicago Med star Marlyne Barrett dies aged 48 (BBC News)
-- [macro] Two British men freed after 18 years in Dubai prison (BBC News)
