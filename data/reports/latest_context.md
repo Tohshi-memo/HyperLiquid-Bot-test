@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T10:07:29.383170+00:00`
-- Market context score: `46.02`
-- News risk score: `31.33`
-- Macro risk score: `38.67`
-- Risk-on score: `21.11`
-- Articles: `10`
+- Generated: `2026-12-06T10:22:31.490042+00:00`
+- Market context score: `48.49`
+- News risk score: `28.91`
+- Macro risk score: `33.82`
+- Risk-on score: `22.73`
+- Articles: `12`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T10:00:00+00:00`
+- Day/swing latest: `2026-12-06T10:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `9`, risk hits `4`, risk headline rate `0.4444`, policy hits `0`
+- macro: articles `11`, risk hits `4`, risk headline rate `0.3636`, policy hits `0`
 
 ## Headlines
 
@@ -35,5 +35,5 @@
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
 - [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
 - [macro] Jensen Huang's Senate grilling may be just a preview for what big tech has coming (BBC News)
+- [macro] Jensen Huang's Senate grilling may be just a preview for what big tech has coming (BBC News)
 - [macro] Do you need a back-up bank account? Why millions of people already have one (BBC News)
-- [macro] Watch: What we know about attack on Pakistan mine (BBC News)
