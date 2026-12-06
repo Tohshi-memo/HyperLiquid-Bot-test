@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T07:37:26.747098+00:00`
+- Generated: `2026-12-06T07:52:29.216934+00:00`
 - Market context score: `39.22`
 - News risk score: `38.0`
 - Macro risk score: `52.0`
 - Risk-on score: `16.67`
-- Articles: `9`
+- Articles: `10`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,14 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T07:30:00+00:00`
+- Day/swing latest: `2026-12-06T07:45:00+00:00`
 
 ## News Categories
 
+- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `9`, risk hits `6`, risk headline rate `0.6667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (Cointelegraph.com News)
 - [macro] Israel says it targeted Hamas military chief in overnight Gaza strike (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
