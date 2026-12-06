@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T09:07:28.178989+00:00`
-- Market context score: `40.5`
-- News risk score: `36.75`
-- Macro risk score: `49.5`
-- Risk-on score: `17.5`
-- Articles: `9`
+- Generated: `2026-12-06T09:22:29.154726+00:00`
+- Market context score: `42.62`
+- News risk score: `34.67`
+- Macro risk score: `45.33`
+- Risk-on score: `18.89`
+- Articles: `10`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T09:00:00+00:00`
+- Day/swing latest: `2026-12-06T09:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `8`, risk hits `5`, risk headline rate `0.625`, policy hits `0`
+- macro: articles `9`, risk hits `5`, risk headline rate `0.5556`, policy hits `0`
 
 ## Headlines
 
+- [macro] Crowds gather on Bondi Beach to mark anniversary of mass shooting (BBC News)
 - [macro] Hamas military chief killed in overnight Gaza strike, says IDF (BBC News)
 - [crypto] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (Cointelegraph.com News)
 - [macro] Two British men freed after 18 years in Dubai prison (BBC News)
