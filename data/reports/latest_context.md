@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T05:07:28.555497+00:00`
-- Market context score: `51.13`
-- News risk score: `35.14`
-- Macro risk score: `46.29`
-- Risk-on score: `38.57`
-- Articles: `8`
+- Generated: `2026-12-06T05:22:27.885004+00:00`
+- Market context score: `49.5`
+- News risk score: `36.75`
+- Macro risk score: `49.5`
+- Risk-on score: `37.5`
+- Articles: `9`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T05:00:00+00:00`
+- Day/swing latest: `2026-12-06T05:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `7`, risk hits `4`, risk headline rate `0.5714`, policy hits `0`
+- macro: articles `8`, risk hits `5`, risk headline rate `0.625`, policy hits `0`
 
 ## Headlines
 
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
+- [macro] Surfer dies in shark attack in eastern Australia (BBC News)
 - [macro] Watch: What we know about attack on Pakistan mine (BBC News)
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Luigi Mangione's lawyers ask for 25-year maximum prison sentence (BBC News)
