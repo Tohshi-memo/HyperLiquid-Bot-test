@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T19:37:25.776340+00:00`
-- Market context score: `49.58`
-- News risk score: `39.19`
+- Generated: `2026-12-06T19:52:31.298603+00:00`
+- Market context score: `48.12`
+- News risk score: `41.33`
 - Macro risk score: `28.67`
-- Risk-on score: `31.87`
-- Articles: `25`
+- Risk-on score: `30.44`
+- Articles: `24`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T19:30:00+00:00`
+- Day/swing latest: `2026-12-06T19:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `7`, risk hits `3`, risk headline rate `0.2857`, policy hits `0`
+- crypto: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
 - macro: articles `18`, risk hits `6`, risk headline rate `0.2778`, policy hits `0`
 
 ## Headlines
 
+- [macro] Runner hurt in Colombia crash improving, say team (BBC News)
 - [crypto] Unpacking the way AI threats to cryptography were disclosed: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Gambian president wins third term in tight election (BBC News)
 - [macro] Democratic Senate leader Chuck Schumer will not seek re-election in 2028 (BBC News)
@@ -36,4 +37,3 @@
 - [macro] New Yorkers march to honour immigrant chef killed in subway attack (BBC News)
 - [crypto] Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] AI is changing the labor market — even if it’s not killing jobs (Economy)
-- [macro] Business secretary warns against laws to slow AI development (BBC News)
