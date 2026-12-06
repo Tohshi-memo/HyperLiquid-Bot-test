@@ -2,8 +2,8 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2026-12-06T21:07:27.033166+00:00`
-- Observed: `2026-12-06T21:00:00+00:00`
+- Generated: `2026-12-06T21:22:32.449307+00:00`
+- Observed: `2026-12-06T21:15:00+00:00`
 - Assets: `1777`
 
 ## Top Activity
@@ -20,11 +20,11 @@ Individual asset screen for drilling down from class-level signals.
 - `#537330` unknown price `0.04633` 4h `-17.9419` vol `0.0` relationship `news_risk_high->#537330_1h`
 - `#530500` unknown price `0.49972` 4h `0.0` vol `0.0` relationship `news_risk_high->#530500_4h`
 - `@1042` unknown price `0.5` 4h `0.0` vol `0.0` relationship `market_context_high->@1042_24h`
-- `#537260` unknown price `0.15728` 4h `-13.8145` vol `0.0` relationship `news_risk_high->#537260_1h`
-- `#562050` unknown price `0.13596` 4h `-11.9487` vol `0.0` relationship `news_risk_high->#562050_1h`
-- `#199890` unknown price `0.006075` 4h `47.6306` vol `0.0` relationship `market_context_high->#199890_4h`
-- `#582450` unknown price `0.181` 4h `3.1339` vol `0.0` relationship `news_risk_high->#582450_4h`
-- `xyz:BE` equity price `218.87` 4h `0.0091` vol `390999.89` relationship `market_context_high->xyz:BE_24h`
+- `#537260` unknown price `0.18267` 4h `0.5532` vol `0.0` relationship `news_risk_high->#537260_1h`
+- `#562050` unknown price `0.152875` 4h `1.7708` vol `0.0` relationship `news_risk_high->#562050_1h`
+- `#199890` unknown price `0.00607` 4h `-0.0823` vol `0.0` relationship `market_context_high->#199890_4h`
+- `#582450` unknown price `0.171` 4h `-2.5641` vol `0.0` relationship `news_risk_high->#582450_4h`
+- `xyz:BE` equity price `218.98` 4h `0.2289` vol `411239.25` relationship `market_context_high->xyz:BE_24h`
 - `#530501` unknown price `0.50028` 4h `0.0` vol `0.0` relationship `news_risk_high->#530501_4h`
-- `USELESS` crypto_alt price `0.081575` 4h `1.231` vol `868958.0` relationship `market_context_high->USELESS_24h`
-- `xyz:SHAZ` equity price `23.2995` 4h `-0.2803` vol `133632.79` relationship `market_context_high->xyz:SHAZ_24h`
+- `USELESS` crypto_alt price `0.081634` 4h `2.9926` vol `868333.97` relationship `market_context_high->USELESS_24h`
+- `xyz:SHAZ` equity price `23.294` 4h `-0.2868` vol `137227.63` relationship `market_context_high->xyz:SHAZ_24h`
