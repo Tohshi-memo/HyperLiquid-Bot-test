@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T14:07:38.051793+00:00`
-- Market context score: `41.07`
-- News risk score: `41.18`
+- Generated: `2026-12-06T14:22:26.906823+00:00`
+- Market context score: `41.97`
+- News risk score: `48.68`
 - Macro risk score: `28.36`
-- Risk-on score: `14.55`
-- Articles: `14`
+- Risk-on score: `22.88`
+- Articles: `15`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T14:00:00+00:00`
+- Day/swing latest: `2026-12-06T14:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `4`, risk hits `3`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Payward wins conditional OCC approval for US national trust bank (Cointelegraph.com News)
 - [crypto] France’s DeFi liability proposal could leave platforms paying (Cointelegraph.com News)
 - [macro] Business secretary warns against laws to slow AI development (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Chicago Med star Marlyne Barrett dies aged 48 (BBC News)
 - [macro] Two British men freed after 18 years in Dubai prison (BBC News)
 - [macro] Crowds gather on Bondi Beach to mark anniversary of mass shooting (BBC News)
-- [crypto] Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (Cointelegraph.com News)
