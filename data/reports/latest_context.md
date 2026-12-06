@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T07:22:35.459485+00:00`
-- Market context score: `46.76`
-- News risk score: `39.43`
-- Macro risk score: `54.86`
-- Risk-on score: `35.71`
-- Articles: `7`
+- Generated: `2026-12-06T07:37:26.747098+00:00`
+- Market context score: `39.22`
+- News risk score: `38.0`
+- Macro risk score: `52.0`
+- Risk-on score: `16.67`
+- Articles: `9`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T07:15:00+00:00`
+- Day/swing latest: `2026-12-06T07:30:00+00:00`
 
 ## News Categories
 
-- macro: articles `7`, risk hits `5`, risk headline rate `0.7143`, policy hits `0`
+- macro: articles `9`, risk hits `6`, risk headline rate `0.6667`, policy hits `0`
 
 ## Headlines
 
+- [macro] Israel says it targeted Hamas military chief in overnight Gaza strike (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
 - [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
+- [macro] Do you need a back-up bank account? Why millions of people already have one (BBC News)
 - [macro] Watch: What we know about attack on Pakistan mine (BBC News)
 - [macro] US military executes Fort Hood attacker by firing squad (BBC News)
 - [macro] Luigi Mangione's lawyers ask for 25-year maximum prison sentence (BBC News)
