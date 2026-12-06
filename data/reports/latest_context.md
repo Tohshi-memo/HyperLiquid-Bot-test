@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T11:22:31.229191+00:00`
-- Market context score: `34.12`
-- News risk score: `50.5`
-- Macro risk score: `32.0`
-- Risk-on score: `8.33`
-- Articles: `11`
+- Generated: `2026-12-06T11:37:24.712753+00:00`
+- Market context score: `35.14`
+- News risk score: `49.5`
+- Macro risk score: `30.0`
+- Risk-on score: `9.0`
+- Articles: `12`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T11:15:00+00:00`
+- Day/swing latest: `2026-12-06T11:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
+- macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
@@ -31,9 +31,9 @@
 - [macro] Crowds gather on Bondi Beach to mark anniversary of mass shooting (BBC News)
 - [crypto] Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (Cointelegraph.com News)
 - [macro] Hamas military chief killed in overnight Gaza strike, says IDF (BBC News)
+- [macro] 'Cutting contact with my family was devastating, but I found peace' (BBC News)
 - [crypto] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (Cointelegraph.com News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
 - [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
-- [macro] Jensen Huang's Senate grilling may be just a preview for what big tech has coming (BBC News)
 - [macro] Jensen Huang's Senate grilling may be just a preview for what big tech has coming (BBC News)
