@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T04:52:30.892784+00:00`
-- Market context score: `53.32`
-- News risk score: `33.0`
-- Macro risk score: `42.0`
-- Risk-on score: `40.0`
-- Articles: `9`
+- Generated: `2026-12-06T05:07:28.555497+00:00`
+- Market context score: `51.13`
+- News risk score: `35.14`
+- Macro risk score: `46.29`
+- Risk-on score: `38.57`
+- Articles: `8`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T04:45:00+00:00`
+- Day/swing latest: `2026-12-06T05:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `8`, risk hits `4`, risk headline rate `0.5`, policy hits `0`
+- macro: articles `7`, risk hits `4`, risk headline rate `0.5714`, policy hits `0`
 
 ## Headlines
 
@@ -35,4 +35,3 @@
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Hezbollah says it is launching political campaign to defend its existence (BBC News)
 - [crypto] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Trump renames California forest after film star John Wayne (BBC News)
