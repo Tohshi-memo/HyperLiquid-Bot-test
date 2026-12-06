@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T08:07:31.571830+00:00`
-- Market context score: `41.26`
-- News risk score: `36.0`
-- Macro risk score: `48.0`
-- Risk-on score: `18.0`
-- Articles: `11`
+- Generated: `2026-12-06T08:22:38.097352+00:00`
+- Market context score: `42.62`
+- News risk score: `34.67`
+- Macro risk score: `45.33`
+- Risk-on score: `18.89`
+- Articles: `10`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T08:00:00+00:00`
+- Day/swing latest: `2026-12-06T08:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `10`, risk hits `6`, risk headline rate `0.6`, policy hits `0`
+- macro: articles `9`, risk hits `5`, risk headline rate `0.5556`, policy hits `0`
 
 ## Headlines
 
+- [macro] Hamas military chief killed in overnight Gaza strike, says IDF (BBC News)
 - [crypto] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (Cointelegraph.com News)
 - [macro] Two British men freed after 18 years in Dubai prison (BBC News)
-- [macro] Israel says it targeted Hamas military chief in overnight Gaza strike (BBC News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
 - [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
