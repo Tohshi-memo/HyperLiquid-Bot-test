@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T16:22:28.278271+00:00`
-- Market context score: `47.26`
-- News risk score: `42.0`
+- Generated: `2026-12-06T16:37:28.750458+00:00`
+- Market context score: `52.3`
+- News risk score: `39.0`
 - Macro risk score: `24.0`
-- Risk-on score: `27.33`
-- Articles: `15`
+- Risk-on score: `36.0`
+- Articles: `16`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T16:15:00+00:00`
+- Day/swing latest: `2026-12-06T16:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `5`, risk hits `3`, risk headline rate `0.4`, policy hits `0`
+- crypto: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
 - macro: articles `10`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] AI is changing the labor market — even if it’s not killing jobs (Economy)
 - [macro] Business secretary warns against laws to slow AI development (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] One year on from Bondi Beach shooting, Australia remembers (BBC News)
 - [macro] Burnham's meetings with Man City to be published 'shortly', minister says (BBC News)
 - [macro] Hamas military chief killed in overnight Gaza strike (BBC News)
-- [macro] Chicago Med star Marlyne Barrett dies aged 48 (BBC News)
