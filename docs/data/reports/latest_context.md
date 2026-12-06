@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T05:52:28.626035+00:00`
+- Generated: `2026-12-06T06:07:26.665377+00:00`
 - Market context score: `49.5`
 - News risk score: `36.75`
 - Macro risk score: `49.5`
 - Risk-on score: `37.5`
-- Articles: `9`
+- Articles: `8`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,10 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T05:45:00+00:00`
+- Day/swing latest: `2026-12-06T06:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `8`, risk hits `5`, risk headline rate `0.625`, policy hits `0`
 
 ## Headlines
@@ -35,4 +34,3 @@
 - [macro] Greece tax site temporarily taken offline over cyber-attack (BBC News)
 - [macro] Pilot rescued after US fighter jet downed in Strait of Hormuz (BBC News)
 - [macro] Hezbollah says it is launching political campaign to defend its existence (BBC News)
-- [crypto] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
