@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-06T12:07:26.025785+00:00`
-- Market context score: `33.19`
-- News risk score: `51.41`
-- Macro risk score: `33.82`
-- Risk-on score: `7.73`
-- Articles: `13`
+- Generated: `2026-12-06T12:22:23.924179+00:00`
+- Market context score: `34.12`
+- News risk score: `50.5`
+- Macro risk score: `32.0`
+- Risk-on score: `8.33`
+- Articles: `14`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,22 +18,22 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-06T12:00:00+00:00`
+- Day/swing latest: `2026-12-06T12:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `11`, risk hits `5`, risk headline rate `0.3636`, policy hits `0`
+- macro: articles `12`, risk hits `5`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [macro] Hamas military chief killed in overnight Gaza strike (BBC News)
+- [macro] Chicago Med star Marlyne Barrett dies aged 48 (BBC News)
 - [macro] Business secretary warns against laws to slow AI development (BBC News)
 - [macro] Two British men freed after 18 years in Dubai prison (BBC News)
 - [macro] Crowds gather on Bondi Beach to mark anniversary of mass shooting (BBC News)
 - [crypto] Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (Cointelegraph.com News)
-- [macro] Hamas military chief killed in overnight Gaza strike, says IDF (BBC News)
 - [macro] 'Cutting contact with my family was devastating, but I found peace' (BBC News)
 - [crypto] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (Cointelegraph.com News)
 - [macro] Three foreigners among eight killed in militant attack on Pakistan mine (BBC News)
 - [macro] Surfer dies in shark attack in eastern Australia (BBC News)
-- [macro] BBC speaks to journalist who witnessed Fort Hood firing squad execution (BBC News)
