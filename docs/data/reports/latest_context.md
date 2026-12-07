@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T21:22:43.223472+00:00`
-- Market context score: `46.88`
-- News risk score: `41.08`
-- Macro risk score: `22.54`
-- Risk-on score: `25.16`
-- Articles: `53`
+- Generated: `2026-12-07T21:37:27.628854+00:00`
+- Market context score: `46.36`
+- News risk score: `41.05`
+- Macro risk score: `23.88`
+- Risk-on score: `24.48`
+- Articles: `52`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T21:15:00+00:00`
+- Day/swing latest: `2026-12-07T21:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `28`, risk hits `11`, risk headline rate `0.3214`, policy hits `3`
-- macro: articles `23`, risk hits `4`, risk headline rate `0.1739`, policy hits `0`
+- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `29`, risk hits `11`, risk headline rate `0.3103`, policy hits `4`
+- macro: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin regains ground as investors weigh quantum risks, Fed decision (Cointelegraph.com News)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] White House uses $300m in settlement funds for Trump's DC projects (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks (Cointelegraph.com News)
 - [crypto] Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] CZ urges clear quantum security deadlines, warns of short-term disruption (Cointelegraph.com News)
