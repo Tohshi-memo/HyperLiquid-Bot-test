@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T22:07:28.792117+00:00`
-- Market context score: `47.72`
-- News risk score: `39.41`
-- Macro risk score: `23.42`
-- Risk-on score: `25.95`
-- Articles: `51`
+- Generated: `2026-12-07T22:22:38.278043+00:00`
+- Market context score: `48.29`
+- News risk score: `37.98`
+- Macro risk score: `23.43`
+- Risk-on score: `26.02`
+- Articles: `50`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T22:00:00+00:00`
+- Day/swing latest: `2026-12-07T22:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `28`, risk hits `9`, risk headline rate `0.2857`, policy hits `2`
+- crypto: articles `27`, risk hits `8`, risk headline rate `0.2593`, policy hits `2`
 - macro: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg (Cointelegraph.com News)
 - [crypto] Bitcoin regains ground as investors weigh quantum risks, Fed decision (Cointelegraph.com News)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
@@ -37,4 +38,3 @@
 - [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
 - [crypto] BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks (Cointelegraph.com News)
 - [crypto] Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
