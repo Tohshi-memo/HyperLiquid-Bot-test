@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T23:07:30.975865+00:00`
-- Market context score: `48.4`
-- News risk score: `38.56`
-- Macro risk score: `22.13`
-- Risk-on score: `26.25`
+- Generated: `2026-12-07T23:22:27.019859+00:00`
+- Market context score: `48.94`
+- News risk score: `38.4`
+- Macro risk score: `19.56`
+- Risk-on score: `26.36`
 - Articles: `48`
 - Polymarket markets: `394`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T23:00:00+00:00`
+- Day/swing latest: `2026-12-07T23:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `27`, risk hits `9`, risk headline rate `0.2963`, policy hits `4`
-- macro: articles `20`, risk hits `3`, risk headline rate `0.15`, policy hits `0`
+- crypto: articles `28`, risk hits `11`, risk headline rate `0.3214`, policy hits `4`
+- macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `0`
 
 ## Headlines
 
+- [crypto] U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Finding out about Huang's affair was 'not good', Nvidia's top lawyer says (BBC News)
 - [macro] UK social media ban for under-16s to start on 26 May (BBC News)
 - [crypto] Bitcoin treasury firms split on strategy amid market downturn (Cointelegraph.com News)
 - [crypto] Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] White House uses $300m in settlement funds for Trump's DC projects (BBC News)
 - [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
-- [crypto] Kalshi asks Supreme Court to hold off on sports betting case (Cointelegraph.com News)
-- [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
