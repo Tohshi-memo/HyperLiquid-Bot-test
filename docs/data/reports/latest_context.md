@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T13:22:25.111266+00:00`
-- Market context score: `34.73`
-- News risk score: `50.46`
-- Macro risk score: `30.69`
-- Risk-on score: `9.17`
-- Articles: `42`
+- Generated: `2026-12-07T13:37:27.353511+00:00`
+- Market context score: `37.47`
+- News risk score: `49.86`
+- Macro risk score: `31.24`
+- Risk-on score: `14.96`
+- Articles: `43`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T13:15:00+00:00`
+- Day/swing latest: `2026-12-07T13:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `18`, risk hits `10`, risk headline rate `0.5`, policy hits `4`
+- crypto: articles `19`, risk hits `10`, risk headline rate `0.4737`, policy hits `5`
 - macro: articles `21`, risk hits `7`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Strategy buys 500 Bitcoin despite $24B in unrealized losses (Cointelegraph.com News)
 - [crypto] Bitcoin’s AI security risks are harder to predict than quantum threats (Cointelegraph.com News)
 - [macro] Elon Musk's Tesla and SpaceX call off talks over mega-merger (BBC News)
 - [macro] Elon Musk's Tesla and SpaceX call off talks over mega-merger (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] New 23-hour-a-day Wall Street trading kicks off (BBC News)
 - [macro] New 23-hour-a-day Wall Street trading kicks off (BBC News)
-- [macro] Nigeria declared free of Ebola after 42-day monitoring period (BBC News)
