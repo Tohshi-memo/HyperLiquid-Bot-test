@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T08:37:40.773472+00:00`
-- Market context score: `35.42`
-- News risk score: `50.06`
+- Generated: `2026-12-07T08:52:41.633401+00:00`
+- Market context score: `37.12`
+- News risk score: `47.56`
 - Macro risk score: `26.12`
-- Risk-on score: `8.63`
-- Articles: `26`
+- Risk-on score: `10.29`
+- Articles: `27`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T08:30:00+00:00`
+- Day/swing latest: `2026-12-07T08:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `9`, risk hits `5`, risk headline rate `0.5556`, policy hits `0`
+- crypto: articles `10`, risk hits `5`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
 
 ## Headlines
 
+- [macro] Spending too much already this month? Here are 3 ways to stop (BBC News)
+- [crypto] Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (Cointelegraph.com News)
 - [macro] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM (BBC News)
-- [macro] 'You do you' - three ways to stop overspending in December (BBC News)
 - [macro] Zelensky warns UK that Russia 'hates you' (BBC News)
 - [macro] Search for missing MH370 plane resumes as families cling to hope for answers (BBC News)
 - [macro] Pakistan accuses India's spy agency of masterminding copper mine attack (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles (Energy)
 - [crypto] BN254 explained: What Ethereum’s warning means for crypto (Cointelegraph.com News)
 - [crypto] Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
