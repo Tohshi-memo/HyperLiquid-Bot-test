@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T18:52:36.314061+00:00`
-- Market context score: `46.75`
-- News risk score: `40.9`
-- Macro risk score: `24.91`
-- Risk-on score: `25.6`
-- Articles: `55`
+- Generated: `2026-12-07T19:07:25.765017+00:00`
+- Market context score: `46.99`
+- News risk score: `40.65`
+- Macro risk score: `24.89`
+- Risk-on score: `25.92`
+- Articles: `56`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T18:45:00+00:00`
+- Day/swing latest: `2026-12-07T19:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `25`, risk hits `9`, risk headline rate `0.28`, policy hits `3`
+- crypto: articles `26`, risk hits `9`, risk headline rate `0.2692`, policy hits `3`
 - macro: articles `28`, risk hits `6`, risk headline rate `0.2143`, policy hits `0`
 
 ## Headlines
 
+- [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
+- [crypto] Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] CZ urges clear quantum security deadlines, warns of short-term disruption (Cointelegraph.com News)
 - [crypto] Quantum-safe bitcoin payments now cost about $1, down from as much as $200 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse (Cointelegraph.com News)
 - [macro] Former South African football star found murdered in Johannesburg (BBC News)
 - [macro] Belgian murderer swaps clothes with daughter to escape prison (BBC News)
-- [crypto] NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] NYSE parent ICE to allow USDC as collateral for crypto futures (Cointelegraph.com News)
