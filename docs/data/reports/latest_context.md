@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T04:37:30.738371+00:00`
-- Market context score: `53.38`
-- News risk score: `33.75`
-- Macro risk score: `21.0`
-- Risk-on score: `32.83`
-- Articles: `24`
+- Generated: `2026-12-07T04:52:28.015745+00:00`
+- Market context score: `49.98`
+- News risk score: `39.33`
+- Macro risk score: `18.67`
+- Risk-on score: `29.11`
+- Articles: `23`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T04:30:00+00:00`
+- Day/swing latest: `2026-12-07T04:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `19`, risk hits `3`, risk headline rate `0.1579`, policy hits `0`
+- crypto: articles `5`, risk hits `2`, risk headline rate `0.4`, policy hits `0`
+- macro: articles `17`, risk hits `2`, risk headline rate `0.1176`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] New 23-hour-a-day Wall Street trading kicks off in Asia (BBC News)
 - [macro] New 23-hour-a-day Wall Street trading kicks off in Asia (BBC News)
 - [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
@@ -36,5 +37,4 @@
 - [crypto] NSA mulls restrictions on AI-powered cryptography research: Reuters (Cointelegraph.com News)
 - [macro] China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’ (Economy)
 - [macro] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says (BBC News)
-- [macro] India's chipmaking ambitions are taking off, but the real challenge is ahead (BBC News)
-- [macro] Will more budget airlines go bankrupt and ticket prices go up? (BBC News)
+- [macro] India wants to be a chip powerhouse. What's standing in its way? (BBC News)
