@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-07T16:25:38.008153+00:00`
+- Generated: `2026-12-07T16:30:36.862742+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1838127.1954090002` | liquidity: `965474.68898`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1805257.305171` | liquidity: `343858.67644`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1545238.6310860002` | liquidity: `200204.27592`
-- Russia military action against an EU country by December 31, 2026? | 24h volume: `1290063.0433959996` | liquidity: `109838.1138`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `964389.306361` | liquidity: `1547714.88039`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `724756.2577349999` | liquidity: `262313.12322`
-- Will Sylvain Durif win the 2027 French presidential election? | 24h volume: `647499.0959679999` | liquidity: `716291.0891`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `530213.312014` | liquidity: `122337.41909`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1838127.1954090002` | liquidity: `958299.05605`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1805257.305171` | liquidity: `350058.54028`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1545238.6310860002` | liquidity: `210777.3291`
+- Russia military action against an EU country by December 31, 2026? | 24h volume: `1290063.0433959996` | liquidity: `92687.10189`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `964389.306361` | liquidity: `1534741.71208`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `724756.2577349999` | liquidity: `254410.45379`
+- Will Sylvain Durif win the 2027 French presidential election? | 24h volume: `647499.0959679999` | liquidity: `716608.6591`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `530213.312014` | liquidity: `121255.09583`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
