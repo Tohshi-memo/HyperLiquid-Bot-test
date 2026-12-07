@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T08:22:27.581047+00:00`
+- Generated: `2026-12-07T08:37:40.773472+00:00`
 - Market context score: `35.42`
 - News risk score: `50.06`
 - Macro risk score: `26.12`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T08:15:00+00:00`
+- Day/swing latest: `2026-12-07T08:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM (BBC News)
 - [macro] 'You do you' - three ways to stop overspending in December (BBC News)
 - [macro] Zelensky warns UK that Russia 'hates you' (BBC News)
 - [macro] Search for missing MH370 plane resumes as families cling to hope for answers (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] BN254 explained: What Ethereum’s warning means for crypto (Cointelegraph.com News)
 - [crypto] Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] XRP Ledger tests quantum-safe security without restarting its network (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
