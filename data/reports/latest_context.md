@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T09:52:25.573083+00:00`
-- Market context score: `37.88`
-- News risk score: `46.82`
-- Macro risk score: `24.63`
-- Risk-on score: `10.79`
-- Articles: `29`
+- Generated: `2026-12-07T10:07:26.070146+00:00`
+- Market context score: `36.49`
+- News risk score: `49.03`
+- Macro risk score: `24.81`
+- Risk-on score: `9.64`
+- Articles: `31`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T09:45:00+00:00`
+- Day/swing latest: `2026-12-07T10:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `5`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `16`, risk hits `4`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `11`, risk hits `7`, risk headline rate `0.5455`, policy hits `2`
+- macro: articles `17`, risk hits `4`, risk headline rate `0.2353`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC (Energy)
 - [macro] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM (BBC News)
+- [macro] Tax rises force distilleries to change how they work (BBC News)
 - [macro] New Yorkers march to honour immigrant chef killed in subway attack (BBC News)
 - [macro] Three ways to spend less this December (BBC News)
 - [macro] Warning ticket prices will rise if more budget airlines collapse (BBC News)
 - [crypto] Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (Cointelegraph.com News)
 - [macro] South Africa's ports face fresh disruption after cyber threat (BBC News)
 - [macro] Zelensky warns UK that Russia 'hates you' (BBC News)
-- [macro] Search for missing MH370 plane resumes as families cling to hope for answers (BBC News)
-- [macro] Pakistan accuses India's spy agency of masterminding copper mine attack (BBC News)
