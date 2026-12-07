@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T09:07:28.316241+00:00`
-- Market context score: `40.72`
-- News risk score: `44.03`
-- Macro risk score: `19.06`
-- Risk-on score: `12.65`
+- Generated: `2026-12-07T09:22:26.761484+00:00`
+- Market context score: `38.92`
+- News risk score: `45.79`
+- Macro risk score: `22.59`
+- Risk-on score: `11.47`
 - Articles: `27`
 - Polymarket markets: `396`
 
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T09:00:00+00:00`
+- Day/swing latest: `2026-12-07T09:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `10`, risk hits `5`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `0`
+- macro: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
-- [macro] Will more budget airlines go bust and ticket prices go up? (BBC News)
-- [macro] Spending too much already this month? Here are 3 ways to stop (BBC News)
+- [macro] Three ways to spend less this December (BBC News)
+- [macro] Warning ticket prices will rise if more budget airlines collapse (BBC News)
 - [crypto] Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (Cointelegraph.com News)
 - [macro] South Africa's ports face fresh disruption after cyber threat (BBC News)
 - [macro] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM (BBC News)
