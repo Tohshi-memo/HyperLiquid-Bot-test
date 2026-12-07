@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T20:52:42.613713+00:00`
+- Generated: `2026-12-07T21:07:27.688833+00:00`
 - Market context score: `44.95`
 - News risk score: `43.43`
 - Macro risk score: `25.75`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T20:45:00+00:00`
+- Day/swing latest: `2026-12-07T21:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
 - [macro] White House uses $300m in settlement funds for Trump's DC projects (BBC News)
+- [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
 - [crypto] Kalshi asks Supreme Court to hold off on sports betting case (Cointelegraph.com News)
 - [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
 - [crypto] BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks (Cointelegraph.com News)
