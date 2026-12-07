@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T10:22:23.877521+00:00`
+- Generated: `2026-12-07T10:30:05.753845+00:00`
 - Market context score: `34.37`
 - News risk score: `52.15`
 - Macro risk score: `24.76`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T10:15:00+00:00`
+- Day/swing latest: `2026-12-07T10:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Pakistan accuses India's spy agency of masterminding copper mine attack (BBC News)
 - [crypto] UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] UK targets near-final tokenized securities framework by mid-2028 (Cointelegraph.com News)
 - [crypto] Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] New Yorkers march to honour immigrant chef killed in subway attack (BBC News)
 - [macro] Three ways to spend less this December (BBC News)
 - [macro] Warning ticket prices will rise if more budget airlines collapse (BBC News)
-- [crypto] Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (Cointelegraph.com News)
