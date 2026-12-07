@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T14:07:30.381112+00:00`
-- Market context score: `36.59`
-- News risk score: `51.27`
-- Macro risk score: `31.2`
-- Risk-on score: `14.17`
-- Articles: `44`
+- Generated: `2026-12-07T14:22:28.602771+00:00`
+- Market context score: `37.24`
+- News risk score: `50.43`
+- Macro risk score: `31.17`
+- Risk-on score: `14.88`
+- Articles: `45`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T14:00:00+00:00`
+- Day/swing latest: `2026-12-07T14:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `20`, risk hits `11`, risk headline rate `0.5`, policy hits `5`
+- crypto: articles `21`, risk hits `11`, risk headline rate `0.4762`, policy hits `5`
 - macro: articles `21`, risk hits `7`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] UK to extend digital securities sandbox to 2032 under Project Athena (Cointelegraph.com News)
 - [crypto] Strategy buys 500 Bitcoin despite $24B in unrealized losses (Cointelegraph.com News)
 - [crypto] Bitcoin’s AI security risks are harder to predict than quantum threats (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] New 23-hour-a-day Wall Street trading kicks off (BBC News)
