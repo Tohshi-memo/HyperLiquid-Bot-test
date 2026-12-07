@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T01:07:37.367884+00:00`
-- Market context score: `51.31`
-- News risk score: `38.72`
-- Macro risk score: `30.95`
-- Risk-on score: `36.18`
-- Articles: `27`
+- Generated: `2026-12-07T01:22:26.662090+00:00`
+- Market context score: `51.79`
+- News risk score: `38.25`
+- Macro risk score: `30.0`
+- Risk-on score: `36.5`
+- Articles: `28`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T01:00:00+00:00`
+- Day/swing latest: `2026-12-07T01:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `19`, risk hits `7`, risk headline rate `0.3158`, policy hits `0`
+- macro: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
 - [crypto] NSA mulls restrictions on AI-powered cryptography research: Reuters (Cointelegraph.com News)
+- [macro] China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’ (Economy)
 - [macro] Fighter jet downed near Hormuz was 'friendly fire' incident, US military says (BBC News)
 - [macro] India's chipmaking ambitions are taking off, but the real challenge is ahead (BBC News)
 - [macro] Will more budget airlines go bankrupt and ticket prices go up? (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest (Cointelegraph.com News)
 - [macro] What hurdles remain for Eisenkot to become Israel's next PM? (BBC News)
 - [macro] Eisenkot says he's ready to form Israeli government (BBC News)
-- [macro] Watch: Destruction as tornadoes hit southern US states (BBC News)
