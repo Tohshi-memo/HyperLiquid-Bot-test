@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-07T04:45:32.253037+00:00`
+- Generated: `2026-12-07T04:50:42.740140+00:00`
 - Flow alert score: `17.56`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `2511976.237248` | liquidity: `290887.60762`
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1427582.44964` | liquidity: `1253462.4148`
-- Russia military action against an EU country by December 31, 2026? | 24h volume: `1193433.7344999996` | liquidity: `76159.72193`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1033728.4381709999` | liquidity: `848912.95969`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `951379.827745` | liquidity: `656489.9588`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `754929.306008` | liquidity: `207873.14394`
-- Will Sylvain Durif win the 2027 French presidential election? | 24h volume: `647499.0959679999` | liquidity: `708395.24059`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `601429.957382` | liquidity: `1456965.69723`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `2511976.237248` | liquidity: `264597.58555`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `1427582.44964` | liquidity: `1322347.62287`
+- Russia military action against an EU country by December 31, 2026? | 24h volume: `1193433.7344999996` | liquidity: `76213.18663`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1033728.4381709999` | liquidity: `869331.63517`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `951379.827745` | liquidity: `655849.4688`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `754929.306008` | liquidity: `208352.90409`
+- Will Sylvain Durif win the 2027 French presidential election? | 24h volume: `647499.0959679999` | liquidity: `709229.57959`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `601429.957382` | liquidity: `1826930.27833`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
