@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T06:07:31.315744+00:00`
+- Generated: `2026-12-07T06:22:25.348315+00:00`
 - Market context score: `44.99`
 - News risk score: `44.25`
 - Macro risk score: `19.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T06:00:00+00:00`
+- Day/swing latest: `2026-12-07T06:15:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [crypto] BN254 explained: What Ethereum’s warning means for crypto (Cointelegraph.com News)
-- [macro] 'Russia hates the UK', Zelensky warns during UK visit (BBC News)
+- [macro] 'They hate you', Zelensky warns UK about Russia (BBC News)
 - [crypto] Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] U.K. Highstreet lender Lloyds Bank joins the FCA’s crypto asset register (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] XRP Ledger tests quantum-safe security without restarting its network (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
