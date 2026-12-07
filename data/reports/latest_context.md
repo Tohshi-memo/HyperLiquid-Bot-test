@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T09:22:26.761484+00:00`
-- Market context score: `38.92`
-- News risk score: `45.79`
-- Macro risk score: `22.59`
-- Risk-on score: `11.47`
-- Articles: `27`
+- Generated: `2026-12-07T09:37:30.022699+00:00`
+- Market context score: `37.88`
+- News risk score: `46.82`
+- Macro risk score: `24.63`
+- Risk-on score: `10.79`
+- Articles: `29`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T09:15:00+00:00`
+- Day/swing latest: `2026-12-07T09:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `10`, risk hits `5`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `16`, risk hits `4`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC (Energy)
+- [macro] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM (BBC News)
+- [macro] New Yorkers march to honour immigrant chef killed in subway attack (BBC News)
 - [macro] Three ways to spend less this December (BBC News)
 - [macro] Warning ticket prices will rise if more budget airlines collapse (BBC News)
 - [crypto] Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (Cointelegraph.com News)
 - [macro] South Africa's ports face fresh disruption after cyber threat (BBC News)
-- [macro] Eisenkot says he has formed a government to replace Netanyahu as Israeli PM (BBC News)
 - [macro] Zelensky warns UK that Russia 'hates you' (BBC News)
 - [macro] Search for missing MH370 plane resumes as families cling to hope for answers (BBC News)
 - [macro] Pakistan accuses India's spy agency of masterminding copper mine attack (BBC News)
-- [macro] Senegal protesters demand easier access to EU visas after migrant boat tragedy (BBC News)
-- [commodity] China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles (Energy)
