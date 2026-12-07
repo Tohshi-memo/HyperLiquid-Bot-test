@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T01:22:26.662090+00:00`
-- Market context score: `51.79`
-- News risk score: `38.25`
-- Macro risk score: `30.0`
-- Risk-on score: `36.5`
-- Articles: `28`
+- Generated: `2026-12-07T01:29:16.874061+00:00`
+- Market context score: `52.92`
+- News risk score: `37.14`
+- Macro risk score: `27.79`
+- Risk-on score: `37.24`
+- Articles: `27`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -23,7 +23,7 @@
 ## News Categories
 
 - crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `0`
+- macro: articles `19`, risk hits `6`, risk headline rate `0.2632`, policy hits `0`
 
 ## Headlines
 
