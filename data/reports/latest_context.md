@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T03:52:28.239216+00:00`
+- Generated: `2026-12-07T04:07:31.004147+00:00`
 - Market context score: `57.91`
 - News risk score: `31.5`
 - Macro risk score: `21.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T03:45:00+00:00`
+- Day/swing latest: `2026-12-07T04:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] New 23-hour-a-day Wall Street share trading kicks off in Asia (BBC News)
-- [macro] New 23-hour-a-day Wall Street share trading kicks off in Asia (BBC News)
+- [macro] New 23-hour-a-day Wall Street trading kicks off in Asia (BBC News)
+- [macro] New 23-hour-a-day Wall Street trading kicks off in Asia (BBC News)
 - [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
 - [macro] Search for missing MH370 plane resumes, families say, as they 'remain hopeful' (BBC News)
 - [macro] Eisenkot says he's ready to form Israeli government (BBC News)
