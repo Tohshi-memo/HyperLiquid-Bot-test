@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T15:07:28.660300+00:00`
+- Generated: `2026-12-07T15:22:35.516929+00:00`
 - Market context score: `37.51`
 - News risk score: `50.31`
 - Macro risk score: `30.43`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T15:00:00+00:00`
+- Day/swing latest: `2026-12-07T15:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM (BBC News)
 - [macro] Elon Musk's Tesla and SpaceX call off talks over mega-merger (BBC News)
 - [macro] Elon Musk's Tesla and SpaceX call off talks over mega-merger (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,5 +37,4 @@
 - [crypto] Strategy buys 500 Bitcoin despite $24B in unrealized losses (Cointelegraph.com News)
 - [macro] Eisenkot's plan could make him Israel's next PM - but it's a gamble (BBC News)
 - [crypto] Bitcoin’s AI security risks are harder to predict than quantum threats (Cointelegraph.com News)
-- [macro] Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM (BBC News)
 - [crypto] Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
