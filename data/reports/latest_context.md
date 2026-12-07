@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T20:22:34.314595+00:00`
-- Market context score: `45.09`
-- News risk score: `43.45`
-- Macro risk score: `25.29`
-- Risk-on score: `24.22`
+- Generated: `2026-12-07T20:37:31.017114+00:00`
+- Market context score: `45.2`
+- News risk score: `43.17`
+- Macro risk score: `25.73`
+- Risk-on score: `24.4`
 - Articles: `57`
 - Polymarket markets: `394`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T20:15:00+00:00`
+- Day/swing latest: `2026-12-07T20:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `28`, risk hits `11`, risk headline rate `0.3214`, policy hits `3`
-- macro: articles `27`, risk hits `6`, risk headline rate `0.2222`, policy hits `0`
+- crypto: articles `29`, risk hits `11`, risk headline rate `0.3103`, policy hits `3`
+- macro: articles `26`, risk hits `6`, risk headline rate `0.2308`, policy hits `0`
 
 ## Headlines
 
+- [macro] White House uses $300m in settlement funds for Trump's DC projects (BBC News)
+- [crypto] Kalshi asks Supreme Court to hold off on sports betting case (Cointelegraph.com News)
 - [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
 - [crypto] BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks (Cointelegraph.com News)
 - [crypto] Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [crypto] Quantum-safe bitcoin payments now cost about $1, down from as much as $200 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
-- [macro] White House uses $300m in settlement funds for Trump's DC projects, reports say (BBC News)
-- [crypto] Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse (Cointelegraph.com News)
