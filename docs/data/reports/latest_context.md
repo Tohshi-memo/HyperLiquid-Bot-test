@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-07T05:52:26.838969+00:00`
-- Market context score: `48.61`
-- News risk score: `39.88`
-- Macro risk score: `15.75`
-- Risk-on score: `25.42`
-- Articles: `25`
+- Generated: `2026-12-07T06:07:31.315744+00:00`
+- Market context score: `44.99`
+- News risk score: `44.25`
+- Macro risk score: `19.5`
+- Risk-on score: `22.5`
+- Articles: `26`
 - Polymarket markets: `396`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-07T05:45:00+00:00`
+- Day/swing latest: `2026-12-07T06:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `9`, risk hits `4`, risk headline rate `0.4444`, policy hits `0`
-- macro: articles `15`, risk hits `1`, risk headline rate `0.0667`, policy hits `0`
+- crypto: articles `10`, risk hits `5`, risk headline rate `0.5`, policy hits `0`
+- macro: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `0`
 
 ## Headlines
 
+- [crypto] BN254 explained: What Ethereum’s warning means for crypto (Cointelegraph.com News)
+- [macro] 'Russia hates the UK', Zelensky warns during UK visit (BBC News)
 - [crypto] Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] U.K. Highstreet lender Lloyds Bank joins the FCA’s crypto asset register (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] XRP Ledger tests quantum-safe security without restarting its network (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [macro] New 23-hour-a-day Wall Street trading kicks off in Asia (BBC News)
 - [macro] New 23-hour-a-day Wall Street trading kicks off in Asia (BBC News)
 - [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
-- [macro] Search for missing MH370 plane resumes, families say, as they 'remain hopeful' (BBC News)
-- [macro] Eisenkot says he's ready to form Israeli government (BBC News)
