@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T15:52:33.227513+00:00`
+- Generated: `2026-12-08T16:07:28.173937+00:00`
 - Market context score: `40.41`
 - News risk score: `49.85`
 - Macro risk score: `36.11`
 - Risk-on score: `23.31`
 - Articles: `54`
-- Polymarket markets: `392`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T15:45:00+00:00`
+- Day/swing latest: `2026-12-08T16:00:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Peterson: Why this could be the last boring Fed meeting (Economy)
+- [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
+- [crypto] U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Call to speed up botched insulation repairs over fears it could take 10 years (BBC News)
 - [crypto] Should Bitcoin honor old keys if quantum computers can forge signatures? (Cointelegraph.com News)
 - [crypto] Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi (Cointelegraph.com News)
-- [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
 - [commodity] Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall (Energy)
 - [macro] French right-winger Lisnard shakes up presidential race and challenges front-runners (BBC News)
 - [macro] Far right takes power in German state for first time since World War Two (BBC News)
-- [macro] Fed survey: After a December hike, inflation worries point to another one by spring (Economy)
-- [crypto] The crypto-Congress honeymoon is over. Next up in 2027: scrutiny (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
