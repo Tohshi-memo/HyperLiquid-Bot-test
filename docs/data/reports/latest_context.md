@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T07:37:26.576027+00:00`
-- Market context score: `37.69`
-- News risk score: `50.95`
-- Macro risk score: `29.42`
-- Risk-on score: `15.67`
-- Articles: `31`
+- Generated: `2026-12-08T07:52:25.313574+00:00`
+- Market context score: `38.84`
+- News risk score: `49.25`
+- Macro risk score: `29.08`
+- Risk-on score: `16.67`
+- Articles: `36`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T07:30:00+00:00`
+- Day/swing latest: `2026-12-08T07:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `15`, risk hits `9`, risk headline rate `0.5333`, policy hits `5`
-- macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
+- crypto: articles `16`, risk hits `9`, risk headline rate `0.5`, policy hits `5`
+- macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Ionic Digital sells remaining Bitcoin for $175M to fund data center push (Cointelegraph.com News)
 - [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
 - [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Ethiopian athlete Frehiwot Gesese found dead at 20 (BBC News)
 - [crypto] Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography (Cointelegraph.com News)
-- [macro] North Koreans told to use app to donate for warships (BBC News)
