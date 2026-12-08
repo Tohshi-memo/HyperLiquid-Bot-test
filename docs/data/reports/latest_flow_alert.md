@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-08T00:55:28.347807+00:00`
+- Generated: `2026-12-08T01:00:37.702720+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2197371.644085` | liquidity: `849096.08166`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1740239.2505060001` | liquidity: `406097.61323`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1684096.5017300004` | liquidity: `1480610.01458`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2197371.644085` | liquidity: `858407.46339`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1740239.2505060001` | liquidity: `403302.18876`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1684096.5017300004` | liquidity: `1540098.75164`
 - Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1537509.6009999998` | liquidity: `830983.06098`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `998293.300988` | liquidity: `1505722.05195`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `519718.35889600014` | liquidity: `125215.47923`
-- Russia military action against an EU country by December 31, 2026? | 24h volume: `430307.70330399997` | liquidity: `78368.07201`
-- US announces end of Iranian blockade by December 31, 2026? | 24h volume: `395373.32693` | liquidity: `86735.88785`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `998293.300988` | liquidity: `1497414.00082`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `519718.35889600014` | liquidity: `129511.14969`
+- Russia military action against an EU country by December 31, 2026? | 24h volume: `430307.70330399997` | liquidity: `74873.33121`
+- US announces end of Iranian blockade by December 31, 2026? | 24h volume: `395373.32693` | liquidity: `86847.1396`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
