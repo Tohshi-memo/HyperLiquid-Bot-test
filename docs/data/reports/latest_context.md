@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T21:22:30.483780+00:00`
-- Market context score: `38.35`
-- News risk score: `52.38`
-- Macro risk score: `36.05`
-- Risk-on score: `20.86`
-- Articles: `55`
+- Generated: `2026-12-08T21:37:30.769846+00:00`
+- Market context score: `38.66`
+- News risk score: `52.04`
+- Macro risk score: `35.99`
+- Risk-on score: `21.23`
+- Articles: `56`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T21:15:00+00:00`
+- Day/swing latest: `2026-12-08T21:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `32`, risk hits `18`, risk headline rate `0.4062`, policy hits `8`
+- crypto: articles `33`, risk hits `18`, risk headline rate `0.3939`, policy hits `8`
 - macro: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Nexo eyes two crypto exchange deals before year-end as funding tightens (Cointelegraph.com News)
 - [crypto] Tether plans stake in Ethena Labs to widen its DeFi reach (Cointelegraph.com News)
 - [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
 - [macro] Batman and Daredevil comic book author Frank Miller dies at 69 (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Crypto in 401(k)s gets new ground rules from US Labor Department (Cointelegraph.com News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
-- [macro] Estonia questions whether Nato ready to fend off Russian threat by 2030 (BBC News)
