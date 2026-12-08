@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T17:37:26.131574+00:00`
+- Generated: `2026-12-08T17:52:33.602688+00:00`
 - Market context score: `39.53`
 - News risk score: `52.92`
 - Macro risk score: `34.62`
 - Risk-on score: `23.38`
 - Articles: `60`
-- Polymarket markets: `392`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T17:30:00+00:00`
+- Day/swing latest: `2026-12-08T17:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
+- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] Batman and Daredevil comic book author Frank Miller dies at 69 (BBC News)
 - [macro] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China (BBC News)
 - [macro] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China (BBC News)
@@ -35,6 +37,4 @@
 - [crypto] U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin consolidates near $47K as traders await Fed’s tone on rates (Cointelegraph.com News)
 - [macro] Far right takes power in German state for first time since World War Two (BBC News)
-- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
-- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] Ethiopian athlete Frehiwot Gesese found killed at home (BBC News)
