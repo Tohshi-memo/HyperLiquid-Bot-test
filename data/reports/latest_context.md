@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T07:52:25.313574+00:00`
-- Market context score: `38.84`
-- News risk score: `49.25`
-- Macro risk score: `29.08`
-- Risk-on score: `16.67`
-- Articles: `36`
+- Generated: `2026-12-08T08:07:33.733297+00:00`
+- Market context score: `39.41`
+- News risk score: `48.22`
+- Macro risk score: `30.0`
+- Risk-on score: `17.4`
+- Articles: `34`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T07:45:00+00:00`
+- Day/swing latest: `2026-12-08T08:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `9`, risk headline rate `0.5`, policy hits `5`
-- macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `0`
+- crypto: articles `15`, risk hits `8`, risk headline rate `0.4667`, policy hits `5`
+- macro: articles `18`, risk hits `5`, risk headline rate `0.2778`, policy hits `0`
 
 ## Headlines
 
+- [macro] Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down (BBC News)
 - [crypto] Ionic Digital sells remaining Bitcoin for $175M to fund data center push (Cointelegraph.com News)
 - [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
 - [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Fed's December rate hike is priced in. Projections for 2027 are the real test (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Ethiopian athlete Frehiwot Gesese found dead at 20 (BBC News)
-- [crypto] Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography (Cointelegraph.com News)
