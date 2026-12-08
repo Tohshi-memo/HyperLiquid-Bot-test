@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-08T00:30:31.874315+00:00`
+- Generated: `2026-12-08T00:35:33.528162+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2214622.6105580004` | liquidity: `834542.07946`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1613159.6009999998` | liquidity: `675932.90582`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1561600.8852540003` | liquidity: `274403.26013`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1526239.456226` | liquidity: `1372778.19362`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `992151.1067060002` | liquidity: `1492282.05159`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `511437.9418940002` | liquidity: `127729.68542`
-- Russia military action against an EU country by December 31, 2026? | 24h volume: `442560.113395` | liquidity: `78092.42183`
-- US announces end of Iranian blockade by December 31, 2026? | 24h volume: `395307.392864` | liquidity: `84820.54116`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2214622.6105580004` | liquidity: `849211.37462`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1613159.6009999998` | liquidity: `770024.78093`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1561600.8852540003` | liquidity: `367157.31558`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1526239.456226` | liquidity: `1457110.61843`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `992151.1067060002` | liquidity: `1493987.71661`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `511437.9418940002` | liquidity: `120009.07494`
+- Russia military action against an EU country by December 31, 2026? | 24h volume: `442560.113395` | liquidity: `78061.32889`
+- US announces end of Iranian blockade by December 31, 2026? | 24h volume: `395307.392864` | liquidity: `87045.15745`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
