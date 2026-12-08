@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T09:22:26.709724+00:00`
+- Generated: `2026-12-08T09:37:25.555509+00:00`
 - Market context score: `36.79`
 - News risk score: `51.91`
 - Macro risk score: `34.34`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T09:15:00+00:00`
+- Day/swing latest: `2026-12-08T09:30:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Germany facing watershed as far-right AfD nears real power for first time (BBC News)
+- [macro] German far-right AfD close to power as eastern state MPs hold pivotal vote (BBC News)
 - [macro] Ethiopian athlete Frehiwot Gesese found dead at 20 (BBC News)
 - [macro] 'I was frustrated at times but our set-up works': The couples whose careers seesaw (BBC News)
 - [crypto] Fidelity’s $340M haul drags Bitcoin ETFs out of slump (Cointelegraph.com News)
