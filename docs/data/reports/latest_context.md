@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T11:07:28.707009+00:00`
-- Market context score: `40.17`
-- News risk score: `50.46`
-- Macro risk score: `34.14`
-- Risk-on score: `22.55`
+- Generated: `2026-12-08T11:22:27.193598+00:00`
+- Market context score: `40.11`
+- News risk score: `50.03`
+- Macro risk score: `36.25`
+- Risk-on score: `22.84`
 - Articles: `35`
 - Polymarket markets: `394`
 
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T11:00:00+00:00`
+- Day/swing latest: `2026-12-08T11:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `17`, risk hits `11`, risk headline rate `0.4706`, policy hits `3`
-- macro: articles `17`, risk hits `5`, risk headline rate `0.2941`, policy hits `1`
+- crypto: articles `16`, risk hits `9`, risk headline rate `0.4375`, policy hits `3`
+- macro: articles `18`, risk hits `6`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [macro] Retail giant Woolworths and Australia Post hit by suspected cyber-attacks (BBC News)
+- [macro] Retail giant Woolworths and Australia Post hit by suspected cyber-attacks (BBC News)
 - [macro] German far-right AfD close to power as eastern state MPs hold pivotal vote (BBC News)
+- [macro] Ethiopian athlete Frehiwot Gesese found murdered, body hidden under bed (BBC News)
+- [macro] India releases bulk whisky held in trade tariff row (BBC News)
 - [crypto] ApeChain plans restart after $9.9M exploit and OpenAI security checks (Cointelegraph.com News)
 - [crypto] Singapore’s largest bank opens its gold vault to retail with 1-gram tokens (Cointelegraph.com News)
 - [macro] Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down (BBC News)
-- [macro] Nvidia agreed to 'non-public' deal with China, top lawyer tells Congress (BBC News)
-- [macro] Nvidia agreed to 'non-public' deal with China, top lawyer tells Congress (BBC News)
-- [crypto] Bond pros prefer buying Treasury notes with the 10-year yield above 5% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures (Cointelegraph.com News)
-- [macro] Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors (Economy)
-- [crypto] Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Nvidia made 'non-public' agreement with China, top lawyer tells Congress (BBC News)
+- [macro] Nvidia made 'non-public' agreement with China, top lawyer tells Congress (BBC News)
