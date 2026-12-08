@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T19:07:38.293505+00:00`
+- Generated: `2026-12-08T19:22:45.099720+00:00`
 - Market context score: `38.8`
 - News risk score: `52.48`
 - Macro risk score: `34.92`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T19:00:00+00:00`
+- Day/swing latest: `2026-12-08T19:15:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Batman and Daredevil comic book author Frank Miller dies at 69 (BBC News)
 - [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
 - [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
 - [crypto] Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Batman and Daredevil comic book author Frank Miller dies at 69 (BBC News)
 - [crypto] Crypto in 401(k)s gets new ground rules from US Labor Department (Cointelegraph.com News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
