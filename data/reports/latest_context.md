@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T22:37:32.663019+00:00`
-- Market context score: `38.27`
-- News risk score: `50.49`
-- Macro risk score: `36.76`
-- Risk-on score: `19.35`
-- Articles: `51`
+- Generated: `2026-12-08T22:52:27.726361+00:00`
+- Market context score: `38.58`
+- News risk score: `50.14`
+- Macro risk score: `36.7`
+- Risk-on score: `19.73`
+- Articles: `52`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T22:30:00+00:00`
+- Day/swing latest: `2026-12-08T22:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `29`, risk hits `15`, risk headline rate `0.3793`, policy hits `7`
+- crypto: articles `30`, risk hits `15`, risk headline rate `0.3667`, policy hits `7`
 - macro: articles `21`, risk hits `7`, risk headline rate `0.3333`, policy hits `2`
 
 ## Headlines
 
+- [crypto] GameStop exits its entire bitcoin position at nearly 20% below purchase price (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
 - [crypto] Nexo eyes two crypto exchange deals before year-end as funding tightens (Cointelegraph.com News)
 - [crypto] Tether plans stake in Ethena Labs to widen its DeFi reach (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
 - [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
 - [crypto] Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Crypto in 401(k)s gets new ground rules from US Labor Department (Cointelegraph.com News)
-- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
