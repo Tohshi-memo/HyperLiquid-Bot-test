@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T00:52:25.263721+00:00`
+- Generated: `2026-12-08T01:07:23.453329+00:00`
 - Market context score: `48.59`
 - News risk score: `39.8`
 - Macro risk score: `18.37`
@@ -17,8 +17,8 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:169, fx:6, index:27, metal:21, unknown:1294`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `None`
-- Day/swing latest: `None`
+- Day/swing records: `12000`
+- Day/swing latest: `2026-12-08T01:00:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [macro] Finding out about Huang's affair was 'not good', Nvidia's top lawyer says (BBC News)
-- [crypto] U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] UK social media ban for under-16s to start on 26 May (BBC News)
 - [crypto] Bitcoin treasury firms split on strategy amid market downturn (Cointelegraph.com News)
 - [crypto] Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg (Cointelegraph.com News)
