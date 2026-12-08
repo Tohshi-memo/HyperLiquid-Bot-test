@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-08T05:30:38.873179+00:00`
+- Generated: `2026-12-08T05:35:29.187196+00:00`
 - Flow alert score: `17.84`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2221848.4684180003` | liquidity: `1136692.95417`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `2221848.4684180003` | liquidity: `1139685.33723`
 - Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1991876.227195` | liquidity: `399329.41517`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1851035.03526` | liquidity: `1456224.12291`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1544740.187331` | liquidity: `1114934.60061`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1418554.581` | liquidity: `1119938.04392`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `497002.74455000006` | liquidity: `130318.5577`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `467725.193175` | liquidity: `415399.42025`
-- US announces end of Iranian blockade by December 31, 2026? | 24h volume: `401421.82167000003` | liquidity: `98694.79508`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `1851035.03526` | liquidity: `1460620.97983`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1544740.187331` | liquidity: `1116413.37854`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `1418554.581` | liquidity: `1105193.84392`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `497002.74455000006` | liquidity: `129803.4248`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `467725.193175` | liquidity: `411991.90355`
+- US announces end of Iranian blockade by December 31, 2026? | 24h volume: `401421.82167000003` | liquidity: `97423.08311`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
