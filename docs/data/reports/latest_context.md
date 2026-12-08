@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T19:37:28.830253+00:00`
+- Generated: `2026-12-08T19:52:25.469894+00:00`
 - Market context score: `38.8`
 - News risk score: `52.48`
 - Macro risk score: `34.92`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T19:30:00+00:00`
+- Day/swing latest: `2026-12-08T19:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Tether plans stake in Ethena Labs to widen its DeFi reach (Cointelegraph.com News)
 - [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
 - [macro] Batman and Daredevil comic book author Frank Miller dies at 69 (BBC News)
 - [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
@@ -37,4 +38,3 @@
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] Estonia questions whether Nato ready to fend off Russian threat by 2030 (BBC News)
-- [crypto] U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
