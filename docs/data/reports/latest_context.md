@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T08:52:26.860930+00:00`
-- Market context score: `38.77`
-- News risk score: `48.82`
-- Macro risk score: `31.23`
-- Risk-on score: `16.95`
-- Articles: `36`
+- Generated: `2026-12-08T09:07:36.530914+00:00`
+- Market context score: `38.02`
+- News risk score: `49.71`
+- Macro risk score: `32.86`
+- Risk-on score: `16.67`
+- Articles: `35`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T08:45:00+00:00`
+- Day/swing latest: `2026-12-08T09:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `15`, risk hits `8`, risk headline rate `0.4667`, policy hits `5`
-- macro: articles `20`, risk hits `5`, risk headline rate `0.25`, policy hits `0`
+- macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `1`
 
 ## Headlines
 
+- [macro] Ethiopian athlete Frehiwot Gesese found dead at 20 (BBC News)
+- [macro] 'I was frustrated at times but our set-up works': The couples whose careers seesaw (BBC News)
 - [crypto] Fidelity’s $340M haul drags Bitcoin ETFs out of slump (Cointelegraph.com News)
 - [macro] Germany facing watershed as far-right AfD nears real power for first time (BBC News)
 - [macro] Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
 - [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Can Bitcoin ETFs meet redemptions during a quantum upgrade? (Cointelegraph.com News)
-- [macro] Two years after Assad, optimism gives way to realism in Syria (BBC News)
