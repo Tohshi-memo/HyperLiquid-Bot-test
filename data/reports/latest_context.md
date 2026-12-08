@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T06:37:24.561596+00:00`
-- Market context score: `34.74`
-- News risk score: `50.88`
-- Macro risk score: `29.59`
-- Risk-on score: `9.12`
-- Articles: `29`
-- Polymarket markets: `393`
+- Generated: `2026-12-08T06:52:31.177012+00:00`
+- Market context score: `35.36`
+- News risk score: `50.25`
+- Macro risk score: `28.35`
+- Risk-on score: `9.5`
+- Articles: `30`
+- Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T06:30:00+00:00`
+- Day/swing latest: `2026-12-08T06:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `17`, risk hits `10`, risk headline rate `0.5294`, policy hits `5`
-- macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `0`
+- macro: articles `12`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
-- [macro] Retail giant Woolworths' websites down in Australia after new suspected cyberattack (BBC News)
+- [macro] Retail giant Woolworths websites down after new suspected cyberattack (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Can Bitcoin ETFs meet redemptions during a quantum upgrade? (Cointelegraph.com News)
 - [macro] Two years after Assad, optimism gives way to realism in Syria (BBC News)
