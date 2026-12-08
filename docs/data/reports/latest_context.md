@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T16:52:35.586561+00:00`
-- Market context score: `38.94`
-- News risk score: `52.57`
-- Macro risk score: `34.73`
-- Risk-on score: `21.82`
-- Articles: `55`
+- Generated: `2026-12-08T17:07:39.094012+00:00`
+- Market context score: `37.79`
+- News risk score: `54.47`
+- Macro risk score: `35.39`
+- Risk-on score: `21.12`
+- Articles: `59`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T16:45:00+00:00`
+- Day/swing latest: `2026-12-08T17:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `33`, risk hits `19`, risk headline rate `0.4242`, policy hits `9`
-- macro: articles `20`, risk hits `5`, risk headline rate `0.25`, policy hits `2`
+- crypto: articles `32`, risk hits `19`, risk headline rate `0.4375`, policy hits `9`
+- macro: articles `25`, risk hits `7`, risk headline rate `0.28`, policy hits `2`
 
 ## Headlines
 
+- [macro] Far right takes power in German state for first time since World War Two (BBC News)
+- [macro] Batman and Daredevil comic book creator Frank Miller dies at 69 (BBC News)
+- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
+- [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
+- [macro] Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China (BBC News)
+- [macro] Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China (BBC News)
 - [macro] Ethiopian athlete Frehiwot Gesese found killed at home (BBC News)
 - [crypto] Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] SEC proposes broker-dealer overhaul to bring crypto, securities under one roof (Cointelegraph.com News)
 - [macro] Peterson: Why this could be the last boring Fed meeting (Economy)
-- [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
-- [crypto] U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Call to speed up botched insulation repairs over fears it could take 10 years (BBC News)
-- [crypto] Should Bitcoin honor old keys if quantum computers can forge signatures? (Cointelegraph.com News)
-- [crypto] Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi (Cointelegraph.com News)
