@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T22:07:42.991313+00:00`
+- Generated: `2026-12-08T22:11:28.528502+00:00`
 - Market context score: `38.02`
 - News risk score: `51.17`
 - Macro risk score: `34.78`
 - Risk-on score: `18.61`
 - Articles: `54`
-- Polymarket markets: `393`
+- Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`

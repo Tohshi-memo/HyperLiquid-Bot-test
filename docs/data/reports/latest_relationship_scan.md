@@ -2,7 +2,7 @@
 
 Mechanical scan for conditional relationships. This is not a trading signal; it is a candidate generator for private AI review and out-of-sample strategy work.
 
-- Generated: `2026-12-08T22:07:42.991313+00:00`
+- Generated: `2026-12-08T22:11:28.528502+00:00`
 - Price records: `672`
 - Market context records: `8640`
 - Flow alert records: `8640`
@@ -25,7 +25,7 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 
 ## Top Patterns
 
-- `news_risk_high->crypto_major_24h` score `91.3285` n `53` status `ready` deltaP `57.7994` edge `7.4668` maxDD `-16.9802`
+- `news_risk_high->crypto_major_24h` score `91.3273` n `53` status `ready` deltaP `57.7994` edge `7.4667` maxDD `-16.9802`
 - `news_risk_high->crypto_alt_24h` score `72.2027` n `53` status `ready` deltaP `45.3813` edge `5.7615` maxDD `-2.7717`
 - `news_risk_high->equity_24h` score `16.8276` n `53` status `ready` deltaP `39.8257` edge `1.154` maxDD `-0.7099`
 - `news_risk_high->crypto_major_4h` score `15.3598` n `53` status `ready` deltaP `32.9987` edge `1.1232` maxDD `-3.3902`
