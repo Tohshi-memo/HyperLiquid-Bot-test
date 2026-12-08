@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T18:52:29.205943+00:00`
+- Generated: `2026-12-08T19:07:38.293505+00:00`
 - Market context score: `38.8`
 - News risk score: `52.48`
 - Macro risk score: `34.92`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T18:45:00+00:00`
+- Day/swing latest: `2026-12-08T19:00:00+00:00`
 
 ## News Categories
 
@@ -28,11 +28,11 @@
 
 ## Headlines
 
+- [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
+- [macro] Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC News)
 - [crypto] Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Batman and Daredevil comic book author Frank Miller dies at 69 (BBC News)
 - [crypto] Crypto in 401(k)s gets new ground rules from US Labor Department (Cointelegraph.com News)
-- [macro] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China (BBC News)
-- [macro] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China (BBC News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] World on borrowed time with AI safety, Microsoft warns (BBC News)
 - [macro] Estonia questions whether Nato ready to fend off Russian threat by 2030 (BBC News)
