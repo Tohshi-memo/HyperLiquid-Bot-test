@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T01:07:23.453329+00:00`
-- Market context score: `48.59`
-- News risk score: `39.8`
-- Macro risk score: `18.37`
-- Risk-on score: `26.3`
-- Articles: `36`
-- Polymarket markets: `393`
+- Generated: `2026-12-08T01:22:27.288380+00:00`
+- Market context score: `49.04`
+- News risk score: `40.0`
+- Macro risk score: `18.76`
+- Risk-on score: `27.62`
+- Articles: `35`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T01:00:00+00:00`
+- Day/swing latest: `2026-12-08T01:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `22`, risk hits `11`, risk headline rate `0.4091`, policy hits `4`
-- macro: articles `13`, risk hits `1`, risk headline rate `0.0769`, policy hits `0`
+- macro: articles `12`, risk hits `1`, risk headline rate `0.0833`, policy hits `0`
 
 ## Headlines
 
-- [macro] Finding out about Huang's affair was 'not good', Nvidia's top lawyer says (BBC News)
+- [macro] 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy (BBC News)
+- [crypto] Tornado Cash bleeds $44M after Ethereum’s cryptography warning (Cointelegraph.com News)
 - [crypto] U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] UK social media ban for under-16s to start on 26 May (BBC News)
 - [crypto] Bitcoin treasury firms split on strategy amid market downturn (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] Nvidia shares fall further as Huang's affair delays financial filing (BBC News)
 - [macro] White House uses $300m in settlement funds for Trump's DC projects (BBC News)
-- [commodity] U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall (Energy)
