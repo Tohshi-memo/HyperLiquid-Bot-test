@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-08T03:52:24.404706+00:00`
-- Market context score: `45.8`
-- News risk score: `41.25`
-- Macro risk score: `19.61`
-- Risk-on score: `21.81`
-- Articles: `31`
+- Generated: `2026-12-08T04:07:41.969729+00:00`
+- Market context score: `43.6`
+- News risk score: `44.5`
+- Macro risk score: `19.67`
+- Risk-on score: `19.67`
+- Articles: `30`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-08T03:45:00+00:00`
+- Day/swing latest: `2026-12-08T04:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `21`, risk hits `11`, risk headline rate `0.4286`, policy hits `3`
+- crypto: articles `20`, risk hits `12`, risk headline rate `0.5`, policy hits `3`
 - macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap (Cointelegraph.com News)
 - [macro] Moment French billionaire is slapped in the face as he arrives at court (BBC News)
 - [crypto] Bitcoin developers propose new security upgrade as cryptography fears rock markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] UK social media ban for under-16s to start on 26 May (BBC News)
 - [crypto] Bitcoin treasury firms split on strategy amid market downturn (Cointelegraph.com News)
 - [crypto] Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg (Cointelegraph.com News)
-- [crypto] Bitcoin regains ground as investors weigh quantum risks, Fed decision (Cointelegraph.com News)
