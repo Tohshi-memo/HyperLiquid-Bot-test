@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T19:22:27.266545+00:00`
+- Generated: `2026-12-09T19:37:27.755996+00:00`
 - Market context score: `43.24`
 - News risk score: `47.46`
 - Macro risk score: `38.86`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T19:15:00+00:00`
+- Day/swing latest: `2026-12-09T19:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] Diana's iconic 'revenge dress' sells for $5.8m at New York auction (BBC News)
+- [macro] Fed raises interest rates as Trump demands a cut - here's what it means (BBC News)
 - [macro] NI numbers and account information stolen in Hargreaves Lansdown cyber-attack (BBC News)
 - [macro] Here is what changed in the new Fed statement (Economy)
 - [crypto] Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [policy] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting (FRB: Press Release - All Releases)
 - [crypto] Fed raises interest rates by 25 basis points, expects at least two more hikes next year (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party (BBC News)
-- [crypto] Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance (Cointelegraph.com News)
-- [crypto] Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
