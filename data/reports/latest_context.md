@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T13:22:27.045571+00:00`
+- Generated: `2026-12-09T13:37:30.515963+00:00`
 - Market context score: `40.92`
 - News risk score: `47.37`
 - Macro risk score: `48.66`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T13:15:00+00:00`
+- Day/swing latest: `2026-12-09T13:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [crypto] Bitcoin’s race to PQAI: Will it upgrade in time? (Cointelegraph.com News)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Anthropic tries to block Claude AI from being used to crack security systems (BBC News)
 - [macro] Anthropic tries to block Claude AI from being used to crack security systems (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] AI anxiety and housing costs push young US adults toward speculation (Cointelegraph.com News)
 - [macro] Iran in public shutdown over flu outbreak and gas shortages (BBC News)
 - [crypto] The Economist asks if bitcoin is dead. Its record says otherwise (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
