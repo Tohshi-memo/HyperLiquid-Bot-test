@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T01:07:42.616133+00:00`
-- Market context score: `51.16`
-- News risk score: `39.88`
-- Macro risk score: `30.23`
-- Risk-on score: `36.56`
+- Generated: `2026-12-09T01:22:24.805020+00:00`
+- Market context score: `54.18`
+- News risk score: `38.29`
+- Macro risk score: `30.05`
+- Risk-on score: `41.86`
 - Articles: `41`
 - Polymarket markets: `394`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T01:00:00+00:00`
+- Day/swing latest: `2026-12-09T01:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `22`, risk hits `8`, risk headline rate `0.2727`, policy hits `5`
-- macro: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
+- crypto: articles `21`, risk hits `6`, risk headline rate `0.2381`, policy hits `5`
+- macro: articles `19`, risk hits `4`, risk headline rate `0.2105`, policy hits `5`
 
 ## Headlines
 
+- [macro] Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict (Economy)
 - [macro] Millions of people will get a £10 Christmas bonus - who gets it and when? (BBC News)
 - [macro] A resurgence for the soap that grows on trees (BBC News)
 - [macro] Jensen Huang spotlight hides bigger shift in U.S.-China tech race (Economy)
@@ -37,4 +38,3 @@
 - [crypto] GameStop exits its entire bitcoin position at nearly 20% below purchase price (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Nexo eyes two crypto exchange deals before year-end as funding tightens (Cointelegraph.com News)
-- [crypto] Tether plans stake in Ethena Labs to widen its DeFi reach (Cointelegraph.com News)
