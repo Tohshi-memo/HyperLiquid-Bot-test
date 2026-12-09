@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T16:52:25.161656+00:00`
-- Market context score: `39.81`
-- News risk score: `50.67`
-- Macro risk score: `43.68`
-- Risk-on score: `25.53`
-- Articles: `46`
-- Polymarket markets: `393`
+- Generated: `2026-12-09T17:07:36.895912+00:00`
+- Market context score: `40.41`
+- News risk score: `50.69`
+- Macro risk score: `40.99`
+- Risk-on score: `25.86`
+- Articles: `47`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T16:45:00+00:00`
+- Day/swing latest: `2026-12-09T17:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `27`, risk hits `12`, risk headline rate `0.3333`, policy hits `7`
-- macro: articles `18`, risk hits `8`, risk headline rate `0.4444`, policy hits `6`
+- crypto: articles `28`, risk hits `13`, risk headline rate `0.3571`, policy hits `8`
+- macro: articles `18`, risk hits `7`, risk headline rate `0.3889`, policy hits `6`
 
 ## Headlines
 
+- [crypto] U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Watch the moment Diana's iconic 'revenge dress' sells for $5.8m (BBC News)
 - [crypto] Crypto Long & Short: Crypto had a head start on last week’s security scare (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin reclaims $50K as markets await Fed rate decision (Cointelegraph.com News)
 - [macro] Elephant grave offers rare glimpse into life of early humans (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Germany's Merz heavily criticised as far-right AfD takes charge in eastern state (BBC News)
 - [macro] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party (BBC News)
 - [macro] Why the Man City scandal's been met by a wall of silence in Abu Dhabi (BBC News)
-- [crypto] Polymarket says secured funds and pledges top fundraising target (Cointelegraph.com News)
-- [crypto] Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines (Cointelegraph.com News)
