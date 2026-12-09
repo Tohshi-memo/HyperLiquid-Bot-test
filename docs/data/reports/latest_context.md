@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T05:37:31.810873+00:00`
-- Market context score: `63.0`
-- News risk score: `25.46`
-- Macro risk score: `26.74`
-- Risk-on score: `49.38`
-- Articles: `28`
+- Generated: `2026-12-09T05:52:28.249806+00:00`
+- Market context score: `67.26`
+- News risk score: `21.3`
+- Macro risk score: `18.42`
+- Risk-on score: `52.18`
+- Articles: `26`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T05:30:00+00:00`
+- Day/swing latest: `2026-12-09T05:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `15`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `13`, risk hits `5`, risk headline rate `0.2308`, policy hits `3`
+- macro: articles `11`, risk hits `3`, risk headline rate `0.0909`, policy hits `3`
 
 ## Headlines
 
+- [crypto] Ethereum’s post-quantum testnet hums along for 18 hours and counting (Cointelegraph.com News)
 - [crypto] Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Anthropic’s Claude can no longer be used to break widely used encryption (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [macro] Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict (Economy)
 - [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
 - [macro] Jensen Huang spotlight hides bigger shift in U.S.-China tech race (Economy)
-- [crypto] U.S. derivatives agency aims to shield blockchain developers with pending proposal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
