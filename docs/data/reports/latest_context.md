@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T10:22:27.060065+00:00`
+- Generated: `2026-12-09T10:37:27.193171+00:00`
 - Market context score: `53.69`
 - News risk score: `36.85`
 - Macro risk score: `36.55`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T10:15:00+00:00`
+- Day/swing latest: `2026-12-09T10:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say (BBC News)
 - [crypto] Bitcoin 'implied volatility' retreats from a panic spike to 170% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Fed is about to make a big mistake, experts say. Bitcoin tops $48,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Cboe taps Ondo to explore US trading venue for tokenized stocks (Cointelegraph.com News)
@@ -35,6 +36,5 @@
 - [macro] Anthropic tries to block Claude AI from being used to crack security systems (BBC News)
 - [macro] Tracing the victims of one of Russia's deadliest attacks on Ukraine (BBC News)
 - [crypto] Ethereum Foundation declares ‘war mode’ to fast-track quantum security (Cointelegraph.com News)
-- [macro] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say (BBC News)
 - [crypto] Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (Cointelegraph.com News)
 - [crypto] XRP Ledger catches a flaw that could have charged borrowers twice before lending launch (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
