@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T10:52:36.587270+00:00`
-- Market context score: `52.13`
-- News risk score: `38.49`
-- Macro risk score: `39.18`
-- Risk-on score: `40.93`
-- Articles: `34`
+- Generated: `2026-12-09T11:07:39.372611+00:00`
+- Market context score: `50.7`
+- News risk score: `39.26`
+- Macro risk score: `41.39`
+- Risk-on score: `39.24`
+- Articles: `36`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T10:45:00+00:00`
+- Day/swing latest: `2026-12-09T11:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `20`, risk hits `5`, risk headline rate `0.15`, policy hits `1`
-- macro: articles `13`, risk hits `5`, risk headline rate `0.3846`, policy hits `3`
+- crypto: articles `21`, risk hits `5`, risk headline rate `0.1429`, policy hits `1`
+- macro: articles `14`, risk hits `6`, risk headline rate `0.4286`, policy hits `3`
 
 ## Headlines
 
+- [macro] TikTok first company to be fined under Australia's social media ban (BBC News)
+- [crypto] Hyperliquid weekly fees hit record $39M as HYPE price falls (Cointelegraph.com News)
 - [macro] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say (BBC News)
 - [crypto] Bitcoin 'implied volatility' cools after a panic spike to 170% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Fed is about to make a big mistake, experts say. Bitcoin tops $48,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [macro] Anthropic tries to block Claude AI from being used to crack security systems (BBC News)
 - [macro] Anthropic tries to block Claude AI from being used to crack security systems (BBC News)
 - [macro] Tracing the victims of one of Russia's deadliest attacks on Ukraine (BBC News)
-- [crypto] Ethereum Foundation declares ‘war mode’ to fast-track quantum security (Cointelegraph.com News)
-- [crypto] Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (Cointelegraph.com News)
