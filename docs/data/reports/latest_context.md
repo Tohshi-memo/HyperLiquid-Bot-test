@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T22:22:28.444709+00:00`
-- Market context score: `42.25`
-- News risk score: `49.09`
-- Macro risk score: `39.89`
-- Risk-on score: `28.19`
+- Generated: `2026-12-09T22:37:31.378727+00:00`
+- Market context score: `40.95`
+- News risk score: `50.81`
+- Macro risk score: `41.12`
+- Risk-on score: `27.22`
 - Articles: `58`
 - Polymarket markets: `391`
 
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T22:15:00+00:00`
+- Day/swing latest: `2026-12-09T22:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `30`, risk hits `9`, risk headline rate `0.2667`, policy hits `13`
-- macro: articles `25`, risk hits `9`, risk headline rate `0.36`, policy hits `14`
+- crypto: articles `31`, risk hits `11`, risk headline rate `0.2903`, policy hits `14`
+- macro: articles `24`, risk hits `9`, risk headline rate `0.375`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
+- [crypto] Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief (Cointelegraph.com News)
 - [crypto] AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party (BBC News)
 - [macro] The closely watched CPI inflation report will be released Thursday. Here's what to expect (Economy)
@@ -37,5 +39,3 @@
 - [macro] Federal Reserve hikes US interest rate and signals further rises likely in 2027 (BBC News)
 - [macro] Federal Reserve hikes US interest rate and signals further rises likely in 2027 (BBC News)
 - [crypto] Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint (Cointelegraph.com News)
-- [macro] UK government drops JCB from event after claims it sold diggers to Russia (BBC News)
-- [commodity] Rubio warns Venezuela opposition against cancelling U.S. oil deals (Energy)
