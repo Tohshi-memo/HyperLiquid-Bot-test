@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T20:07:35.598260+00:00`
+- Generated: `2026-12-09T20:22:28.609228+00:00`
 - Market context score: `43.44`
-- News risk score: `47.5`
-- Macro risk score: `38.37`
-- Risk-on score: `28.91`
-- Articles: `58`
+- News risk score: `48.78`
+- Macro risk score: `39.92`
+- Risk-on score: `30.59`
+- Articles: `57`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T20:00:00+00:00`
+- Day/swing latest: `2026-12-09T20:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `32`, risk hits `10`, risk headline rate `0.25`, policy hits `14`
+- commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
+- crypto: articles `30`, risk hits `10`, risk headline rate `0.2667`, policy hits `14`
 - macro: articles `24`, risk hits `9`, risk headline rate `0.375`, policy hits `7`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [commodity] Rubio warns Venezuela opposition against cancelling U.S. oil deals (Energy)
 - [macro] Diana's iconic 'revenge dress' sells for $5.8m at New York auction (BBC News)
 - [macro] Fed raises interest rates as Trump demands a cut - here's what it means (BBC News)
 - [macro] Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support (BBC News)
@@ -37,4 +39,3 @@
 - [macro] Businesses told to patch systems over vulnerability in Microsoft software (BBC News)
 - [policy] Federal Reserve issues FOMC statement (FRB: Press Release - All Releases)
 - [policy] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting (FRB: Press Release - All Releases)
-- [crypto] Fed raises interest rates by 25 basis points, expects at least two more hikes next year (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
