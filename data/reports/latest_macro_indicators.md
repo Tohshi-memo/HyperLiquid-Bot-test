@@ -2,7 +2,7 @@
 
 Public macro indicators for rates, employment, inflation, dollar, and risk context. These are inputs for analysis, not trade signals.
 
-- Generated: `2026-12-09T14:18:33.853166+00:00`
+- Generated: `2026-12-09T23:18:30.139743+00:00`
 - Indicators: `11`
 
 ## Providers
@@ -13,7 +13,6 @@ Public macro indicators for rates, employment, inflation, dollar, and risk conte
 
 ## Upcoming Releases
 
-- `fomc_policy_decision` FOMC Policy Decision: `December 8-9, 2026 / SEP` scheduled `2026-12-09T14:00:00-05:00` / UTC `2026-12-09T19:00:00+00:00` (Federal Reserve, official)
 - `us_pce` US Personal Income and Outlays / PCE: `November 2026` scheduled `2026-12-23T08:30:00-05:00` / UTC `2026-12-23T13:30:00+00:00` (BEA, official)
 - `us_gdp` US Gross Domestic Product: `Q3 2026 third estimate` scheduled `2026-12-23T08:30:00-05:00` / UTC `2026-12-23T13:30:00+00:00` (BEA, official)
 
