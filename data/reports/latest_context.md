@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T03:52:25.778416+00:00`
-- Market context score: `54.3`
-- News risk score: `35.34`
-- Macro risk score: `29.34`
-- Risk-on score: `39.38`
-- Articles: `32`
+- Generated: `2026-12-09T04:07:27.756247+00:00`
+- Market context score: `56.25`
+- News risk score: `32.47`
+- Macro risk score: `28.61`
+- Risk-on score: `41.0`
+- Articles: `31`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T03:45:00+00:00`
+- Day/swing latest: `2026-12-09T04:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `16`, risk hits `3`, risk headline rate `0.1875`, policy hits `3`
-- macro: articles `16`, risk hits `6`, risk headline rate `0.25`, policy hits `4`
+- crypto: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `3`
+- macro: articles `16`, risk hits `6`, risk headline rate `0.25`, policy hits `3`
 
 ## Headlines
 
+- [macro] Ferrari boss says controversial EV was launched in wrong colour (BBC News)
 - [crypto] Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts (Cointelegraph.com News)
 - [macro] Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict (Economy)
 - [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Anthropic restricts frontier AI models from code-breaking research (Cointelegraph.com News)
 - [macro] Millions of people will get a £10 Christmas bonus - who gets it and when? (BBC News)
 - [macro] A resurgence for the soap that grows on trees (BBC News)
-- [crypto] Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
