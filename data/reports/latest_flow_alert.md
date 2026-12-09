@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-09T19:15:35.732537+00:00`
+- Generated: `2026-12-09T19:20:29.940941+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -9,7 +9,7 @@
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
 - Polymarket 24h volume: `65255429.51`
-- Polymarket volume z-score: `5.87`
+- Polymarket volume z-score: `5.82`
 
 ## Top Polymarket Markets
 
