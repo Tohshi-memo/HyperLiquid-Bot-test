@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T19:37:27.755996+00:00`
+- Generated: `2026-12-09T19:52:32.866363+00:00`
 - Market context score: `43.24`
 - News risk score: `47.46`
 - Macro risk score: `38.86`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T19:30:00+00:00`
+- Day/swing latest: `2026-12-09T19:45:00+00:00`
 
 ## News Categories
 
@@ -32,7 +32,7 @@
 - [macro] Fed raises interest rates as Trump demands a cut - here's what it means (BBC News)
 - [macro] NI numbers and account information stolen in Hargreaves Lansdown cyber-attack (BBC News)
 - [macro] Here is what changed in the new Fed statement (Economy)
-- [crypto] Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook (Cointelegraph.com News)
+- [crypto] Fed raises rates by 25 basis points, projects further hikes in 2027 (Cointelegraph.com News)
 - [macro] Businesses told to patch systems over vulnerability in Microsoft software (BBC News)
 - [policy] Federal Reserve issues FOMC statement (FRB: Press Release - All Releases)
 - [policy] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting (FRB: Press Release - All Releases)
