@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T01:37:40.737725+00:00`
-- Market context score: `51.09`
-- News risk score: `39.43`
-- Macro risk score: `32.44`
-- Risk-on score: `36.86`
-- Articles: `41`
+- Generated: `2026-12-09T01:52:30.177138+00:00`
+- Market context score: `52.33`
+- News risk score: `37.5`
+- Macro risk score: `32.5`
+- Risk-on score: `38.0`
+- Articles: `40`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T01:30:00+00:00`
+- Day/swing latest: `2026-12-09T01:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `21`, risk hits `6`, risk headline rate `0.2381`, policy hits `3`
+- crypto: articles `20`, risk hits `5`, risk headline rate `0.2`, policy hits `3`
 - macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `5`
 
 ## Headlines
 
+- [macro] Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict (Economy)
 - [macro] Anthropic restricts new Claude AI models over hacking fears (BBC News)
 - [crypto] Anthropic restricts frontier AI models from code-breaking research (Cointelegraph.com News)
-- [macro] Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict (Economy)
 - [macro] Millions of people will get a £10 Christmas bonus - who gets it and when? (BBC News)
 - [macro] A resurgence for the soap that grows on trees (BBC News)
 - [macro] Jensen Huang spotlight hides bigger shift in U.S.-China tech race (Economy)
