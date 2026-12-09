@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T09:37:31.223620+00:00`
+- Generated: `2026-12-09T09:52:29.672127+00:00`
 - Market context score: `54.79`
 - News risk score: `36.0`
 - Macro risk score: `32.83`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T09:30:00+00:00`
+- Day/swing latest: `2026-12-09T09:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Anthropic tries to block Claude AI from being used to crack security systems (BBC News)
 - [crypto] Ethereum Foundation declares ‘war mode’ to fast-track quantum security (Cointelegraph.com News)
 - [macro] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say (BBC News)
 - [crypto] Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Anthropic blocks Claude AI from being used to crack security systems (BBC News)
