@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T05:52:28.249806+00:00`
-- Market context score: `67.26`
-- News risk score: `21.3`
-- Macro risk score: `18.42`
+- Generated: `2026-12-09T06:07:32.288281+00:00`
+- Market context score: `67.27`
+- News risk score: `21.28`
+- Macro risk score: `18.38`
 - Risk-on score: `52.18`
-- Articles: `26`
+- Articles: `27`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T05:45:00+00:00`
+- Day/swing latest: `2026-12-09T06:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `15`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `16`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `11`, risk hits `3`, risk headline rate `0.0909`, policy hits `3`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Ethereum’s post-quantum testnet hums along for 18 hours and counting (Cointelegraph.com News)
 - [crypto] Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [crypto] Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims (Cointelegraph.com News)
 - [macro] Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict (Economy)
 - [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
-- [macro] Jensen Huang spotlight hides bigger shift in U.S.-China tech race (Economy)
