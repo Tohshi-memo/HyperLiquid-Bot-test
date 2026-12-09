@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T07:52:37.955035+00:00`
+- Generated: `2026-12-09T08:07:38.377930+00:00`
 - Market context score: `56.04`
 - News risk score: `34.16`
 - Macro risk score: `32.89`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T07:45:00+00:00`
+- Day/swing latest: `2026-12-09T08:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Iran in public shutdown over flu outbreak and gas shortages (BBC News)
 - [macro] JCB boss called before MPs over claims its diggers are being sold to Russia (BBC News)
 - [crypto] Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine (BBC News)
 - [macro] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say (BBC News)
-- [crypto] Ethereum’s post-quantum testnet hums along 18 hours after launch (Cointelegraph.com News)
