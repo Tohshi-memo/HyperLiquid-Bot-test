@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T08:22:26.736701+00:00`
-- Market context score: `58.98`
-- News risk score: `33.81`
-- Macro risk score: `32.86`
-- Risk-on score: `49.8`
-- Articles: `29`
+- Generated: `2026-12-09T08:37:27.225019+00:00`
+- Market context score: `56.49`
+- News risk score: `33.5`
+- Macro risk score: `32.83`
+- Risk-on score: `44.0`
+- Articles: `30`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T08:15:00+00:00`
+- Day/swing latest: `2026-12-09T08:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `17`, risk hits `3`, risk headline rate `0.1176`, policy hits `0`
+- crypto: articles `18`, risk hits `3`, risk headline rate `0.1111`, policy hits `0`
 - macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `3`
 
 ## Headlines
 
+- [macro] Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say (BBC News)
+- [crypto] Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (Cointelegraph.com News)
 - [crypto] XRP Ledger catches a flaw that could have charged borrowers twice before lending launch (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Iran in public shutdown over flu outbreak and gas shortages (BBC News)
 - [macro] JCB boss called before MPs over claims its diggers are being sold to Russia (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Anthropic blocks Claude AI from being used to crack security systems (BBC News)
 - [commodity] Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions (Energy)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine (BBC News)
