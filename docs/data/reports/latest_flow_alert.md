@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-09T03:20:30.047823+00:00`
+- Generated: `2026-12-09T03:25:31.283602+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `25954247.52`
-- Polymarket volume z-score: `2.87`
+- Polymarket 24h volume: `26217586.27`
+- Polymarket volume z-score: `2.94`
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `3948323.3399300002` | liquidity: `1508963.59453`
-- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `3459901.6092870003` | liquidity: `818945.24163`
-- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `3448456.3111819993` | liquidity: `1031305.96391`
-- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `2962872.4400000004` | liquidity: `809522.7943`
-- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `2508343.324242` | liquidity: `1093058.16399`
-- Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination? | 24h volume: `795289.9012900001` | liquidity: `602565.94251`
-- Will Elissa Slotkin win the 2028 US Presidential Election? | 24h volume: `633808.7280000001` | liquidity: `164162.55907`
-- Will Shawn Fain win the 2028 Democratic presidential nomination? | 24h volume: `545235.3601599999` | liquidity: `262055.8832`
+- Will there be no change in Fed interest rates after the December 2026 meeting? | 24h volume: `3998091.654377` | liquidity: `1437950.1767`
+- Will the Fed decrease interest rates by 25 bps after the December 2026 meeting? | 24h volume: `3522553.7432870003` | liquidity: `770380.04163`
+- Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `3449655.9313209997` | liquidity: `1022210.31905`
+- Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting? | 24h volume: `3009795.44` | liquidity: `806619.19199`
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | 24h volume: `2624881.3116069995` | liquidity: `1085801.0026`
+- Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination? | 24h volume: `812975.3312900002` | liquidity: `595117.52677`
+- Will Elissa Slotkin win the 2028 US Presidential Election? | 24h volume: `633797.9480000001` | liquidity: `163780.83531`
+- Will Shawn Fain win the 2028 Democratic presidential nomination? | 24h volume: `545235.3601599999` | liquidity: `286931.34476`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
