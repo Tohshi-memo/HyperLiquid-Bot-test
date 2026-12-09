@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T14:52:31.671919+00:00`
-- Market context score: `41.13`
-- News risk score: `47.87`
-- Macro risk score: `46.48`
-- Risk-on score: `27.17`
-- Articles: `46`
+- Generated: `2026-12-09T15:07:42.573399+00:00`
+- Market context score: `39.97`
+- News risk score: `48.99`
+- Macro risk score: `49.08`
+- Risk-on score: `26.51`
+- Articles: `45`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T14:45:00+00:00`
+- Day/swing latest: `2026-12-09T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `29`, risk hits `10`, risk headline rate `0.2414`, policy hits `5`
-- macro: articles `16`, risk hits `8`, risk headline rate `0.5`, policy hits `6`
+- macro: articles `15`, risk hits `8`, risk headline rate `0.5333`, policy hits `9`
 
 ## Headlines
 
+- [macro] Fed expected to raise rates as Trump demands a cut - here's what it means (BBC News)
 - [macro] Why the Man City scandal's been met by a wall of silence in Abu Dhabi (BBC News)
 - [crypto] Polymarket says funding commitments exceed target amid delay report (Cointelegraph.com News)
 - [macro] JCB has questions to answer over claims it sold diggers to Russia, says No 10 (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin’s race to PQAI: Will it upgrade in time? (Cointelegraph.com News)
 - [crypto] Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
