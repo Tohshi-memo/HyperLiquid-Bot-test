@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T02:52:29.334005+00:00`
+- Generated: `2026-12-09T03:07:30.056414+00:00`
 - Market context score: `51.16`
 - News risk score: `37.11`
 - Macro risk score: `29.82`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T02:45:00+00:00`
+- Day/swing latest: `2026-12-09T03:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Alexandria Ocasio-Cortez to run for Senate in 2028 (BBC News)
 - [macro] Jensen Huang spotlight hides bigger shift in U.S.-China tech race (Economy)
 - [crypto] U.S. derivatives agency aims to shield blockchain developers with pending proposal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Anthropic restricts new AI models over hacking fears as cyber-security warnings grow (BBC News)
@@ -37,4 +38,3 @@
 - [macro] A resurgence for the soap that grows on trees (BBC News)
 - [crypto] Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] GameStop empties Bitcoin holdings less than 18 months after first buy (Cointelegraph.com News)
-- [macro] What we know about New York subway killing of chef Liang Jie Cai (BBC News)
