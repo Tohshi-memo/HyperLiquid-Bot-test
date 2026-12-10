@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T09:22:40.999971+00:00`
-- Market context score: `29.87`
-- News risk score: `51.48`
-- Macro risk score: `55.93`
-- Risk-on score: `8.75`
-- Articles: `28`
+- Generated: `2026-12-10T09:37:36.603161+00:00`
+- Market context score: `31.14`
+- News risk score: `50.21`
+- Macro risk score: `53.41`
+- Risk-on score: `9.56`
+- Articles: `29`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T09:15:00+00:00`
+- Day/swing latest: `2026-12-10T09:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `12`, risk hits `4`, risk headline rate `0.25`, policy hits `2`
-- macro: articles `15`, risk hits `11`, risk headline rate `0.7333`, policy hits `1`
+- macro: articles `16`, risk hits `11`, risk headline rate `0.6875`, policy hits `1`
 
 ## Headlines
 
+- [macro] UK government drops JCB from event after claims it sold diggers to Russia (BBC News)
 - [macro] Ofcom not 'shying away from fight' with tech firms on under-16s social media ban (BBC News)
 - [macro] Gunmen kill teacher and abduct 25 students in Nigeria school raid (BBC News)
 - [macro] Indian state races to fight spread of deadly Nipah virus (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM (BBC News)
-- [crypto] Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
