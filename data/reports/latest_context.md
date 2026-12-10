@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T14:52:33.931091+00:00`
-- Market context score: `40.13`
-- News risk score: `42.59`
-- Macro risk score: `35.12`
-- Risk-on score: `16.19`
-- Articles: `48`
+- Generated: `2026-12-10T15:07:38.651821+00:00`
+- Market context score: `39.53`
+- News risk score: `43.75`
+- Macro risk score: `33.65`
+- Risk-on score: `15.27`
+- Articles: `47`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T14:45:00+00:00`
+- Day/swing latest: `2026-12-10T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `5`
-- macro: articles `26`, risk hits `9`, risk headline rate `0.3462`, policy hits `2`
+- crypto: articles `21`, risk hits `7`, risk headline rate `0.2857`, policy hits `5`
+- macro: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Bybit targets September 2027 for security upgrade against future quantum attacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Gatwick Airport announces £7bn investment (BBC News)
 - [macro] New York City Mayor Mamdani apologised for response to subway attack, community leaders say (BBC News)
 - [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
 - [macro] US inflation steady at 3.7% - here's what is happening with prices (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Hargreaves Lansdown customers struggle to access checking service after cyber-attack (BBC News)
 - [crypto] Ethereum Foundation sets first Kernel funding review for Q2 2027 (Cointelegraph.com News)
-- [macro] Gatwick reveals £7bn investment despite opposition (BBC News)
-- [macro] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows (Economy)
