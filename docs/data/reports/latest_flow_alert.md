@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-10T18:40:28.583039+00:00`
+- Generated: `2026-12-10T18:45:37.460486+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `11238215.77`
+- Polymarket 24h volume: `11214933.48`
 - Polymarket volume z-score: `-0.82`
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `937637.359085` | liquidity: `246988.1291`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `849654.9301769999` | liquidity: `185790.7278`
-- Will the Iranian regime fall before 2027? | 24h volume: `760453.8223589999` | liquidity: `562097.36381`
-- Will David Lisnard win the 2027 French presidential election? | 24h volume: `617761.6353200001` | liquidity: `565631.84381`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `600182.744808` | liquidity: `220717.21064`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `515503.05773400003` | liquidity: `163069.23559`
-- Will the U.S. invade Iran before 2027? | 24h volume: `460583.68243299995` | liquidity: `272689.59631`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `449655.335903` | liquidity: `389834.27398`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `947556.73432` | liquidity: `253983.9374`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `853912.3939820001` | liquidity: `193642.6729`
+- Will the Iranian regime fall before 2027? | 24h volume: `760463.994077` | liquidity: `535392.98358`
+- Will David Lisnard win the 2027 French presidential election? | 24h volume: `621646.804711` | liquidity: `557965.04202`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `598192.821357` | liquidity: `218535.81759`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `510952.81398500013` | liquidity: `164349.668`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `451960.235593` | liquidity: `389401.06976`
+- Will the U.S. invade Iran before 2027? | 24h volume: `424680.572561` | liquidity: `271044.4258`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
