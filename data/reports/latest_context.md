@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T19:37:28.042806+00:00`
+- Generated: `2026-12-10T19:52:35.199724+00:00`
 - Market context score: `39.33`
 - News risk score: `48.02`
 - Macro risk score: `35.55`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T19:30:00+00:00`
+- Day/swing latest: `2026-12-10T19:45:00+00:00`
 
 ## News Categories
 
@@ -29,8 +29,8 @@
 
 ## Headlines
 
-- [crypto] AmericanFortress pitches free quantum shield for Bitcoin, with blind spots (Cointelegraph.com News)
 - [macro] U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden (Economy)
+- [crypto] AmericanFortress pitches free quantum shield for Bitcoin, with blind spots (Cointelegraph.com News)
 - [crypto] How the Trump family's crypto venture became lender, borrower and depositor all at once (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Nasdaq steps up tokenization push with plans for 2027 stock trading venue (Cointelegraph.com News)
 - [commodity] Sullivan: Four power-related stocks to play the next stage of the AI buildout (Energy)
