@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T13:37:34.695977+00:00`
-- Market context score: `43.13`
-- News risk score: `41.63`
-- Macro risk score: `34.78`
-- Risk-on score: `21.9`
-- Articles: `45`
+- Generated: `2026-12-10T13:52:40.588750+00:00`
+- Market context score: `43.03`
+- News risk score: `42.1`
+- Macro risk score: `35.0`
+- Risk-on score: `22.17`
+- Articles: `46`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T13:30:00+00:00`
+- Day/swing latest: `2026-12-10T13:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `4`
-- macro: articles `23`, risk hits `8`, risk headline rate `0.3478`, policy hits `2`
+- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `5`
+- macro: articles `24`, risk hits `8`, risk headline rate `0.3333`, policy hits `3`
 
 ## Headlines
 
+- [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Hargreaves Lansdown customers struggle to access checking service after cyber-attack (BBC News)
 - [crypto] Ethereum Foundation sets first Kernel funding review for Q2 2027 (Cointelegraph.com News)
 - [macro] Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows (Economy)
@@ -36,5 +38,3 @@
 - [crypto] Bitcoin traders still have their seat belts on (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nigeria demands justice after citizen is shot dead by South African police (BBC News)
 - [crypto] US bill targets anonymous access to foreign AI hacking tools (Cointelegraph.com News)
-- [macro] Shopping for Christmas beauty gifts? Read this to avoid buying fakes online (BBC News)
-- [macro] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says (Economy)
