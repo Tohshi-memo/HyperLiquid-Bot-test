@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-10T07:00:31.804507+00:00`
+- Generated: `2026-12-10T07:05:34.337803+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will the Iranian regime fall before 2027? | 24h volume: `738057.7102929999` | liquidity: `516895.03073`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `564893.8179540001` | liquidity: `205194.74137`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `492791.518344` | liquidity: `288130.71708`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `432319.387551` | liquidity: `488433.6835`
-- Will TIME’s 2026 Person of the Year fall under Democrats / Midterms? | 24h volume: `394315.119287` | liquidity: `25806.3695`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `390407.26785199996` | liquidity: `534482.9267`
-- Will the U.S. invade Iran before 2027? | 24h volume: `320863.754537` | liquidity: `291421.90737`
-- Will Donald Trump be TIME Person of the Year 2026? | 24h volume: `301268.044669` | liquidity: `73836.15046`
+- Will the Iranian regime fall before 2027? | 24h volume: `738057.7102929999` | liquidity: `516895.03066`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `564893.8179540001` | liquidity: `209663.2998`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `492791.518344` | liquidity: `287948.11708`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `432319.387551` | liquidity: `491328.0776`
+- Will TIME’s 2026 Person of the Year fall under Democrats / Midterms? | 24h volume: `394315.119287` | liquidity: `25488.9246`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `390407.26785199996` | liquidity: `538782.1752`
+- Will the U.S. invade Iran before 2027? | 24h volume: `320863.754537` | liquidity: `299921.71737`
+- Will Donald Trump be TIME Person of the Year 2026? | 24h volume: `301268.044669` | liquidity: `73270.3531`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
