@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T04:37:32.983685+00:00`
-- Market context score: `41.54`
-- News risk score: `45.89`
-- Macro risk score: `42.86`
-- Risk-on score: `25.03`
-- Articles: `44`
-- Polymarket markets: `392`
+- Generated: `2026-12-10T04:52:23.010145+00:00`
+- Market context score: `40.23`
+- News risk score: `47.93`
+- Macro risk score: `43.26`
+- Risk-on score: `23.99`
+- Articles: `45`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T04:30:00+00:00`
+- Day/swing latest: `2026-12-10T04:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `21`, risk hits `6`, risk headline rate `0.2381`, policy hits `8`
+- crypto: articles `22`, risk hits `7`, risk headline rate `0.2727`, policy hits `9`
 - macro: articles `19`, risk hits `8`, risk headline rate `0.4211`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [crypto] Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [commodity] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says (Energy)
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
@@ -38,4 +39,3 @@
 - [macro] More teetotallers, more trade wars - the woes facing California's wine industry (BBC News)
 - [crypto] Some U.S. House Democrats think there’s still a place for next version of Clarity Act (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Broadridge pilots stock tokenization for employee shareholders (Cointelegraph.com News)
-- [macro] Can $34,000 buy you a decent job in China? This family thought so (BBC News)
