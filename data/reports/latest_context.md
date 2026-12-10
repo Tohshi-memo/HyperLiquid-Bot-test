@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T03:52:26.125979+00:00`
+- Generated: `2026-12-10T04:07:34.412296+00:00`
 - Market context score: `41.03`
 - News risk score: `47.21`
 - Macro risk score: `41.95`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T03:45:00+00:00`
+- Day/swing latest: `2026-12-10T04:00:00+00:00`
 
 ## News Categories
 
@@ -29,10 +29,10 @@
 
 ## Headlines
 
+- [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [commodity] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says (Energy)
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
 - [crypto] Hong Kong passes crypto tax break, courting funds and family offices (Cointelegraph.com News)
-- [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [crypto] UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ (Cointelegraph.com News)
 - [macro] More teetotallers, more trade wars - the woes facing California's wine industry (BBC News)
