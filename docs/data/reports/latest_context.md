@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T16:07:41.610553+00:00`
-- Market context score: `37.64`
-- News risk score: `46.17`
-- Macro risk score: `35.83`
-- Risk-on score: `13.95`
-- Articles: `49`
+- Generated: `2026-12-10T16:22:33.382262+00:00`
+- Market context score: `37.96`
+- News risk score: `45.81`
+- Macro risk score: `35.77`
+- Risk-on score: `14.33`
+- Articles: `50`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T16:00:00+00:00`
+- Day/swing latest: `2026-12-10T16:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `23`, risk hits `8`, risk headline rate `0.3043`, policy hits `5`
+- crypto: articles `24`, risk hits `8`, risk headline rate `0.2917`, policy hits `5`
 - macro: articles `26`, risk hits `9`, risk headline rate `0.3462`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] ChatGPT spots man is having stroke in chat about tech support (BBC News)
 - [macro] Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed (BBC News)
 - [crypto] NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Selling everything is not a security plan (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -35,5 +37,3 @@
 - [macro] New York City Mayor Mamdani apologised for response to subway attack, community leaders say (BBC News)
 - [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
 - [macro] US inflation steady at 3.7% - here's what is happening with prices (BBC News)
-- [macro] Iceland supermarket bought jet before boss was made UK cost-of-living champion (BBC News)
-- [crypto] Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
