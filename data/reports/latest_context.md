@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T17:52:59.208008+00:00`
+- Generated: `2026-12-10T18:07:30.934432+00:00`
 - Market context score: `38.33`
 - News risk score: `49.23`
 - Macro risk score: `37.4`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T17:45:00+00:00`
+- Day/swing latest: `2026-12-10T18:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [crypto] How the Trump family's crypto venture became lender, borrower and depositor all at once (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Nasdaq steps up tokenization push with plans for 2027 stock trading venue (Cointelegraph.com News)
 - [macro] New York City Mayor Mamdani apologised for response to subway attack, community leaders say (BBC News)
 - [crypto] US inflation holds at 3.7%, offers little relief for battered crypto markets (Cointelegraph.com News)
 - [crypto] Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [policy] Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system (FRB: Press Release - All Releases)
 - [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
 - [crypto] Aptos Labs names new CTO to lead post-quantum push (Cointelegraph.com News)
-- [crypto] U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
