@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-09T23:52:38.747774+00:00`
-- Market context score: `42.96`
-- News risk score: `51.92`
-- Macro risk score: `42.47`
-- Risk-on score: `33.14`
+- Generated: `2026-12-10T00:07:36.967748+00:00`
+- Market context score: `42.18`
+- News risk score: `52.76`
+- Macro risk score: `43.29`
+- Risk-on score: `32.41`
 - Articles: `58`
 - Polymarket markets: `392`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-09T23:45:00+00:00`
+- Day/swing latest: `2026-12-10T00:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `30`, risk hits `11`, risk headline rate `0.3`, policy hits `14`
-- macro: articles `25`, risk hits `10`, risk headline rate `0.4`, policy hits `14`
+- crypto: articles `29`, risk hits `11`, risk headline rate `0.3103`, policy hits `12`
+- macro: articles `26`, risk hits `11`, risk headline rate `0.4231`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [macro] More teetotallers, more trade wars - the woes facing California's wine industry (BBC News)
 - [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [crypto] Some U.S. House Democrats think there’s still a place for next version of Clarity Act (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Broadridge pilots stock tokenization for employee shareholders (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief (Cointelegraph.com News)
 - [crypto] AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party (BBC News)
-- [macro] The closely watched CPI inflation report will be released Thursday. Here's what to expect (Economy)
