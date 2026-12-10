@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T05:52:29.353649+00:00`
-- Market context score: `45.35`
-- News risk score: `43.44`
-- Macro risk score: `44.5`
-- Risk-on score: `32.04`
-- Articles: `40`
+- Generated: `2026-12-10T06:07:30.131246+00:00`
+- Market context score: `45.94`
+- News risk score: `42.79`
+- Macro risk score: `44.14`
+- Risk-on score: `32.67`
+- Articles: `42`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T05:45:00+00:00`
+- Day/swing latest: `2026-12-10T06:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `16`, risk hits `4`, risk headline rate `0.1875`, policy hits `8`
+- crypto: articles `18`, risk hits `4`, risk headline rate `0.1667`, policy hits `8`
 - macro: articles `20`, risk hits `9`, risk headline rate `0.45`, policy hits `12`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [crypto] This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
+- [crypto] New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [macro] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC News)
@@ -36,6 +39,3 @@
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
 - [crypto] Hong Kong passes crypto tax break, courting funds and family offices (Cointelegraph.com News)
 - [crypto] UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ (Cointelegraph.com News)
-- [macro] Why this super El Niño is raising new questions about our changing climate (BBC News)
-- [macro] More teetotallers, more trade wars - the woes facing California's wine industry (BBC News)
