@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T18:07:30.934432+00:00`
-- Market context score: `38.33`
-- News risk score: `49.23`
-- Macro risk score: `37.4`
-- Risk-on score: `18.66`
-- Articles: `55`
+- Generated: `2026-12-10T18:22:32.717788+00:00`
+- Market context score: `39.17`
+- News risk score: `48.44`
+- Macro risk score: `35.24`
+- Risk-on score: `19.05`
+- Articles: `54`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T18:00:00+00:00`
+- Day/swing latest: `2026-12-10T18:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `28`, risk hits `10`, risk headline rate `0.3214`, policy hits `7`
-- macro: articles `26`, risk hits `9`, risk headline rate `0.3462`, policy hits `2`
+- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `27`, risk hits `10`, risk headline rate `0.3333`, policy hits `7`
+- macro: articles `25`, risk hits `8`, risk headline rate `0.32`, policy hits `2`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
 - [crypto] How the Trump family's crypto venture became lender, borrower and depositor all at once (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Nasdaq steps up tokenization push with plans for 2027 stock trading venue (Cointelegraph.com News)
+- [commodity] Sullivan: Four power-related stocks to play the next stage of the AI buildout (Energy)
 - [macro] New York City Mayor Mamdani apologised for response to subway attack, community leaders say (BBC News)
 - [crypto] US inflation holds at 3.7%, offers little relief for battered crypto markets (Cointelegraph.com News)
 - [crypto] Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +39,3 @@
 - [crypto] Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets (Cointelegraph.com News)
 - [policy] Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system (FRB: Press Release - All Releases)
 - [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
-- [crypto] Aptos Labs names new CTO to lead post-quantum push (Cointelegraph.com News)
