@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T01:07:36.053073+00:00`
-- Market context score: `42.94`
-- News risk score: `51.4`
-- Macro risk score: `42.18`
-- Risk-on score: `32.54`
-- Articles: `53`
+- Generated: `2026-12-10T01:22:33.039597+00:00`
+- Market context score: `44.46`
+- News risk score: `49.65`
+- Macro risk score: `39.63`
+- Risk-on score: `33.48`
+- Articles: `51`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T01:00:00+00:00`
+- Day/swing latest: `2026-12-10T01:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `25`, risk hits `10`, risk headline rate `0.32`, policy hits `10`
-- macro: articles `25`, risk hits `10`, risk headline rate `0.4`, policy hits `14`
+- crypto: articles `25`, risk hits `9`, risk headline rate `0.32`, policy hits `10`
+- macro: articles `23`, risk hits `8`, risk headline rate `0.3478`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [crypto] Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ (Cointelegraph.com News)
 - [macro] More teetotallers, more trade wars - the woes facing California's wine industry (BBC News)
 - [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [crypto] Some U.S. House Democrats think there’s still a place for next version of Clarity Act (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -38,4 +39,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief (Cointelegraph.com News)
 - [crypto] AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party (BBC News)
