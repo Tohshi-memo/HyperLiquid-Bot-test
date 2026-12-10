@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T20:52:31.527714+00:00`
-- Market context score: `42.39`
-- News risk score: `46.0`
-- Macro risk score: `30.5`
-- Risk-on score: `22.33`
-- Articles: `60`
+- Generated: `2026-12-10T21:07:32.106220+00:00`
+- Market context score: `42.6`
+- News risk score: `45.79`
+- Macro risk score: `30.46`
+- Risk-on score: `22.62`
+- Articles: `61`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T20:45:00+00:00`
+- Day/swing latest: `2026-12-10T21:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `30`, risk hits `10`, risk headline rate `0.3`, policy hits `6`
+- crypto: articles `31`, risk hits `10`, risk headline rate `0.2903`, policy hits `6`
 - macro: articles `28`, risk hits `7`, risk headline rate `0.25`, policy hits `2`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Ethereum considers consensus overhaul in race against quantum threats (Cointelegraph.com News)
 - [macro] Huang says Nvidia will overhaul chip sales model amid smuggling concerns (BBC News)
 - [macro] Gunmen kill teacher and abduct students in Nigeria school raid (BBC News)
 - [crypto] Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -38,4 +39,3 @@
 - [macro] Ukrainian strike on Russian city of Taganrog kills 14, authorities say (BBC News)
 - [crypto] AmericanFortress pitches free quantum shield for Bitcoin, with blind spots (Cointelegraph.com News)
 - [crypto] How the Trump family's crypto venture became lender, borrower and depositor all at once (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Canada has been quietly building its first ever foreign spy service, Carney says (BBC News)
