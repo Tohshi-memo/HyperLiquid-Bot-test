@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T11:52:29.608434+00:00`
-- Market context score: `38.9`
-- News risk score: `42.5`
-- Macro risk score: `38.08`
-- Risk-on score: `14.5`
+- Generated: `2026-12-10T12:07:41.306601+00:00`
+- Market context score: `40.32`
+- News risk score: `40.89`
+- Macro risk score: `36.19`
+- Risk-on score: `15.57`
 - Articles: `36`
 - Polymarket markets: `394`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T11:45:00+00:00`
+- Day/swing latest: `2026-12-10T12:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `4`, risk headline rate `0.25`, policy hits `2`
-- macro: articles `19`, risk hits `8`, risk headline rate `0.4211`, policy hits `1`
+- crypto: articles `17`, risk hits `4`, risk headline rate `0.2353`, policy hits `2`
+- macro: articles `18`, risk hits `7`, risk headline rate `0.3889`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Dormant bitcoin address moves $28 million after 15 years (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures (Cointelegraph.com News)
 - [macro] ChatGPT spots man is having stroke in chat about tech support (BBC News)
 - [crypto] Optimism developer OP Labs lays off roughly half its workforce, engineer says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts (Cointelegraph.com News)
 - [crypto] Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed (BBC News)
