@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T06:07:30.131246+00:00`
+- Generated: `2026-12-10T06:22:26.837189+00:00`
 - Market context score: `45.94`
 - News risk score: `42.79`
 - Macro risk score: `44.14`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T06:00:00+00:00`
+- Day/swing latest: `2026-12-10T06:15:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] EU announces digital Euro deal, laying groundwork for future offline payments (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -38,4 +39,3 @@
 - [commodity] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says (Energy)
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
 - [crypto] Hong Kong passes crypto tax break, courting funds and family offices (Cointelegraph.com News)
-- [crypto] UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
