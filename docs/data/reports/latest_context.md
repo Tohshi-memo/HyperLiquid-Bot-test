@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T03:37:31.000623+00:00`
+- Generated: `2026-12-10T03:52:26.125979+00:00`
 - Market context score: `41.03`
 - News risk score: `47.21`
 - Macro risk score: `41.95`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T03:30:00+00:00`
+- Day/swing latest: `2026-12-10T03:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `23`, risk hits `7`, risk headline rate `0.2609`, policy hits `10`
-- macro: articles `21`, risk hits `8`, risk headline rate `0.381`, policy hits `14`
+- macro: articles `20`, risk hits `8`, risk headline rate `0.4`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
+- [commodity] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says (Energy)
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
 - [crypto] Hong Kong passes crypto tax break, courting funds and family offices (Cointelegraph.com News)
 - [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Some U.S. House Democrats think there’s still a place for next version of Clarity Act (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Broadridge pilots stock tokenization for employee shareholders (Cointelegraph.com News)
 - [macro] Can $34,000 buy you a decent job in China? This family thought so (BBC News)
-- [macro] Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors (Economy)
