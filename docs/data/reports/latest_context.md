@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T03:07:31.522912+00:00`
-- Market context score: `40.7`
-- News risk score: `47.59`
-- Macro risk score: `42.11`
-- Risk-on score: `24.32`
-- Articles: `46`
+- Generated: `2026-12-10T03:22:34.421223+00:00`
+- Market context score: `41.03`
+- News risk score: `47.21`
+- Macro risk score: `41.95`
+- Risk-on score: `24.67`
+- Articles: `47`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T03:00:00+00:00`
+- Day/swing latest: `2026-12-10T03:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `22`, risk hits `7`, risk headline rate `0.2727`, policy hits `10`
+- crypto: articles `23`, risk hits `7`, risk headline rate `0.2609`, policy hits `10`
 - macro: articles `21`, risk hits `8`, risk headline rate `0.381`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
+- [crypto] Hong Kong passes crypto tax break, courting funds and family offices (Cointelegraph.com News)
 - [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [crypto] UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Broadridge pilots stock tokenization for employee shareholders (Cointelegraph.com News)
 - [macro] Can $34,000 buy you a decent job in China? This family thought so (BBC News)
 - [macro] Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors (Economy)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
