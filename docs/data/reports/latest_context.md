@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T04:07:34.412296+00:00`
-- Market context score: `41.03`
-- News risk score: `47.21`
-- Macro risk score: `41.95`
-- Risk-on score: `24.67`
-- Articles: `47`
-- Polymarket markets: `393`
+- Generated: `2026-12-10T04:22:25.105476+00:00`
+- Market context score: `40.57`
+- News risk score: `47.54`
+- Macro risk score: `43.09`
+- Risk-on score: `24.35`
+- Articles: `46`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T04:00:00+00:00`
+- Day/swing latest: `2026-12-10T04:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `23`, risk hits `7`, risk headline rate `0.2609`, policy hits `10`
-- macro: articles `20`, risk hits `8`, risk headline rate `0.4`, policy hits `14`
+- macro: articles `19`, risk hits `8`, risk headline rate `0.4211`, policy hits `14`
 - policy: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `6`
 
 ## Headlines
 
-- [macro] Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC News)
+- [macro] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal (BBC News)
 - [commodity] U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says (Energy)
 - [macro] More kids on Instagram and TikTok than before Australia's social media ban, survey shows (BBC News)
 - [crypto] Hong Kong passes crypto tax break, courting funds and family offices (Cointelegraph.com News)
