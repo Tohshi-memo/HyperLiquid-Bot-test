@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-10T14:10:33.664866+00:00`
+- Generated: `2026-12-10T14:15:33.356105+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will the Iranian regime fall before 2027? | 24h volume: `746120.1547489999` | liquidity: `540067.62525`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `652296.83795` | liquidity: `275059.0798`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `587393.873936` | liquidity: `178805.3931`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `559948.2932290001` | liquidity: `244027.31633`
-- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `505330.94774500007` | liquidity: `190011.18679`
+- Will the Iranian regime fall before 2027? | 24h volume: `746120.1547489999` | liquidity: `535948.49657`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `652296.83795` | liquidity: `287644.9588`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `587393.873936` | liquidity: `177804.7106`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `559948.2932290001` | liquidity: `253398.56639`
+- Will Benjamin Netanyahu be the next Prime Minister of Israel? | 24h volume: `505330.94774500007` | liquidity: `174133.40208`
 - Will TIME’s 2026 Person of the Year fall under Democrats / Midterms? | 24h volume: `451818.24403699994` | liquidity: `90904.37103`
-- Will David Lisnard win the 2027 French presidential election? | 24h volume: `439973.79517899995` | liquidity: `488569.37793`
-- Will the U.S. invade Iran before 2027? | 24h volume: `370013.39826` | liquidity: `276148.36586`
+- Will David Lisnard win the 2027 French presidential election? | 24h volume: `439973.79517899995` | liquidity: `494210.09707`
+- Will the U.S. invade Iran before 2027? | 24h volume: `370013.39826` | liquidity: `276211.28296`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
