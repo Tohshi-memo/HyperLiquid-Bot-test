@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T20:37:31.408262+00:00`
-- Market context score: `42.18`
-- News risk score: `46.05`
-- Macro risk score: `31.09`
-- Risk-on score: `22.15`
-- Articles: `59`
+- Generated: `2026-12-10T20:52:31.527714+00:00`
+- Market context score: `42.39`
+- News risk score: `46.0`
+- Macro risk score: `30.5`
+- Risk-on score: `22.33`
+- Articles: `60`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T20:30:00+00:00`
+- Day/swing latest: `2026-12-10T20:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `30`, risk hits `10`, risk headline rate `0.3`, policy hits `6`
-- macro: articles `27`, risk hits `7`, risk headline rate `0.2593`, policy hits `2`
+- macro: articles `28`, risk hits `7`, risk headline rate `0.25`, policy hits `2`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Huang says Nvidia will overhaul chip sales model amid smuggling concerns (BBC News)
 - [macro] Gunmen kill teacher and abduct students in Nigeria school raid (BBC News)
 - [crypto] Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto has more blockchains than it can pay for. 2027 might close more of them (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -38,4 +39,3 @@
 - [crypto] AmericanFortress pitches free quantum shield for Bitcoin, with blind spots (Cointelegraph.com News)
 - [crypto] How the Trump family's crypto venture became lender, borrower and depositor all at once (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Canada has been quietly building its first ever foreign spy service, Carney says (BBC News)
-- [crypto] Nasdaq steps up tokenization push with plans for 2027 stock trading venue (Cointelegraph.com News)
