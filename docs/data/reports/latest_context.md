@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-10T16:52:37.270298+00:00`
-- Market context score: `40.26`
-- News risk score: `46.17`
-- Macro risk score: `37.05`
-- Risk-on score: `20.23`
-- Articles: `53`
+- Generated: `2026-12-10T17:22:42.009167+00:00`
+- Market context score: `39.17`
+- News risk score: `47.89`
+- Macro risk score: `37.46`
+- Risk-on score: `19.42`
+- Articles: `54`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-10T16:45:00+00:00`
+- Day/swing latest: `2026-12-10T17:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `26`, risk hits `8`, risk headline rate `0.2692`, policy hits `5`
+- crypto: articles `27`, risk hits `9`, risk headline rate `0.2963`, policy hits `7`
 - macro: articles `26`, risk hits `9`, risk headline rate `0.3462`, policy hits `2`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says (Economy)
 - [crypto] Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets (Cointelegraph.com News)
 - [policy] Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system (FRB: Press Release - All Releases)
@@ -37,4 +38,3 @@
 - [crypto] Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] ChatGPT spots man is having stroke in chat about tech support (BBC News)
 - [macro] Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed (BBC News)
-- [crypto] NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
