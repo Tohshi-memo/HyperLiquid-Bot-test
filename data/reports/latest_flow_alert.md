@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-11T16:30:27.699683+00:00`
+- Generated: `2026-12-11T16:35:34.823237+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `489300.613514` | liquidity: `134953.67379`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `470216.78919599997` | liquidity: `174078.6306`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `453556.512969` | liquidity: `273687.8843`
-- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `402128.252` | liquidity: `995808.47422`
-- Will Michelle Obama win the 2028 US Presidential Election? | 24h volume: `363301.974267` | liquidity: `788615.83876`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `348602.255275` | liquidity: `337283.15361`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `299665.59340099996` | liquidity: `151832.07307`
-- Will the US confirm that aliens exist before 2027? | 24h volume: `289453.585282` | liquidity: `1409954.30846`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `489300.613514` | liquidity: `151679.06104`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `470216.78919599997` | liquidity: `181074.2246`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `453556.512969` | liquidity: `215981.2989`
+- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `402128.252` | liquidity: `996583.08522`
+- Will Michelle Obama win the 2028 US Presidential Election? | 24h volume: `363301.974267` | liquidity: `789823.70576`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `348602.255275` | liquidity: `349713.24492`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `299665.59340099996` | liquidity: `158585.12284`
+- Will the US confirm that aliens exist before 2027? | 24h volume: `289453.585282` | liquidity: `1434990.39041`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
