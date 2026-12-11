@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-11T10:50:30.375865+00:00`
+- Generated: `2026-12-11T10:55:50.168291+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `9606570.09`
+- Polymarket 24h volume: `9647064.18`
 - Polymarket volume z-score: `-0.88`
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `794506.4826910001` | liquidity: `557910.6973`
-- Will David Lisnard win the 2027 French presidential election? | 24h volume: `762972.4254180002` | liquidity: `578817.41239`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `651149.4379140001` | liquidity: `568558.8665`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `548228.877585` | liquidity: `196839.51163`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `470667.48240400007` | liquidity: `354184.93438`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `379610.194591` | liquidity: `158722.66974`
-- Will Michelle Obama win the 2028 US Presidential Election? | 24h volume: `362842.807167` | liquidity: `774115.81815`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `323850.875185` | liquidity: `307147.69188`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `794425.837529` | liquidity: `581783.8685`
+- Will David Lisnard win the 2027 French presidential election? | 24h volume: `776289.439817` | liquidity: `596188.7322`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `651264.4279140001` | liquidity: `566810.5845`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `548382.037585` | liquidity: `196506.57363`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `470167.48240399995` | liquidity: `353794.00938`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `379728.19459100004` | liquidity: `158727.87974`
+- Will Michelle Obama win the 2028 US Presidential Election? | 24h volume: `362827.642167` | liquidity: `774308.00869`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `327000.253158` | liquidity: `315155.13426`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
