@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T02:37:32.495507+00:00`
-- Market context score: `51.17`
-- News risk score: `41.84`
-- Macro risk score: `23.63`
-- Risk-on score: `35.76`
+- Generated: `2026-12-11T02:52:38.177170+00:00`
+- Market context score: `52.77`
+- News risk score: `40.04`
+- Macro risk score: `21.46`
+- Risk-on score: `36.96`
 - Articles: `46`
 - Polymarket markets: `391`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T02:30:00+00:00`
+- Day/swing latest: `2026-12-11T02:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `22`, risk hits `10`, risk headline rate `0.3636`, policy hits `3`
-- macro: articles `22`, risk hits `3`, risk headline rate `0.1364`, policy hits `1`
+- crypto: articles `23`, risk hits `10`, risk headline rate `0.3478`, policy hits `3`
+- macro: articles `21`, risk hits `2`, risk headline rate `0.0952`, policy hits `1`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade (Cointelegraph.com News)
 - [macro] Huang says Nvidia will overhaul chip sales model amid smuggling concerns (BBC News)
 - [macro] Watch: BBC inside court as Thomas Markle pleads not guilty (BBC News)
 - [crypto] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [macro] Why packaging is becoming collectable (BBC News)
 - [macro] Should you always go to work socials? (BBC News)
 - [macro] Drivers charged up to 12p more per litre for petrol in 'blackspots' (BBC News)
-- [macro] 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef (BBC News)
