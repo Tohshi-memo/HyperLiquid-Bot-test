@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T08:07:26.095942+00:00`
+- Generated: `2026-12-11T08:22:27.489815+00:00`
 - Market context score: `43.0`
 - News risk score: `44.5`
 - Macro risk score: `28.14`
 - Risk-on score: `21.53`
 - Articles: `43`
-- Polymarket markets: `393`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T08:00:00+00:00`
+- Day/swing latest: `2026-12-11T08:15:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [crypto] Bitcoin extends losses as AI financing fears hit Asian stocks (Cointelegraph.com News)
 - [macro] UK economy stalls in October but overall growth robust (BBC News)
+- [crypto] Bitcoin extends losses as AI financing fears hit Asian stocks (Cointelegraph.com News)
 - [commodity] Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [commodity] U.S. House advances resolution to halt Iran war as government shutdown looms (Energy)
 - [crypto] Zcash’s quantum-resistant payment upgrade goes live on official testnet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
