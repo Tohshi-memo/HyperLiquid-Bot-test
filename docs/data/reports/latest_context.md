@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T21:07:28.780553+00:00`
-- Market context score: `43.84`
-- News risk score: `42.39`
-- Macro risk score: `39.92`
-- Risk-on score: `26.07`
-- Articles: `41`
+- Generated: `2026-12-11T21:22:36.219437+00:00`
+- Market context score: `43.98`
+- News risk score: `41.41`
+- Macro risk score: `42.57`
+- Risk-on score: `26.57`
+- Articles: `40`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T21:00:00+00:00`
+- Day/swing latest: `2026-12-11T21:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `7`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
-- macro: articles `17`, risk hits `6`, risk headline rate `0.2941`, policy hits `0`
+- crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `2`
+- macro: articles `17`, risk hits `7`, risk headline rate `0.3529`, policy hits `0`
 - policy: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `2`
 
 ## Headlines
 
+- [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
 - [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
 - [commodity] U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (Energy)
 - [crypto] Ledger finds 7 more apps affected by private key vulnerability (Cointelegraph.com News)
@@ -36,6 +37,5 @@
 - [crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Cook, Continuous Improvement in Financial Stability Analysis (FRB: Speeches)
 - [macro] Eritreans flee to the mountains as military call-up intensifies (BBC News)
-- [macro] Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire' (BBC News)
 - [crypto] Bitcoin eyes $45K as oil tumbles, tech stocks rebound (Cointelegraph.com News)
 - [crypto] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (Cointelegraph.com News)
