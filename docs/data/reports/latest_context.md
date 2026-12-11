@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T00:52:23.940879+00:00`
-- Market context score: `50.47`
-- News risk score: `42.59`
-- Macro risk score: `25.56`
-- Risk-on score: `35.57`
+- Generated: `2026-12-11T01:07:25.298796+00:00`
+- Market context score: `50.66`
+- News risk score: `42.19`
+- Macro risk score: `26.06`
+- Risk-on score: `35.83`
 - Articles: `48`
 - Polymarket markets: `392`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T00:45:00+00:00`
+- Day/swing latest: `2026-12-11T01:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `23`, risk hits `10`, risk headline rate `0.3478`, policy hits `3`
-- macro: articles `23`, risk hits `4`, risk headline rate `0.1739`, policy hits `1`
+- crypto: articles `24`, risk hits `10`, risk headline rate `0.3333`, policy hits `3`
+- macro: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `1`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading (Cointelegraph.com News)
 - [crypto] Ledger users warned of potential Bitcoin Taproot security flaw (Cointelegraph.com News)
 - [macro] Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote (BBC News)
 - [macro] Why packaging is becoming collectable (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express (Cointelegraph.com News)
 - [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
 - [macro] Looking back at the career of American Pie singer Don McLean (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
