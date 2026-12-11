@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T19:22:36.753560+00:00`
-- Market context score: `43.99`
-- News risk score: `42.44`
-- Macro risk score: `38.83`
-- Risk-on score: `26.04`
-- Articles: `41`
+- Generated: `2026-12-11T19:37:39.919502+00:00`
+- Market context score: `44.31`
+- News risk score: `42.07`
+- Macro risk score: `38.79`
+- Risk-on score: `26.43`
+- Articles: `42`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T19:15:00+00:00`
+- Day/swing latest: `2026-12-11T19:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `7`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `17`, risk hits `4`, risk headline rate `0.2353`, policy hits `2`
+- crypto: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
 - macro: articles `18`, risk hits `6`, risk headline rate `0.2778`, policy hits `0`
 - policy: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `2`
 
 ## Headlines
 
+- [crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Cook, Continuous Improvement in Financial Stability Analysis (FRB: Speeches)
 - [macro] Eritreans flee to the mountains as military call-up intensifies (BBC News)
 - [commodity] U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (Energy)
@@ -38,4 +39,3 @@
 - [crypto] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (Cointelegraph.com News)
 - [macro] Cyclone lashes Maldives after triggering floods in Sri Lanka (BBC News)
 - [macro] What to know about the new US ban on popular hemp products (BBC News)
-- [macro] At scene of Kyiv car bomb attack that killed Ukrainian military chiefs (BBC News)
