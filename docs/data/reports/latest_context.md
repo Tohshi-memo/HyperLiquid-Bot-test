@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T03:52:26.422214+00:00`
-- Market context score: `54.25`
-- News risk score: `37.13`
-- Macro risk score: `22.4`
-- Risk-on score: `38.14`
-- Articles: `41`
+- Generated: `2026-12-11T04:07:30.301980+00:00`
+- Market context score: `53.15`
+- News risk score: `38.86`
+- Macro risk score: `22.36`
+- Risk-on score: `37.14`
+- Articles: `42`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T03:45:00+00:00`
+- Day/swing latest: `2026-12-11T04:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `3`
+- crypto: articles `21`, risk hits `8`, risk headline rate `0.3333`, policy hits `3`
 - macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `1`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Anthropic warns it may be unable to stop AI from deploying itself (Cointelegraph.com News)
 - [crypto] Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade (Cointelegraph.com News)
 - [macro] Huang says Nvidia will overhaul chip sales model amid smuggling concerns (BBC News)
 - [macro] Watch: BBC inside court as Thomas Markle pleads not guilty (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote (BBC News)
 - [macro] Why packaging is becoming collectable (BBC News)
 - [macro] Should you always go to work socials? (BBC News)
-- [macro] Drivers charged up to 12p more per litre for petrol in 'blackspots' (BBC News)
