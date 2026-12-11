@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T20:07:33.101219+00:00`
+- Generated: `2026-12-11T20:12:48.782722+00:00`
 - Market context score: `44.31`
 - News risk score: `42.07`
 - Macro risk score: `38.79`
@@ -29,7 +29,7 @@
 
 ## Headlines
 
-- [crypto] Ledger finds seven more apps affected by private key vulnerability (Cointelegraph.com News)
+- [crypto] Ledger finds 7 more apps affected by private key vulnerability (Cointelegraph.com News)
 - [commodity] Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Cook, Continuous Improvement in Financial Stability Analysis (FRB: Speeches)
