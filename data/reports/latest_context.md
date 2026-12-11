@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T23:37:43.386232+00:00`
-- Market context score: `42.38`
-- News risk score: `41.85`
-- Macro risk score: `41.3`
-- Risk-on score: `22.91`
-- Articles: `37`
+- Generated: `2026-12-11T23:52:25.262291+00:00`
+- Market context score: `41.7`
+- News risk score: `42.54`
+- Macro risk score: `42.65`
+- Risk-on score: `22.48`
+- Articles: `36`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T23:30:00+00:00`
+- Day/swing latest: `2026-12-11T23:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `5`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `2`
-- macro: articles `17`, risk hits `7`, risk headline rate `0.3529`, policy hits `0`
+- macro: articles `16`, risk hits `7`, risk headline rate `0.375`, policy hits `0`
 - policy: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `2`
 
 ## Headlines
 
+- [crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
 - [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
 - [macro] Harry, Meghan and ex-PMs' passports appear to have been exposed in breach (BBC News)
 - [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
-- [commodity] U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (Energy)
