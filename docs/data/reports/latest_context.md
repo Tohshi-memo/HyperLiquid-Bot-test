@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T01:07:25.298796+00:00`
-- Market context score: `50.66`
-- News risk score: `42.19`
-- Macro risk score: `26.06`
-- Risk-on score: `35.83`
-- Articles: `48`
+- Generated: `2026-12-11T01:22:28.132513+00:00`
+- Market context score: `50.3`
+- News risk score: `42.61`
+- Macro risk score: `26.1`
+- Risk-on score: `35.4`
+- Articles: `47`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T01:00:00+00:00`
+- Day/swing latest: `2026-12-11T01:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `24`, risk hits `10`, risk headline rate `0.3333`, policy hits `3`
+- crypto: articles `23`, risk hits `10`, risk headline rate `0.3478`, policy hits `3`
 - macro: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `1`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Huang says Nvidia will overhaul chip sales model amid smuggling concerns (BBC News)
 - [crypto] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading (Cointelegraph.com News)
 - [crypto] Ledger users warned of potential Bitcoin Taproot security flaw (Cointelegraph.com News)
 - [macro] Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express (Cointelegraph.com News)
 - [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
-- [macro] Looking back at the career of American Pie singer Don McLean (BBC News)
