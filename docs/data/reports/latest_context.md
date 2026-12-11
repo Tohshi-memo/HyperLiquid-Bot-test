@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T15:52:26.178501+00:00`
-- Market context score: `42.29`
-- News risk score: `43.68`
-- Macro risk score: `33.42`
-- Risk-on score: `21.27`
-- Articles: `45`
+- Generated: `2026-12-11T16:07:37.439215+00:00`
+- Market context score: `41.99`
+- News risk score: `46.27`
+- Macro risk score: `35.37`
+- Risk-on score: `23.53`
+- Articles: `48`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T15:45:00+00:00`
+- Day/swing latest: `2026-12-11T16:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `20`, risk hits `6`, risk headline rate `0.3`, policy hits `4`
+- crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `4`
 - macro: articles `22`, risk hits `7`, risk headline rate `0.2273`, policy hits `0`
+- policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Kraken owner Payward offered to buy FalconX for around $2 billion last year (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [policy] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank (FRB: Press Release - All Releases)
+- [crypto] AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027? (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Children allowed to keep gold jewellery worth €28,000 found in German woods (BBC News)
 - [macro] God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie (BBC News)
@@ -35,6 +39,3 @@
 - [macro] Car bomb kills three senior Ukrainian military figures in centre of Kyiv (BBC News)
 - [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
 - [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
-- [macro] Oil price falls to lowest since August on US-Iran war peace hopes (BBC News)
-- [macro] Drivers charged up to 12p more per litre for petrol in 'blackspots' (BBC News)
-- [macro] NHS contract with Palantir to cost three times original estimate (BBC News)
