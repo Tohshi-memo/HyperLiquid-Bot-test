@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T13:52:26.460296+00:00`
+- Generated: `2026-12-11T14:07:30.489276+00:00`
 - Market context score: `39.59`
 - News risk score: `47.88`
 - Macro risk score: `34.03`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T13:45:00+00:00`
+- Day/swing latest: `2026-12-11T14:00:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Car bomb kills three senior Ukrainian military figures in centre of Kyiv (BBC News)
+- [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
+- [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
+- [macro] Oil price falls to lowest since August on US-Iran war peace hopes (BBC News)
 - [macro] Drivers charged up to 12p more per litre for petrol in 'blackspots' (BBC News)
 - [macro] NHS contract with Palantir to cost three times original estimate (BBC News)
-- [macro] Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds (Economy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Car bomb kills three senior Ukrainian military figures in centre of Kyiv (BBC News)
 - [commodity] U.S. House advances resolution to halt Iran war as government shutdown looms (Energy)
-- [macro] Oil price falls to lowest since August on US-Iran war peace hopes (BBC News)
 - [crypto] Robinhood event contracts increase 117% as crypto trading volume nearly halves (Cointelegraph.com News)
 - [crypto] Zcash testnet adds post-quantum addresses, freezes Sapling deposits (Cointelegraph.com News)
-- [macro] Punch, the internet-famous monkey, dies aged one at Japanese zoo (BBC News)
