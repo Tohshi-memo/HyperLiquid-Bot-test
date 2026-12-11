@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T21:37:38.160032+00:00`
+- Generated: `2026-12-11T21:52:25.638656+00:00`
 - Market context score: `44.5`
 - News risk score: `41.18`
 - Macro risk score: `41.88`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T21:30:00+00:00`
+- Day/swing latest: `2026-12-11T21:45:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [macro] Jensen Huang was unsure if he had security clearance. How is that possible? (BBC News)
 - [crypto] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (Cointelegraph.com News)
 - [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
@@ -38,4 +39,3 @@
 - [commodity] Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Cook, Continuous Improvement in Financial Stability Analysis (FRB: Speeches)
-- [macro] Eritreans flee to the mountains as military call-up intensifies (BBC News)
