@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T14:37:32.722002+00:00`
-- Market context score: `39.59`
-- News risk score: `47.88`
-- Macro risk score: `34.03`
-- Risk-on score: `19.04`
+- Generated: `2026-12-11T14:52:32.133991+00:00`
+- Market context score: `40.89`
+- News risk score: `45.98`
+- Macro risk score: `34.61`
+- Risk-on score: `20.54`
 - Articles: `43`
 - Polymarket markets: `392`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T14:30:00+00:00`
+- Day/swing latest: `2026-12-11T14:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `20`, risk hits `8`, risk headline rate `0.4`, policy hits `2`
+- crypto: articles `20`, risk hits `7`, risk headline rate `0.35`, policy hits `3`
 - macro: articles `20`, risk hits `7`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Reports of bitcoin's death have always been greatly exaggerated (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Car bomb kills three senior Ukrainian military figures in centre of Kyiv (BBC News)
 - [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
 - [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [commodity] U.S. House advances resolution to halt Iran war as government shutdown looms (Energy)
 - [crypto] Robinhood event contracts increase 117% as crypto trading volume nearly halves (Cointelegraph.com News)
-- [crypto] Zcash testnet adds post-quantum addresses, freezes Sapling deposits (Cointelegraph.com News)
