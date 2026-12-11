@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T11:37:36.092818+00:00`
-- Market context score: `36.83`
-- News risk score: `50.25`
-- Macro risk score: `34.76`
-- Risk-on score: `15.18`
-- Articles: `43`
+- Generated: `2026-12-11T11:52:27.650170+00:00`
+- Market context score: `37.73`
+- News risk score: `49.21`
+- Macro risk score: `33.19`
+- Risk-on score: `15.71`
+- Articles: `42`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T11:30:00+00:00`
+- Day/swing latest: `2026-12-11T11:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `18`, risk hits `8`, risk headline rate `0.4444`, policy hits `2`
-- macro: articles `22`, risk hits `8`, risk headline rate `0.2727`, policy hits `0`
+- macro: articles `21`, risk hits `7`, risk headline rate `0.2381`, policy hits `0`
 
 ## Headlines
 
+- [macro] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on (BBC News)
 - [macro] Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales (BBC News)
 - [macro] Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales (BBC News)
 - [crypto] THORChain proposal offers nodes a way to turn away illicit funds (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Live news: Oil slides 4% as bitcoin trades around $48,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] UK economy stalls in October but overall growth robust (BBC News)
 - [crypto] Blockchain.com among first crypto exchanges registered by Nigerian SEC (Cointelegraph.com News)
-- [macro] Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on (BBC News)
