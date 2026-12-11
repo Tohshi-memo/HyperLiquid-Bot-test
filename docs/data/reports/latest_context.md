@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T05:37:29.031458+00:00`
-- Market context score: `47.86`
-- News risk score: `41.11`
-- Macro risk score: `25.72`
-- Risk-on score: `28.58`
+- Generated: `2026-12-11T05:52:28.567390+00:00`
+- Market context score: `48.19`
+- News risk score: `40.5`
+- Macro risk score: `26.26`
+- Risk-on score: `28.99`
 - Articles: `41`
 - Polymarket markets: `392`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T05:30:00+00:00`
+- Day/swing latest: `2026-12-11T05:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `4`, risk headline rate `0.6667`, policy hits `0`
-- crypto: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `1`
+- commodity: articles `2`, risk hits `4`, risk headline rate `1.0`, policy hits `0`
+- crypto: articles `18`, risk hits `6`, risk headline rate `0.3333`, policy hits `1`
 - macro: articles `21`, risk hits `4`, risk headline rate `0.1429`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] KuCoin calls EU sanctions plan confusing, says it was never heard (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [commodity] Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [macro] Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu (BBC News)
 - [macro] Cyclone lashes Maldives after triggering floods in Sri Lanka (BBC News)
-- [crypto] Anthropic warns it may be unable to stop AI from deploying itself (Cointelegraph.com News)
