@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T16:22:30.819380+00:00`
+- Generated: `2026-12-11T16:37:31.532826+00:00`
 - Market context score: `41.64`
 - News risk score: `46.46`
 - Macro risk score: `36.26`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T16:15:00+00:00`
+- Day/swing latest: `2026-12-11T16:30:00+00:00`
 
 ## News Categories
 
@@ -34,7 +34,7 @@
 - [crypto] AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027? (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Children allowed to keep gold jewellery worth €28,000 found in German woods (BBC News)
-- [macro] God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie (BBC News)
+- [macro] God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie (BBC News)
 - [crypto] Reports of bitcoin's death have always been greatly exaggerated (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Car bomb kills three senior Ukrainian military figures in centre of Kyiv (BBC News)
 - [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
