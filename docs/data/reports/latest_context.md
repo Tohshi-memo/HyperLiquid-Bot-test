@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T17:37:25.049732+00:00`
-- Market context score: `43.47`
-- News risk score: `41.86`
+- Generated: `2026-12-11T17:52:35.330460+00:00`
+- Market context score: `41.94`
+- News risk score: `44.11`
 - Macro risk score: `39.27`
-- Risk-on score: `24.56`
+- Risk-on score: `23.06`
 - Articles: `44`
-- Polymarket markets: `391`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T17:30:00+00:00`
+- Day/swing latest: `2026-12-11T17:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `20`, risk hits `4`, risk headline rate `0.2`, policy hits `3`
+- crypto: articles `20`, risk hits `5`, risk headline rate `0.25`, policy hits `3`
 - macro: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
+- [crypto] Bitcoin eyes $45K as oil tumbles, tech stocks rebound (Cointelegraph.com News)
 - [crypto] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (Cointelegraph.com News)
 - [macro] Cyclone lashes Maldives after triggering floods in Sri Lanka (BBC News)
 - [macro] What to know about the new US ban on popular hemp products (BBC News)
@@ -37,5 +39,3 @@
 - [policy] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank (FRB: Press Release - All Releases)
 - [crypto] AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027? (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Children allowed to keep gold jewellery worth €28,000 found in German woods (BBC News)
-- [macro] God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie (BBC News)
