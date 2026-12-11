@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T18:37:30.750233+00:00`
-- Market context score: `42.48`
-- News risk score: `43.83`
-- Macro risk score: `38.98`
-- Risk-on score: `23.92`
-- Articles: `41`
+- Generated: `2026-12-11T18:52:39.158965+00:00`
+- Market context score: `43.31`
+- News risk score: `42.76`
+- Macro risk score: `41.15`
+- Risk-on score: `25.67`
+- Articles: `40`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -17,18 +17,19 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:169, fx:6, index:27, metal:21, unknown:1297`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `None`
-- Day/swing latest: `None`
+- Day/swing records: `12000`
+- Day/swing latest: `2026-12-11T18:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `3`
-- macro: articles `18`, risk hits `6`, risk headline rate `0.2778`, policy hits `0`
+- crypto: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
+- macro: articles `18`, risk hits `7`, risk headline rate `0.3333`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Deadly attacks on Ukraine kill at least 25 including senior military figures (BBC News)
 - [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [crypto] Bitcoin eyes $45K as oil tumbles, tech stocks rebound (Cointelegraph.com News)
 - [crypto] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Kraken owner Payward offered to buy FalconX for around $2 billion last year (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank (FRB: Press Release - All Releases)
 - [crypto] AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027? (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
