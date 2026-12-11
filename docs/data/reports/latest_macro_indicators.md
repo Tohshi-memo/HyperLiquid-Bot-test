@@ -2,7 +2,7 @@
 
 Public macro indicators for rates, employment, inflation, dollar, and risk context. These are inputs for analysis, not trade signals.
 
-- Generated: `2026-12-10T23:18:34.836309+00:00`
+- Generated: `2026-12-11T14:18:28.189689+00:00`
 - Indicators: `11`
 
 ## Providers
