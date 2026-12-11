@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T07:52:25.132948+00:00`
-- Market context score: `43.54`
-- News risk score: `43.8`
-- Macro risk score: `28.1`
-- Risk-on score: `22.15`
-- Articles: `44`
+- Generated: `2026-12-11T08:07:26.095942+00:00`
+- Market context score: `43.0`
+- News risk score: `44.5`
+- Macro risk score: `28.14`
+- Risk-on score: `21.53`
+- Articles: `43`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T07:45:00+00:00`
+- Day/swing latest: `2026-12-11T08:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `4`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `19`, risk hits `7`, risk headline rate `0.3684`, policy hits `2`
+- crypto: articles `18`, risk hits `7`, risk headline rate `0.3889`, policy hits `2`
 - macro: articles `23`, risk hits `5`, risk headline rate `0.1739`, policy hits `1`
 
 ## Headlines
 
-- [macro] UK economy stalls in October but overall growth robust, says ONS (BBC News)
+- [crypto] Bitcoin extends losses as AI financing fears hit Asian stocks (Cointelegraph.com News)
+- [macro] UK economy stalls in October but overall growth robust (BBC News)
+- [commodity] Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [commodity] U.S. House advances resolution to halt Iran war as government shutdown looms (Energy)
 - [crypto] Zcash’s quantum-resistant payment upgrade goes live on official testnet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [crypto] Goldman pulls the plug on its Bitcoin income ETF before it ever launches (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Cubans' mental health at breaking point as US blockade bites (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
