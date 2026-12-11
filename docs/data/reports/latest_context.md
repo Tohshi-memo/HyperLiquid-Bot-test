@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T17:07:31.775120+00:00`
-- Market context score: `39.48`
-- News risk score: `47.95`
-- Macro risk score: `39.72`
-- Risk-on score: `21.01`
-- Articles: `46`
+- Generated: `2026-12-11T17:22:32.821406+00:00`
+- Market context score: `42.0`
+- News risk score: `44.13`
+- Macro risk score: `39.78`
+- Risk-on score: `23.41`
+- Articles: `45`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T17:00:00+00:00`
+- Day/swing latest: `2026-12-11T17:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `4`
+- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `4`
 - macro: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (Cointelegraph.com News)
 - [macro] Cyclone lashes Maldives after triggering floods in Sri Lanka (BBC News)
 - [macro] What to know about the new US ban on popular hemp products (BBC News)
 - [macro] At scene of Kyiv car bomb attack that killed Ukrainian military chiefs (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Children allowed to keep gold jewellery worth €28,000 found in German woods (BBC News)
 - [macro] God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie (BBC News)
-- [crypto] Reports of bitcoin's death have always been greatly exaggerated (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
