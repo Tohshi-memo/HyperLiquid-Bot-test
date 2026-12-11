@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T10:52:27.713694+00:00`
-- Market context score: `33.55`
-- News risk score: `51.9`
-- Macro risk score: `32.94`
-- Risk-on score: `8.6`
+- Generated: `2026-12-11T11:07:30.237137+00:00`
+- Market context score: `37.18`
+- News risk score: `50.76`
+- Macro risk score: `33.16`
+- Risk-on score: `15.79`
 - Articles: `43`
 - Polymarket markets: `392`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T10:45:00+00:00`
+- Day/swing latest: `2026-12-11T11:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `18`, risk hits `9`, risk headline rate `0.5`, policy hits `2`
-- macro: articles `22`, risk hits `6`, risk headline rate `0.2273`, policy hits `1`
+- crypto: articles `19`, risk hits `9`, risk headline rate `0.4737`, policy hits `2`
+- macro: articles `21`, risk hits `6`, risk headline rate `0.2381`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [commodity] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery (Energy)
 - [crypto] Live news: Oil slides 4% as bitcoin trades around $48,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] Researcher tells BBC why he wanted to expose security flaws in immigration systems (BBC News)
 - [crypto] Washington state judge rules Coinbase staking is not a security (Cointelegraph.com News)
 - [macro] The woman erasing tattoos of her ex's name after saying he coerced her into them (BBC News)
-- [macro] Drivers charged up to 12p more per litre for petrol in 'blackspots' (BBC News)
