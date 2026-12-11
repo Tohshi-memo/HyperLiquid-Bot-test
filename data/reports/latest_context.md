@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T18:52:39.158965+00:00`
-- Market context score: `43.31`
-- News risk score: `42.76`
-- Macro risk score: `41.15`
-- Risk-on score: `25.67`
-- Articles: `40`
+- Generated: `2026-12-11T19:07:29.041538+00:00`
+- Market context score: `42.89`
+- News risk score: `43.38`
+- Macro risk score: `41.2`
+- Risk-on score: `25.28`
+- Articles: `39`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T18:45:00+00:00`
+- Day/swing latest: `2026-12-11T19:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
+- crypto: articles `17`, risk hits `4`, risk headline rate `0.2353`, policy hits `2`
 - macro: articles `18`, risk hits `7`, risk headline rate `0.3333`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Eritreans flee to the mountains as military call-up intensifies (BBC News)
 - [macro] Deadly attacks on Ukraine kill at least 25 including senior military figures (BBC News)
 - [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [crypto] Bitcoin eyes $45K as oil tumbles, tech stocks rebound (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [macro] At scene of Kyiv car bomb attack that killed Ukrainian military chiefs (BBC News)
 - [crypto] Kraken owner Payward offered to buy FalconX for around $2 billion last year (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank (FRB: Press Release - All Releases)
-- [crypto] AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027? (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
