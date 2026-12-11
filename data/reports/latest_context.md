@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T01:52:30.772224+00:00`
-- Market context score: `52.67`
-- News risk score: `39.99`
-- Macro risk score: `21.85`
-- Risk-on score: `36.84`
-- Articles: `45`
+- Generated: `2026-12-11T02:07:25.634027+00:00`
+- Market context score: `51.3`
+- News risk score: `41.87`
+- Macro risk score: `23.2`
+- Risk-on score: `35.89`
+- Articles: `47`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,24 +18,24 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T01:45:00+00:00`
+- Day/swing latest: `2026-12-11T02:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `23`, risk hits `10`, risk headline rate `0.3478`, policy hits `3`
-- macro: articles `20`, risk hits `2`, risk headline rate `0.1`, policy hits `1`
+- crypto: articles `22`, risk hits `10`, risk headline rate `0.3636`, policy hits `3`
+- macro: articles `23`, risk hits `3`, risk headline rate `0.1304`, policy hits `1`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 
 ## Headlines
 
 - [macro] Huang says Nvidia will overhaul chip sales model amid smuggling concerns (BBC News)
+- [macro] Watch: BBC inside court as Thomas Markle pleads not guilty (BBC News)
 - [crypto] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading (Cointelegraph.com News)
+- [macro] Gadi Eisenkot is Israel's new PM – how could it change the country? (BBC News)
 - [crypto] Ledger users warned of potential Bitcoin Taproot security flaw (Cointelegraph.com News)
 - [macro] Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote (BBC News)
 - [macro] Why packaging is becoming collectable (BBC News)
 - [macro] Should you always go to work socials? (BBC News)
 - [macro] Drivers charged up to 12p more per litre for petrol in 'blackspots' (BBC News)
-- [crypto] Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express (Cointelegraph.com News)
-- [macro] U.S. consumer prices dip in November, but annual rate still 3.7% (Economy)
+- [macro] 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef (BBC News)
