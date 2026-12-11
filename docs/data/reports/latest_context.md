@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T09:22:31.369827+00:00`
-- Market context score: `36.23`
-- News risk score: `48.98`
-- Macro risk score: `29.26`
-- Risk-on score: `10.7`
-- Articles: `44`
+- Generated: `2026-12-11T09:37:28.947346+00:00`
+- Market context score: `37.32`
+- News risk score: `47.26`
+- Macro risk score: `29.3`
+- Risk-on score: `11.69`
+- Articles: `43`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T09:15:00+00:00`
+- Day/swing latest: `2026-12-11T09:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `6`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `17`, risk hits `8`, risk headline rate `0.4706`, policy hits `2`
+- crypto: articles `16`, risk hits `7`, risk headline rate `0.4375`, policy hits `2`
 - macro: articles `24`, risk hits `5`, risk headline rate `0.1667`, policy hits `1`
 
 ## Headlines
 
-- [crypto] Washington state judge rules Coinbase staking is not a security (Cointelegraph.com News)
 - [commodity] IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery (Energy)
+- [crypto] Washington state judge rules Coinbase staking is not a security (Cointelegraph.com News)
 - [macro] UK economy stalls in October but overall growth robust (BBC News)
 - [macro] Watch: The woman erasing 250 tattoos from her body (BBC News)
 - [commodity] Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
