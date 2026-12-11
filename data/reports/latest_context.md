@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-11T19:52:29.287976+00:00`
+- Generated: `2026-12-11T20:07:33.101219+00:00`
 - Market context score: `44.31`
 - News risk score: `42.07`
 - Macro risk score: `38.79`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-11T19:45:00+00:00`
+- Day/swing latest: `2026-12-11T20:00:00+00:00`
 
 ## News Categories
 
@@ -29,13 +29,13 @@
 
 ## Headlines
 
+- [crypto] Ledger finds seven more apps affected by private key vulnerability (Cointelegraph.com News)
+- [commodity] Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Cook, Continuous Improvement in Financial Stability Analysis (FRB: Speeches)
 - [macro] Eritreans flee to the mountains as military call-up intensifies (BBC News)
 - [commodity] U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (Energy)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire' (BBC News)
-- [commodity] Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (Energy)
 - [crypto] Bitcoin eyes $45K as oil tumbles, tech stocks rebound (Cointelegraph.com News)
 - [crypto] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (Cointelegraph.com News)
 - [macro] Cyclone lashes Maldives after triggering floods in Sri Lanka (BBC News)
-- [macro] What to know about the new US ban on popular hemp products (BBC News)
