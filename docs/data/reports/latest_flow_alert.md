@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-11T02:15:33.834480+00:00`
+- Generated: `2026-12-11T02:20:28.175206+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `828146.030754` | liquidity: `692520.2536`
-- Will David Lisnard win the 2027 French presidential election? | 24h volume: `677581.510817` | liquidity: `629733.15071`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `609732.567842` | liquidity: `577424.8052`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `434227.778614` | liquidity: `354721.4866`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `387398.235128` | liquidity: `161813.74801`
-- Will Michelle Obama win the 2028 US Presidential Election? | 24h volume: `360522.798767` | liquidity: `784544.91078`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `343925.2446440001` | liquidity: `300584.17479`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `337121.627471` | liquidity: `297978.15105`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `828146.030754` | liquidity: `687691.841`
+- Will David Lisnard win the 2027 French presidential election? | 24h volume: `677581.510817` | liquidity: `624894.98171`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `609732.567842` | liquidity: `571846.3827`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `434227.778614` | liquidity: `354369.13084`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `387398.235128` | liquidity: `161216.10023`
+- Will Michelle Obama win the 2028 US Presidential Election? | 24h volume: `360522.798767` | liquidity: `784559.82078`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `343925.2446440001` | liquidity: `306712.24204`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `337121.627471` | liquidity: `295778.24182`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
