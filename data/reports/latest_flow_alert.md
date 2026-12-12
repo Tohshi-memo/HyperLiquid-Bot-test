@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T15:30:29.759251+00:00`
+- Generated: `2026-12-12T15:35:27.958331+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `482380.0` | liquidity: `465424.79616`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `268147.49070799997` | liquidity: `19026.98273`
-- Government shutdown by December 12? | 24h volume: `255641.49351299996` | liquidity: `65945.04807`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `233804.85143` | liquidity: `569066.6743`
-- Will the Iranian regime fall before 2027? | 24h volume: `231179.41007800004` | liquidity: `669199.15174`
-- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `226770.23263499996` | liquidity: `170397.04857`
-- Trump out as President before 2027? | 24h volume: `218421.63207900003` | liquidity: `430002.89209`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `216715.394453` | liquidity: `283036.4572`
+- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `482380.0` | liquidity: `464679.15016`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `268147.49070799997` | liquidity: `19710.60866`
+- Government shutdown by December 12? | 24h volume: `255641.49351299996` | liquidity: `61733.7954`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `233804.85143` | liquidity: `573742.8851`
+- Will the Iranian regime fall before 2027? | 24h volume: `231179.41007800004` | liquidity: `669248.24863`
+- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `226770.23263499996` | liquidity: `169174.99816`
+- Trump out as President before 2027? | 24h volume: `218421.63207900003` | liquidity: `430073.45815`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `216715.394453` | liquidity: `284735.65462`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
