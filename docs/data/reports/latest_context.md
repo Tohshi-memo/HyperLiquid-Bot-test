@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T05:52:28.159599+00:00`
+- Generated: `2026-12-12T06:07:27.454381+00:00`
 - Market context score: `36.12`
 - News risk score: `43.83`
 - Macro risk score: `48.39`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T05:45:00+00:00`
+- Day/swing latest: `2026-12-12T06:00:00+00:00`
 
 ## News Categories
 
@@ -29,12 +29,12 @@
 
 ## Headlines
 
+- [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
 - [macro] Senate passes funding bill to avert US government shutdown (BBC News)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
 - [crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
-- [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] US lawmaker moves to block CFTC’s prediction market framework (Cointelegraph.com News)
 - [macro] Jensen Huang was unsure if he had security clearance. How is that possible? (BBC News)
