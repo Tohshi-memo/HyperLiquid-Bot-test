@@ -2,7 +2,7 @@
 
 Read this first to save AI quota. It tells the analysis which compact files are enough, and when a full JSON file is justified.
 
-- Updated: `2026-12-12T00:52:29.487851+00:00`
+- Updated: `2026-12-12T01:07:26.610177+00:00`
 - Asset price active records: `672`
 - Day/swing records: `12000`
 - Macro indicators: `10`
@@ -14,15 +14,15 @@ Read this first to save AI quota. It tells the analysis which compact files are 
 ## First Read Files
 
 - `data/reports/latest_ai_context_index.md` (2374 bytes): Human-readable map.
-- `data/processed/ai_context_index.json` (61571 bytes): Machine-readable map.
-- `data/reports/latest_canary_signals.md` (2367 bytes): Current canary signals.
-- `data/reports/latest_ai_analysis_brief.md` (879 bytes): BTC/ETH/HYPE/SOL compact stats.
+- `data/processed/ai_context_index.json` (61577 bytes): Machine-readable map.
+- `data/reports/latest_canary_signals.md` (2372 bytes): Current canary signals.
+- `data/reports/latest_ai_analysis_brief.md` (878 bytes): BTC/ETH/HYPE/SOL compact stats.
 - `data/reports/latest_macro_indicators.md` (1844 bytes): Macro rates, employment, inflation, dollar, and risk overview.
-- `data/processed/ai_analysis_pack.json` (50593 bytes): Compact strategy stats.
-- `data/reports/latest_asset_universe.md` (5722 bytes): Asset-class overview.
-- `data/reports/latest_asset_features.md` (2267 bytes): Individual asset screen.
-- `data/reports/latest_hip4_outcome.md` (10506 bytes): HIP-4 outcome market overview.
-- `data/reports/latest_relationship_scan.md` (3578 bytes): Mechanical relationship candidates.
+- `data/processed/ai_analysis_pack.json` (50585 bytes): Compact strategy stats.
+- `data/reports/latest_asset_universe.md` (5730 bytes): Asset-class overview.
+- `data/reports/latest_asset_features.md` (2273 bytes): Individual asset screen.
+- `data/reports/latest_hip4_outcome.md` (10488 bytes): HIP-4 outcome market overview.
+- `data/reports/latest_relationship_scan.md` (3571 bytes): Mechanical relationship candidates.
 - `data/reports/latest_sector_reactions.md` (4593 bytes): Delayed sector reaction overview.
 
 ## Asset Classes
