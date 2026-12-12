@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T00:37:30.782273+00:00`
-- Market context score: `40.48`
-- News risk score: `43.97`
-- Macro risk score: `44.21`
-- Risk-on score: `21.57`
+- Generated: `2026-12-12T00:52:29.487851+00:00`
+- Market context score: `39.25`
+- News risk score: `45.42`
+- Macro risk score: `45.63`
+- Risk-on score: `20.6`
 - Articles: `34`
 - Polymarket markets: `391`
 
@@ -18,18 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T00:30:00+00:00`
+- Day/swing latest: `2026-12-12T00:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `5`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `2`
-- macro: articles `15`, risk hits `7`, risk headline rate `0.4`, policy hits `0`
+- crypto: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `2`
+- macro: articles `16`, risk hits `8`, risk headline rate `0.4375`, policy hits `0`
 - policy: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `2`
 
 ## Headlines
 
 - [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
+- [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
 - [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Jensen Huang was unsure if he had security clearance. How is that possible? (BBC News)
 - [crypto] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (Cointelegraph.com News)
 - [macro] Harry, Meghan and ex-PMs' passports appear to have been exposed in breach (BBC News)
-- [macro] Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (Economy)
