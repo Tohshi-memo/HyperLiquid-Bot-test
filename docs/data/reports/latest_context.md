@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T01:22:33.308008+00:00`
+- Generated: `2026-12-12T01:37:27.605518+00:00`
 - Market context score: `39.34`
 - News risk score: `45.66`
 - Macro risk score: `44.34`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T01:15:00+00:00`
+- Day/swing latest: `2026-12-12T01:30:00+00:00`
 
 ## News Categories
 
@@ -29,8 +29,8 @@
 
 ## Headlines
 
-- [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
+- [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
 - [crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
 - [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
