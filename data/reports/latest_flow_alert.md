@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T21:40:35.507928+00:00`
+- Generated: `2026-12-12T21:45:25.692112+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6537989.15`
-- Polymarket volume z-score: `-0.91`
+- Polymarket 24h volume: `6370158.27`
+- Polymarket volume z-score: `-0.93`
 
 ## Top Polymarket Markets
 
-- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `827960.87` | liquidity: `829166.18826`
-- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `492380.0` | liquidity: `436119.61066`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `292985.739574` | liquidity: `28593.12477`
-- Will Stephen Miller win the 2028 Republican presidential nomination? | 24h volume: `224913.91999999998` | liquidity: `942077.06985`
-- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `222796.71947499996` | liquidity: `348696.51139`
-- Will Sébastien Lecornu win the 2027 French presidential election? | 24h volume: `215103.257668` | liquidity: `381052.63605`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `207563.68719799997` | liquidity: `548864.8261`
-- Will Elissa Slotkin win the 2028 Democratic presidential nomination? | 24h volume: `204598.43875` | liquidity: `475691.11851`
+- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `827960.87` | liquidity: `831865.95356`
+- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `492380.0` | liquidity: `436082.57566`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `279467.668992` | liquidity: `22579.67668`
+- Will Stephen Miller win the 2028 Republican presidential nomination? | 24h volume: `224913.91999999998` | liquidity: `942016.34125`
+- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `222796.71947499996` | liquidity: `348678.13139`
+- Will Sébastien Lecornu win the 2027 French presidential election? | 24h volume: `215081.087668` | liquidity: `384534.05185`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `205002.99104399997` | liquidity: `433118.6187`
+- Will Elissa Slotkin win the 2028 Democratic presidential nomination? | 24h volume: `204598.43875` | liquidity: `479120.74351`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
