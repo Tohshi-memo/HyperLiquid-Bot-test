@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T06:07:27.454381+00:00`
-- Market context score: `36.12`
-- News risk score: `43.83`
-- Macro risk score: `48.39`
-- Risk-on score: `13.33`
-- Articles: `18`
+- Generated: `2026-12-12T06:22:41.785110+00:00`
+- Market context score: `37.52`
+- News risk score: `42.44`
+- Macro risk score: `45.62`
+- Risk-on score: `14.23`
+- Articles: `19`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T06:00:00+00:00`
+- Day/swing latest: `2026-12-12T06:15:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `3`, risk hits `3`, risk headline rate `0.6667`, policy hits `0`
 - crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `1`
 - macro: articles `9`, risk hits `5`, risk headline rate `0.5556`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
@@ -30,6 +30,7 @@
 ## Headlines
 
 - [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
+- [commodity] Europe is betting on homegrown energy startups to power its AI ambitions (Energy)
 - [macro] Senate passes funding bill to avert US government shutdown (BBC News)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] US lawmaker moves to block CFTC’s prediction market framework (Cointelegraph.com News)
 - [macro] Jensen Huang was unsure if he had security clearance. How is that possible? (BBC News)
-- [crypto] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (Cointelegraph.com News)
