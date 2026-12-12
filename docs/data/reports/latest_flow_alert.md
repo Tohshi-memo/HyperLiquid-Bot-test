@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T00:55:25.161770+00:00`
+- Generated: `2026-12-12T01:00:25.936479+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `8634905.35`
+- Polymarket 24h volume: `8597025.26`
 - Polymarket volume z-score: `-0.9`
 
 ## Top Polymarket Markets
 
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `436848.70791800006` | liquidity: `147783.39009`
-- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `402287.661` | liquidity: `1014357.63845`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `358682.572631` | liquidity: `478998.1687`
-- Will the US confirm that aliens exist before 2027? | 24h volume: `292787.78097` | liquidity: `1499872.22849`
-- Will the Iranian regime fall before 2027? | 24h volume: `292778.436008` | liquidity: `704504.77521`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `240208.21844900004` | liquidity: `330018.24054`
-- Government shutdown by December 12? | 24h volume: `234800.89484100003` | liquidity: `73617.75597`
-- Will Bitcoin reach $250,000 by December 31, 2026? | 24h volume: `226820.30805999998` | liquidity: `167401.59262`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `445611.89439299994` | liquidity: `145622.28897`
+- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `402287.661` | liquidity: `1014652.70945`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `358671.472631` | liquidity: `500612.165`
+- Will the US confirm that aliens exist before 2027? | 24h volume: `292787.78097` | liquidity: `1499899.22849`
+- Will the Iranian regime fall before 2027? | 24h volume: `292785.4360079999` | liquidity: `707026.70636`
+- Government shutdown by December 12? | 24h volume: `234990.705898` | liquidity: `68754.4044`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `226123.58708799997` | liquidity: `302721.24293`
+- Will Bitcoin reach $250,000 by December 31, 2026? | 24h volume: `225788.64639599997` | liquidity: `162082.81172`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
