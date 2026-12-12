@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T13:37:35.329695+00:00`
-- Market context score: `65.56`
-- News risk score: `21.0`
-- Macro risk score: `18.0`
-- Risk-on score: `48.0`
-- Articles: `14`
+- Generated: `2026-12-12T13:52:25.294563+00:00`
+- Market context score: `58.78`
+- News risk score: `31.0`
+- Macro risk score: `19.67`
+- Risk-on score: `42.0`
+- Articles: `15`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T13:30:00+00:00`
+- Day/swing latest: `2026-12-12T13:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `1`
 - macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Gaza doctors save baby delivered from mother killed in Israeli air strike (BBC News)
 - [macro] Ex-Catalan separatist leader returns to Spain from self-imposed exile (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
 - [crypto] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report (Cointelegraph.com News)
 - [macro] Gotye sues Doechii over sample from Somebody That I Used To Know (BBC News)
-- [crypto] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says (Cointelegraph.com News)
