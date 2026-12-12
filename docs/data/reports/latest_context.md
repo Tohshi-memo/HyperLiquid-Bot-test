@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T15:07:34.085336+00:00`
-- Market context score: `56.31`
-- News risk score: `33.39`
-- Macro risk score: `24.47`
-- Risk-on score: `40.36`
-- Articles: `16`
+- Generated: `2026-12-12T15:22:24.740788+00:00`
+- Market context score: `56.79`
+- News risk score: `32.72`
+- Macro risk score: `25.85`
+- Risk-on score: `41.36`
+- Articles: `17`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T15:00:00+00:00`
+- Day/swing latest: `2026-12-12T15:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `1`
+- crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `2`
 - macro: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [crypto] A 'Darwinian market' is coming, and Fed is the reason (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [macro] Ex-Catalan president renews independence call after returning to Spain from exile (BBC News)
 - [crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] 'It's a catastrophe': Moment blast rips through Serbia explosives factory (BBC News)
 - [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
 - [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
-- [crypto] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report (Cointelegraph.com News)
