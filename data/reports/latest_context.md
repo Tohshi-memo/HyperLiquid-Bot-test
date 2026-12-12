@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T13:52:25.294563+00:00`
+- Generated: `2026-12-12T14:07:27.759923+00:00`
 - Market context score: `58.78`
 - News risk score: `31.0`
 - Macro risk score: `19.67`
 - Risk-on score: `42.0`
 - Articles: `15`
-- Polymarket markets: `390`
+- Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T13:45:00+00:00`
+- Day/swing latest: `2026-12-12T14:00:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Ex-Catalan president renews independence call after returning to Spain from exile (BBC News)
 - [crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Gaza doctors save baby delivered from mother killed in Israeli air strike (BBC News)
-- [macro] Ex-Catalan separatist leader returns to Spain from self-imposed exile (BBC News)
 - [crypto] Coinbase chief Armstrong says crypto will become preferred currency of AI (Cointelegraph.com News)
 - [macro] 'It's a catastrophe': Moment blast rips through Serbia explosives factory (BBC News)
 - [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
