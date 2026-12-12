@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T18:40:28.338931+00:00`
+- Generated: `2026-12-12T18:45:27.924784+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `492380.0` | liquidity: `435344.46066`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `326569.0304389999` | liquidity: `27199.49408`
-- Government shutdown by December 12? | 24h volume: `250073.286957` | liquidity: `63980.18417`
-- Iran full airspace closure by December 31? | 24h volume: `226465.81809800002` | liquidity: `31731.3152`
-- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `224578.54233199998` | liquidity: `328676.1949`
-- Will Sébastien Lecornu win the 2027 French presidential election? | 24h volume: `214320.59666799998` | liquidity: `380904.91374`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `212840.854168` | liquidity: `278093.20962`
-- Will Elissa Slotkin win the 2028 Democratic presidential nomination? | 24h volume: `203538.43875` | liquidity: `423528.50596`
+- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `492380.0` | liquidity: `435259.77166`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `326569.0304389999` | liquidity: `25376.48301`
+- Government shutdown by December 12? | 24h volume: `250073.286957` | liquidity: `63756.58688`
+- Iran full airspace closure by December 31? | 24h volume: `226465.81809800002` | liquidity: `29576.8234`
+- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `224578.54233199998` | liquidity: `328774.3949`
+- Will Sébastien Lecornu win the 2027 French presidential election? | 24h volume: `214320.59666799998` | liquidity: `380215.17784`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `212840.854168` | liquidity: `258224.80698`
+- Will Elissa Slotkin win the 2028 Democratic presidential nomination? | 24h volume: `203538.43875` | liquidity: `425250.30196`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
