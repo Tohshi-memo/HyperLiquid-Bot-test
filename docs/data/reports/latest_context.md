@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T16:52:26.124439+00:00`
-- Market context score: `59.57`
-- News risk score: `29.99`
-- Macro risk score: `20.4`
-- Risk-on score: `43.18`
-- Articles: `17`
+- Generated: `2026-12-12T17:07:26.865024+00:00`
+- Market context score: `60.36`
+- News risk score: `28.82`
+- Macro risk score: `20.23`
+- Risk-on score: `43.9`
+- Articles: `18`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T16:45:00+00:00`
+- Day/swing latest: `2026-12-12T17:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `2`
+- crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `2`
 - macro: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Serbia explosion survivors describe waking to screams and blasts rocking homes (BBC News)
 - [macro] Belgium's prime minister resigns after failed budget negotiations (BBC News)
 - [crypto] A 'Darwinian market' is coming, and Fed is the reason (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Gaza doctors save baby delivered from mother killed in Israeli air strike (BBC News)
 - [crypto] Coinbase chief Armstrong says crypto will become preferred currency of AI (Cointelegraph.com News)
-- [macro] 'It's a catastrophe': Moment blast rips through Serbia explosives factory (BBC News)
