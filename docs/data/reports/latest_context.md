@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T08:07:27.045795+00:00`
-- Market context score: `39.86`
-- News risk score: `40.65`
-- Macro risk score: `39.03`
-- Risk-on score: `15.43`
+- Generated: `2026-12-12T08:22:25.260505+00:00`
+- Market context score: `37.68`
+- News risk score: `42.79`
+- Macro risk score: `43.32`
+- Risk-on score: `14.0`
 - Articles: `19`
 - Polymarket markets: `391`
 
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T08:00:00+00:00`
+- Day/swing latest: `2026-12-12T08:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `1`
-- macro: articles `12`, risk hits `5`, risk headline rate `0.4167`, policy hits `0`
+- macro: articles `12`, risk hits `6`, risk headline rate `0.5`, policy hits `0`
 
 ## Headlines
 
@@ -35,6 +35,6 @@
 - [macro] Senate passes funding bill to avert US government shutdown (BBC News)
 - [macro] Can Nigeria's 'Obidient' movement turn their online energy into political power again? (BBC News)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
-- [macro] This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished (BBC News)
+- [macro] A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished (BBC News)
 - [crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] How Canada's Carney and India's Modi are mending ruptured ties (BBC News)
