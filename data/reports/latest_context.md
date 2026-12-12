@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T06:22:41.785110+00:00`
+- Generated: `2026-12-12T06:37:29.622627+00:00`
 - Market context score: `37.52`
 - News risk score: `42.44`
 - Macro risk score: `45.62`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T06:15:00+00:00`
+- Day/swing latest: `2026-12-12T06:30:00+00:00`
 
 ## News Categories
 
@@ -33,7 +33,7 @@
 - [commodity] Europe is betting on homegrown energy startups to power its AI ambitions (Energy)
 - [macro] Senate passes funding bill to avert US government shutdown (BBC News)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
-- [macro] Ryanair reports data breach, affecting half a million passengers (BBC News)
+- [macro] Ryanair reports data breach affecting up to 500,000 passengers (BBC News)
 - [crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
