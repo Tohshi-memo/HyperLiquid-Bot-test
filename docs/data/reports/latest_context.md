@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T11:07:35.414169+00:00`
-- Market context score: `51.27`
-- News risk score: `26.18`
-- Macro risk score: `28.36`
-- Risk-on score: `24.55`
-- Articles: `14`
-- Polymarket markets: `391`
+- Generated: `2026-12-12T11:22:28.033952+00:00`
+- Market context score: `50.44`
+- News risk score: `27.0`
+- Macro risk score: `30.0`
+- Risk-on score: `24.0`
+- Articles: `13`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,20 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T11:00:00+00:00`
+- Day/swing latest: `2026-12-12T11:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
+- macro: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
+- [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
 - [crypto] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report (Cointelegraph.com News)
 - [macro] Gotye sues Doechii over sample from Somebody That I Used To Know (BBC News)
-- [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
-- [macro] Ryanair and Jet2 hit by data breach on 575,000 passengers (BBC News)
 - [crypto] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says (Cointelegraph.com News)
 - [macro] Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (BBC News)
 - [commodity] Europe is betting on homegrown energy startups to power its AI ambitions (Energy)
