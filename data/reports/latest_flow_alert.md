@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T12:35:24.691733+00:00`
+- Generated: `2026-12-12T12:40:26.864600+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `7992278.45`
+- Polymarket 24h volume: `7948297.09`
 - Polymarket volume z-score: `-0.87`
 
 ## Top Polymarket Markets
 
-- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `482380.0` | liquidity: `492627.51467`
-- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `404329.444` | liquidity: `1016860.31201`
-- Will the Iranian regime fall before 2027? | 24h volume: `274951.45142799994` | liquidity: `530071.65306`
-- Government shutdown by December 12? | 24h volume: `264123.619762` | liquidity: `66846.45441`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `255684.291613` | liquidity: `593134.465`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `239715.34693300002` | liquidity: `18681.7081`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `217666.73269499998` | liquidity: `288776.1126`
-- Trump out as President before 2027? | 24h volume: `214807.31979300003` | liquidity: `423950.93452`
+- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `482380.0` | liquidity: `493178.22867`
+- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `404329.444` | liquidity: `1016796.48701`
+- Will the Iranian regime fall before 2027? | 24h volume: `275667.741328` | liquidity: `530171.64714`
+- Government shutdown by December 12? | 24h volume: `268719.447646` | liquidity: `67097.59297`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `259836.91161300003` | liquidity: `594536.1695`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `241000.86582200005` | liquidity: `20077.22126`
+- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `221392.72029499998` | liquidity: `68285.46971`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `217566.732695` | liquidity: `289262.75028`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
