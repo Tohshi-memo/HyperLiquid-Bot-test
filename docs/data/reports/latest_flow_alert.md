@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T15:35:27.958331+00:00`
+- Generated: `2026-12-12T15:40:28.321457+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6667536.09`
-- Polymarket volume z-score: `-0.97`
+- Polymarket 24h volume: `6426833.9`
+- Polymarket volume z-score: `-0.99`
 
 ## Top Polymarket Markets
 
-- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `482380.0` | liquidity: `464679.15016`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `268147.49070799997` | liquidity: `19710.60866`
-- Government shutdown by December 12? | 24h volume: `255641.49351299996` | liquidity: `61733.7954`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `233804.85143` | liquidity: `573742.8851`
-- Will the Iranian regime fall before 2027? | 24h volume: `231179.41007800004` | liquidity: `669248.24863`
-- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `226770.23263499996` | liquidity: `169174.99816`
-- Trump out as President before 2027? | 24h volume: `218421.63207900003` | liquidity: `430073.45815`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `216715.394453` | liquidity: `284735.65462`
+- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `482380.0` | liquidity: `464815.42816`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `270556.90547799994` | liquidity: `18884.03031`
+- Government shutdown by December 12? | 24h volume: `255286.50217399994` | liquidity: `72904.04692`
+- Will the Iranian regime fall before 2027? | 24h volume: `230852.470078` | liquidity: `670473.09763`
+- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `226329.33263499994` | liquidity: `171958.23153`
+- Trump out as President before 2027? | 24h volume: `219007.22207900003` | liquidity: `428632.02908`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `216776.064453` | liquidity: `285762.88222`
+- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `204349.10932999998` | liquidity: `364870.65601`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
