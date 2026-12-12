@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T17:07:26.865024+00:00`
-- Market context score: `60.36`
-- News risk score: `28.82`
-- Macro risk score: `20.23`
-- Risk-on score: `43.9`
-- Articles: `18`
+- Generated: `2026-12-12T17:22:29.270926+00:00`
+- Market context score: `48.14`
+- News risk score: `33.56`
+- Macro risk score: `20.09`
+- Risk-on score: `20.68`
+- Articles: `19`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T17:00:00+00:00`
+- Day/swing latest: `2026-12-12T17:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `2`
+- crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `2`
 - macro: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `0`
 
 ## Headlines
 
+- [crypto] DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Belgium's prime minister resigns after failed budget negotiations (BBC News)
 - [crypto] Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Serbia explosion survivors describe waking to screams and blasts rocking homes (BBC News)
-- [macro] Belgium's prime minister resigns after failed budget negotiations (BBC News)
 - [crypto] A 'Darwinian market' is coming, and Fed is the reason (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [macro] Ex-Catalan president renews independence call after returning to Spain from exile (BBC News)
 - [crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Gaza doctors save baby delivered from mother killed in Israeli air strike (BBC News)
-- [crypto] Coinbase chief Armstrong says crypto will become preferred currency of AI (Cointelegraph.com News)
