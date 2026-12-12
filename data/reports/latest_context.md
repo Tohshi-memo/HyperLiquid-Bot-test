@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T23:22:24.428558+00:00`
-- Market context score: `44.0`
-- News risk score: `37.68`
-- Macro risk score: `28.27`
-- Risk-on score: `18.06`
-- Articles: `17`
+- Generated: `2026-12-12T23:37:23.994965+00:00`
+- Market context score: `44.74`
+- News risk score: `36.92`
+- Macro risk score: `26.78`
+- Risk-on score: `18.5`
+- Articles: `18`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T23:15:00+00:00`
+- Day/swing latest: `2026-12-12T23:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `2`
-- macro: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
+- macro: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [macro] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US (BBC News)
+- [macro] 500 applications and no luck: A top student's battle to find a job in China (BBC News)
 - [macro] Blast at Serbia explosives factory kills 11 and injures more than 1,700 (BBC News)
 - [macro] Serbia explosion survivors describe waking to screams and blasts rocking homes (BBC News)
 - [macro] Belgium's prime minister resigns after failed budget negotiations (BBC News)
@@ -35,5 +37,3 @@
 - [macro] 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast (BBC News)
 - [crypto] A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] A 'Darwinian market' is coming, and Fed is the reason (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
