@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T18:22:34.309492+00:00`
-- Market context score: `49.04`
-- News risk score: `32.23`
-- Macro risk score: `19.95`
-- Risk-on score: `21.52`
-- Articles: `20`
+- Generated: `2026-12-12T18:37:29.892105+00:00`
+- Market context score: `46.77`
+- News risk score: `34.43`
+- Macro risk score: `24.38`
+- Risk-on score: `20.0`
+- Articles: `21`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T18:15:00+00:00`
+- Day/swing latest: `2026-12-12T18:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `2`
-- macro: articles `11`, risk hits `1`, risk headline rate `0.0909`, policy hits `0`
+- macro: articles `12`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [macro] Senate passes funding bill to avert US government shutdown (BBC News)
 - [macro] Serbia explosion survivors describe waking to screams and blasts rocking homes (BBC News)
 - [macro] 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast (BBC News)
 - [crypto] A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [crypto] A 'Darwinian market' is coming, and Fed is the reason (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [macro] Ex-Catalan president renews independence call after returning to Spain from exile (BBC News)
-- [crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
