@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-12T01:10:28.931800+00:00`
+- Generated: `2026-12-12T01:15:30.523944+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `421597.359394` | liquidity: `144537.92897`
-- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `402287.661` | liquidity: `1015297.12445`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `306885.634586` | liquidity: `514333.812`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `421597.359394` | liquidity: `156626.62164`
+- Will Vivek Ramaswamy win the 2028 US Presidential Election? | 24h volume: `402287.661` | liquidity: `1015323.42845`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `306885.634586` | liquidity: `519706.4998`
 - Will the Iranian regime fall before 2027? | 24h volume: `292894.395906` | liquidity: `706876.92176`
 - Will the US confirm that aliens exist before 2027? | 24h volume: `292787.78096999996` | liquidity: `1499882.29634`
-- Government shutdown by December 12? | 24h volume: `236027.00761` | liquidity: `70253.74711`
-- Will Bitcoin reach $250,000 by December 31, 2026? | 24h volume: `220790.578319` | liquidity: `162082.81074`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `200216.17721400005` | liquidity: `561601.248`
+- Government shutdown by December 12? | 24h volume: `236027.00761` | liquidity: `71086.02374`
+- Will Bitcoin reach $250,000 by December 31, 2026? | 24h volume: `220790.578319` | liquidity: `162270.19874`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `200216.17721400005` | liquidity: `547075.9194`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
