@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-12T16:37:28.321787+00:00`
+- Generated: `2026-12-12T16:52:26.124439+00:00`
 - Market context score: `59.57`
 - News risk score: `29.99`
 - Macro risk score: `20.4`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-12T16:30:00+00:00`
+- Day/swing latest: `2026-12-12T16:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
+- [macro] Serbia explosion survivors describe waking to screams and blasts rocking homes (BBC News)
 - [macro] Belgium's prime minister resigns after failed budget negotiations (BBC News)
-- [macro] Serbia explosion survivor describes waking to screams as blasts rocked homes (BBC News)
 - [crypto] A 'Darwinian market' is coming, and Fed is the reason (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] One person killed in 'targeted attack on Muslim community' at Milwaukee mosque (BBC News)
 - [macro] Ex-Catalan president renews independence call after returning to Spain from exile (BBC News)
