@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-13T15:50:28.361901+00:00`
+- Generated: `2026-12-13T15:55:25.526502+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6157805.17`
-- Polymarket volume z-score: `-0.79`
+- Polymarket 24h volume: `5912036.91`
+- Polymarket volume z-score: `-0.82`
 
 ## Top Polymarket Markets
 
-- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `828960.87` | liquidity: `855273.96713`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `355422.723247` | liquidity: `26849.16817`
-- Will the Iranian regime fall before 2027? | 24h volume: `335129.70697600004` | liquidity: `523486.1622`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `304858.26583099994` | liquidity: `158476.53703`
-- Will the Iranian regime fall by June 30, 2027? | 24h volume: `279105.327074` | liquidity: `205802.8668`
-- Will Tom Cotton win the 2028 US Presidential Election? | 24h volume: `248280.01` | liquidity: `701170.55766`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `236740.210165` | liquidity: `791126.4844`
-- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `228374.25153700003` | liquidity: `211629.40126`
+- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `828960.87` | liquidity: `855337.89657`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `357509.906165` | liquidity: `29616.56846`
+- Will the Iranian regime fall before 2027? | 24h volume: `333630.74697599997` | liquidity: `523491.1172`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `304858.26583099994` | liquidity: `158456.49323`
+- Will the Iranian regime fall by June 30, 2027? | 24h volume: `279105.327074` | liquidity: `207047.8938`
+- Will Tom Cotton win the 2028 US Presidential Election? | 24h volume: `248280.01` | liquidity: `699071.52366`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `237247.810165` | liquidity: `792496.0107`
+- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `223333.75209700002` | liquidity: `211535.41526`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
