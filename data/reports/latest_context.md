@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T05:37:22.372733+00:00`
+- Generated: `2026-12-13T05:52:32.611755+00:00`
 - Market context score: `64.8`
 - News risk score: `21.75`
 - Macro risk score: `19.5`
 - Risk-on score: `47.5`
-- Articles: `10`
+- Articles: `9`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T05:30:00+00:00`
+- Day/swing latest: `2026-12-13T05:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
@@ -36,4 +36,3 @@
 - [crypto] Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Senate passes funding bill to avert US government shutdown (BBC News)
 - [macro] 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast (BBC News)
-- [crypto] A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
