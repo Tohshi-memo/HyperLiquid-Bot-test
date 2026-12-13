@@ -2,7 +2,7 @@
 
 Read this first to save AI quota. It tells the analysis which compact files are enough, and when a full JSON file is justified.
 
-- Updated: `2026-12-13T05:22:37.440004+00:00`
+- Updated: `2026-12-13T05:37:22.372733+00:00`
 - Asset price active records: `672`
 - Day/swing records: `12000`
 - Macro indicators: `11`
@@ -14,14 +14,14 @@ Read this first to save AI quota. It tells the analysis which compact files are 
 ## First Read Files
 
 - `data/reports/latest_ai_context_index.md` (2374 bytes): Human-readable map.
-- `data/processed/ai_context_index.json` (62123 bytes): Machine-readable map.
-- `data/reports/latest_canary_signals.md` (2376 bytes): Current canary signals.
-- `data/reports/latest_ai_analysis_brief.md` (878 bytes): BTC/ETH/HYPE/SOL compact stats.
+- `data/processed/ai_context_index.json` (62131 bytes): Machine-readable map.
+- `data/reports/latest_canary_signals.md` (2373 bytes): Current canary signals.
+- `data/reports/latest_ai_analysis_brief.md` (876 bytes): BTC/ETH/HYPE/SOL compact stats.
 - `data/reports/latest_macro_indicators.md` (1927 bytes): Macro rates, employment, inflation, dollar, and risk overview.
-- `data/processed/ai_analysis_pack.json` (50527 bytes): Compact strategy stats.
-- `data/reports/latest_asset_universe.md` (5654 bytes): Asset-class overview.
-- `data/reports/latest_asset_features.md` (2278 bytes): Individual asset screen.
-- `data/reports/latest_hip4_outcome.md` (10551 bytes): HIP-4 outcome market overview.
+- `data/processed/ai_analysis_pack.json` (50531 bytes): Compact strategy stats.
+- `data/reports/latest_asset_universe.md` (5649 bytes): Asset-class overview.
+- `data/reports/latest_asset_features.md` (2275 bytes): Individual asset screen.
+- `data/reports/latest_hip4_outcome.md` (10543 bytes): HIP-4 outcome market overview.
 - `data/reports/latest_relationship_scan.md` (3608 bytes): Mechanical relationship candidates.
 - `data/reports/latest_sector_reactions.md` (4593 bytes): Delayed sector reaction overview.
 
