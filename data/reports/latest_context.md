@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T21:07:24.380978+00:00`
+- Generated: `2026-12-13T21:22:27.301625+00:00`
 - Market context score: `39.95`
 - News risk score: `44.79`
 - Macro risk score: `20.57`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T21:00:00+00:00`
+- Day/swing latest: `2026-12-13T21:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [commodity] U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz (Energy)
 - [macro] Serbia explosion death toll rises to 14 as thousands still displaced (BBC News)
 - [macro] What we know about the deadly Serbia factory blast (BBC News)
 - [crypto] Kalshi asks SCOTUS not to step in yet: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] TV actor Lee Majors dies aged 87 (BBC News)
 - [crypto] Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Ethereum's 25-day staking wait has flipped from getting in to getting out (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
