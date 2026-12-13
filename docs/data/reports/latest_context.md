@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T11:07:24.435353+00:00`
-- Market context score: `23.62`
-- News risk score: `70.5`
-- Macro risk score: `27.0`
+- Generated: `2026-12-13T11:22:25.760173+00:00`
+- Market context score: `22.37`
+- News risk score: `72.23`
+- Macro risk score: `30.46`
 - Risk-on score: `0`
-- Articles: `14`
+- Articles: `15`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T11:00:00+00:00`
+- Day/swing latest: `2026-12-13T11:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `11`, risk hits `3`, risk headline rate `0.1818`, policy hits `0`
+- macro: articles `12`, risk hits `4`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
@@ -35,6 +35,6 @@
 - [macro] Palace warning over Andrew bankers' North Korea links (BBC News)
 - [commodity] BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall (Energy)
 - [macro] 'My world fell apart' - Cuban migrant deported by US to Central African Republic (BBC News)
+- [macro] Canada and India will cut or eliminate most bilateral tariffs, Carney says (BBC News)
 - [macro] Escaped tiger recaptured alive in India after a week on loose (BBC News)
 - [macro] How to keep your parcels safe from thieves ahead of Christmas (BBC News)
-- [macro] 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 (BBC News)
