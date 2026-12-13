@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-13T18:10:32.138179+00:00`
+- Generated: `2026-12-13T18:15:27.879715+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
