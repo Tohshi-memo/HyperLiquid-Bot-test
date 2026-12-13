@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T14:07:32.106143+00:00`
-- Market context score: `18.22`
-- News risk score: `78.0`
-- Macro risk score: `42.0`
+- Generated: `2026-12-13T14:22:40.860667+00:00`
+- Market context score: `17.02`
+- News risk score: `79.67`
+- Macro risk score: `45.33`
 - Risk-on score: `0`
-- Articles: `11`
+- Articles: `12`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T14:00:00+00:00`
+- Day/swing latest: `2026-12-13T14:15:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `0`
 - macro: articles `7`, risk hits `4`, risk headline rate `0.4286`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz (Energy)
 - [crypto] Sports betting reportedly linked to increases in US bankruptcy, suicide (Cointelegraph.com News)
 - [macro] Republicans win last two House seats of midterms following Louisiana runoffs (BBC News)
 - [macro] Smoke rises from site of Serbia blast as cause remains unclear (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Palace warning over Andrew bankers' North Korea links (BBC News)
 - [commodity] BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall (Energy)
 - [macro] 'My world fell apart' - Cuban migrant deported by US to Central African Republic (BBC News)
-- [macro] Canada and India will cut or eliminate most bilateral tariffs, Carney says (BBC News)
