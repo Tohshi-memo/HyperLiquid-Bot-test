@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T16:37:28.330595+00:00`
+- Generated: `2026-12-13T16:52:26.369062+00:00`
 - Market context score: `31.21`
 - News risk score: `53.36`
 - Macro risk score: `37.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T16:30:00+00:00`
+- Day/swing latest: `2026-12-13T16:45:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Television actor Lee Majors dies aged 87 (BBC News)
+- [macro] TV actor Lee Majors dies aged 87 (BBC News)
 - [crypto] Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Ethereum's 25-day staking wait has flipped from getting in to getting out (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
