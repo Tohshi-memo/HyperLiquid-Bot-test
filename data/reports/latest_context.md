@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T02:07:29.134430+00:00`
+- Generated: `2026-12-13T02:19:36.800997+00:00`
 - Market context score: `45.99`
 - News risk score: `34.74`
 - Macro risk score: `27.12`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T02:00:00+00:00`
+- Day/swing latest: `2026-12-13T02:15:00+00:00`
 
 ## News Categories
 
@@ -27,10 +27,10 @@
 
 ## Headlines
 
+- [macro] Blast at Serbia explosives factory kills 11 and injures more than 1,700 (BBC News)
 - [macro] It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 (BBC News)
 - [macro] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US (BBC News)
 - [macro] 500 applications and no luck: A top student's battle to find a job in China (BBC News)
-- [macro] Blast at Serbia explosives factory kills 11 and injures more than 1,700 (BBC News)
 - [macro] Serbia explosion survivors describe waking to screams and blasts rocking homes (BBC News)
 - [macro] Belgium's prime minister resigns after failed budget negotiations (BBC News)
 - [crypto] Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
