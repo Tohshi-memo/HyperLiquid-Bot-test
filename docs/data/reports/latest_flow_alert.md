@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-13T16:55:34.994722+00:00`
+- Generated: `2026-12-13T17:00:35.847505+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `828960.87` | liquidity: `868991.60105`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `343025.833628` | liquidity: `37046.23457`
-- Will the Iranian regime fall before 2027? | 24h volume: `333223.04697599995` | liquidity: `523472.1388`
-- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `322651.136101` | liquidity: `140799.94495`
-- Will the Iranian regime fall by June 30, 2027? | 24h volume: `279105.327074` | liquidity: `204970.6827`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `272706.061545` | liquidity: `168521.2881`
-- Will Tom Cotton win the 2028 US Presidential Election? | 24h volume: `248280.01` | liquidity: `711953.65566`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `201378.290479` | liquidity: `706068.8464`
+- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `828960.87` | liquidity: `863916.35305`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `343025.833628` | liquidity: `36713.79893`
+- Will the Iranian regime fall before 2027? | 24h volume: `333223.04697599995` | liquidity: `523498.1362`
+- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `322651.136101` | liquidity: `145899.13302`
+- Will the Iranian regime fall by June 30, 2027? | 24h volume: `279105.327074` | liquidity: `205738.2286`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `272706.061545` | liquidity: `168823.76806`
+- Will Tom Cotton win the 2028 US Presidential Election? | 24h volume: `248280.01` | liquidity: `714086.59366`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `201378.290479` | liquidity: `734230.572`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
