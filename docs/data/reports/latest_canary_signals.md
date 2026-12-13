@@ -2,7 +2,7 @@
 
 These are early-warning indicators for cross-market relationships. They are hypotheses to test, not trade signals by themselves.
 
-- Updated: `2026-12-13T04:07:34.801961+00:00`
+- Updated: `2026-12-13T04:22:26.863939+00:00`
 - Correlation status: `ready`
 - Asset price records: `672`
 - Minimum samples for correlation: `24`
@@ -13,20 +13,20 @@ These are early-warning indicators for cross-market relationships. They are hypo
 
 ## Class Returns
 
-- 15m: commodity avg `-0.0053` n `13`; crypto_alt avg `-0.1255` n `240`; crypto_major avg `0.0166` n `8`; equity avg `-0.0307` n `169`; fx avg `0.0043` n `6`; index avg `-0.0039` n `27`; metal avg `-0.0084` n `21`; unknown avg `1.0222` n `1252`
-- 1h: commodity avg `0.0075` n `13`; crypto_alt avg `-0.4415` n `240`; crypto_major avg `-0.0801` n `8`; equity avg `-0.0194` n `169`; fx avg `-0.0103` n `6`; index avg `-0.0103` n `27`; metal avg `-0.0138` n `21`; unknown avg `0.3549` n `1250`
-- 4h: commodity avg `0.0059` n `13`; crypto_alt avg `0.3794` n `240`; crypto_major avg `0.9009` n `8`; equity avg `0.2151` n `169`; fx avg `-0.0062` n `6`; index avg `0.0176` n `27`; metal avg `0.0317` n `21`; unknown avg `1.8074` n `1256`
-- 24h: commodity avg `0.0698` n `13`; crypto_alt avg `-0.5555` n `240`; crypto_major avg `0.6108` n `8`; equity avg `0.2358` n `169`; fx avg `0.0081` n `6`; index avg `0.0017` n `27`; metal avg `-0.0024` n `21`; unknown avg `110.3925` n `1097`
+- 15m: commodity avg `0.0005` n `13`; crypto_alt avg `0.0511` n `240`; crypto_major avg `-0.0077` n `8`; equity avg `-0.0128` n `169`; fx avg `-0.0026` n `6`; index avg `0.0038` n `27`; metal avg `-0.0013` n `21`; unknown avg `-0.0577` n `1270`
+- 1h: commodity avg `-0.0013` n `13`; crypto_alt avg `-0.1948` n `240`; crypto_major avg `0.0585` n `8`; equity avg `-0.0213` n `169`; fx avg `-0.0066` n `6`; index avg `0.011` n `27`; metal avg `-0.0092` n `21`; unknown avg `-0.2121` n `1248`
+- 4h: commodity avg `0.008` n `13`; crypto_alt avg `0.0591` n `240`; crypto_major avg `0.5129` n `8`; equity avg `0.1116` n `169`; fx avg `-0.0093` n `6`; index avg `0.0145` n `27`; metal avg `0.0253` n `21`; unknown avg `0.5525` n `1244`
+- 24h: commodity avg `0.068` n `13`; crypto_alt avg `-0.2992` n `240`; crypto_major avg `0.7555` n `8`; equity avg `0.3283` n `169`; fx avg `0.0072` n `6`; index avg `0.0071` n `27`; metal avg `0.0077` n `21`; unknown avg `110.3227` n `1095`
 
 ## Correlations
 
-- polymarket_volume_24h -> metal_forward_1h_return_pct: corr `0.1562`, n `668`, weak_sample_signal
-- news_risk_score -> crypto_major_forward_1h_return_pct: corr `-0.1286`, n `668`, weak_sample_signal
-- polymarket_volume_24h -> index_forward_1h_return_pct: corr `0.1148`, n `668`, weak_sample_signal
-- news_risk_score -> metal_forward_1h_return_pct: corr `-0.1136`, n `668`, weak_sample_signal
-- polymarket_volume_24h -> equity_forward_1h_return_pct: corr `0.1076`, n `668`, weak_sample_signal
-- flow_alert_score -> crypto_major_forward_1h_return_pct: corr `0.1042`, n `668`, weak_sample_signal
-- flow_alert_score -> fx_forward_1h_return_pct: corr `0.1017`, n `668`, weak_sample_signal
-- flow_alert_score -> metal_forward_1h_return_pct: corr `0.0959`, n `668`, weak_sample_signal
-- news_risk_score -> crypto_alt_forward_1h_return_pct: corr `-0.0891`, n `668`, weak_sample_signal
-- market_context_score -> metal_forward_1h_return_pct: corr `0.0861`, n `668`, weak_sample_signal
+- polymarket_volume_24h -> metal_forward_1h_return_pct: corr `0.1561`, n `668`, weak_sample_signal
+- news_risk_score -> crypto_major_forward_1h_return_pct: corr `-0.1292`, n `668`, weak_sample_signal
+- polymarket_volume_24h -> index_forward_1h_return_pct: corr `0.1144`, n `668`, weak_sample_signal
+- news_risk_score -> metal_forward_1h_return_pct: corr `-0.1139`, n `668`, weak_sample_signal
+- polymarket_volume_24h -> equity_forward_1h_return_pct: corr `0.1077`, n `668`, weak_sample_signal
+- flow_alert_score -> crypto_major_forward_1h_return_pct: corr `0.1039`, n `668`, weak_sample_signal
+- flow_alert_score -> fx_forward_1h_return_pct: corr `0.1024`, n `668`, weak_sample_signal
+- flow_alert_score -> metal_forward_1h_return_pct: corr `0.0958`, n `668`, weak_sample_signal
+- market_context_score -> metal_forward_1h_return_pct: corr `0.0867`, n `668`, weak_sample_signal
+- news_risk_score -> crypto_alt_forward_1h_return_pct: corr `-0.0858`, n `668`, weak_sample_signal
