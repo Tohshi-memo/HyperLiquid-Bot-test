@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T22:37:25.267743+00:00`
-- Market context score: `42.68`
-- News risk score: `41.04`
-- Macro risk score: `19.5`
-- Risk-on score: `14.64`
+- Generated: `2026-12-13T22:52:24.093284+00:00`
+- Market context score: `38.19`
+- News risk score: `45.79`
+- Macro risk score: `28.67`
+- Risk-on score: `12.14`
 - Articles: `15`
 - Polymarket markets: `388`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T22:30:00+00:00`
+- Day/swing latest: `2026-12-13T22:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `7`, risk hits `5`, risk headline rate `0.4286`, policy hits `0`
-- macro: articles `7`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `1`
 
 ## Headlines
 
+- [macro] Fed's Warsh may not be able to avoid the Cook case much longer (Economy)
 - [commodity] U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz (Energy)
 - [macro] Serbia explosion death toll rises to 14 as thousands still displaced (BBC News)
 - [macro] Journey drummer Deen Castronovo dies aged 62 (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] TV actor Lee Majors dies aged 87 (BBC News)
-- [crypto] Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
