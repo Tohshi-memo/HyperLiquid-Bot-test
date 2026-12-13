@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T01:37:26.147123+00:00`
-- Market context score: `42.06`
-- News risk score: `40.88`
-- Macro risk score: `27.12`
-- Risk-on score: `16.0`
-- Articles: `16`
-- Polymarket markets: `388`
+- Generated: `2026-12-13T01:52:29.913743+00:00`
+- Market context score: `46.72`
+- News risk score: `34.0`
+- Macro risk score: `25.67`
+- Risk-on score: `20.0`
+- Articles: `15`
+- Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T01:30:00+00:00`
+- Day/swing latest: `2026-12-13T01:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `6`, risk hits `2`, risk headline rate `0.3333`, policy hits `2`
+- crypto: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `1`
 - macro: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
-- [macro] 'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 (BBC News)
+- [macro] It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 (BBC News)
 - [macro] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US (BBC News)
 - [macro] 500 applications and no luck: A top student's battle to find a job in China (BBC News)
 - [macro] Blast at Serbia explosives factory kills 11 and injures more than 1,700 (BBC News)
