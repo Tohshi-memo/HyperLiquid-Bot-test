@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T20:52:26.717336+00:00`
+- Generated: `2026-12-13T21:07:24.380978+00:00`
 - Market context score: `39.95`
 - News risk score: `44.79`
 - Macro risk score: `20.57`
 - Risk-on score: `12.14`
 - Articles: `15`
-- Polymarket markets: `386`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T20:45:00+00:00`
+- Day/swing latest: `2026-12-13T21:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] What we know about the deadly Serbia factory blast (BBC News)
 - [macro] Serbia explosion death toll rises to 14 as thousands still displaced (BBC News)
+- [macro] What we know about the deadly Serbia factory blast (BBC News)
 - [crypto] Kalshi asks SCOTUS not to step in yet: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US (BBC News)
 - [crypto] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
