@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T20:07:25.543900+00:00`
-- Market context score: `38.2`
-- News risk score: `46.5`
-- Macro risk score: `24.0`
-- Risk-on score: `11.0`
-- Articles: `13`
+- Generated: `2026-12-13T20:22:26.523504+00:00`
+- Market context score: `39.22`
+- News risk score: `45.5`
+- Macro risk score: `22.0`
+- Risk-on score: `11.67`
+- Articles: `14`
 - Polymarket markets: `386`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T20:00:00+00:00`
+- Day/swing latest: `2026-12-13T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `8`, risk hits `6`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `5`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Serbia explosion death toll rises to 14 as thousands still displaced (BBC News)
 - [crypto] Kalshi asks SCOTUS not to step in yet: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US (BBC News)
 - [crypto] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Ethereum's 25-day staking wait has flipped from getting in to getting out (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [commodity] Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz (Energy)
-- [crypto] Sports betting reportedly linked to increases in US bankruptcy, suicide (Cointelegraph.com News)
