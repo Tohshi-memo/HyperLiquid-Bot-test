@@ -1,33 +1,34 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T12:22:27.345351+00:00`
-- Market context score: `21.82`
-- News risk score: `73.0`
-- Macro risk score: `32.0`
+- Generated: `2026-12-13T12:37:27.546925+00:00`
+- Market context score: `19.42`
+- News risk score: `76.33`
+- Macro risk score: `38.67`
 - Risk-on score: `0`
-- Articles: `14`
+- Articles: `12`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
 
-- Asset universe count: `1782`
+- Asset universe count: `1783`
 - Asset price history records: `672`
 
-- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:169, fx:6, index:27, metal:21, unknown:1298`
+- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:169, fx:6, index:27, metal:21, unknown:1299`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T12:15:00+00:00`
+- Day/swing latest: `2026-12-13T12:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
+- crypto: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `0`
+- macro: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Sports betting reportedly linked to increases in US bankruptcy, suicide (Cointelegraph.com News)
 - [macro] Republicans win last two House seats of midterms following Louisiana runoffs (BBC News)
 - [macro] Smoke rises from site of Serbia blast as cause remains unclear (BBC News)
 - [crypto] Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [commodity] BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall (Energy)
 - [macro] 'My world fell apart' - Cuban migrant deported by US to Central African Republic (BBC News)
 - [macro] Canada and India will cut or eliminate most bilateral tariffs, Carney says (BBC News)
-- [macro] Escaped tiger recaptured alive in India after a week on loose (BBC News)
