@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-13T03:55:25.558827+00:00`
+- Generated: `2026-12-13T04:00:38.225438+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6809347.65`
-- Polymarket volume z-score: `-0.83`
+- Polymarket 24h volume: `6916787.0`
+- Polymarket volume z-score: `-0.82`
 
 ## Top Polymarket Markets
 
-- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `827960.87` | liquidity: `846704.94926`
-- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `492380.0` | liquidity: `435616.27066`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `384497.02064699994` | liquidity: `31903.05862`
-- Will Tom Cotton win the 2028 US Presidential Election? | 24h volume: `250221.95` | liquidity: `656581.04574`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `225483.426435` | liquidity: `843226.719`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `225087.635448` | liquidity: `406388.81192`
-- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `215775.62809499996` | liquidity: `352811.75988`
-- Will Sébastien Lecornu win the 2027 French presidential election? | 24h volume: `195031.553668` | liquidity: `323144.13422`
+- Will John N. Kennedy win the 2028 US Presidential Election? | 24h volume: `827960.87` | liquidity: `847972.78526`
+- Will Stephen Miller win the 2028 US Presidential Election? | 24h volume: `492380.0` | liquidity: `435987.46366`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `385257.745658` | liquidity: `34679.19328`
+- Will Tom Cotton win the 2028 US Presidential Election? | 24h volume: `250221.95` | liquidity: `651829.31788`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `225683.426435` | liquidity: `833221.509`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `225082.63544800002` | liquidity: `406620.71671`
+- Strait of Hormuz traffic returns to normal by December 31? | 24h volume: `215775.62809499996` | liquidity: `348631.36188`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `213512.08613099996` | liquidity: `236758.61434`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
