@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T06:07:22.164325+00:00`
-- Market context score: `64.25`
-- News risk score: `22.29`
-- Macro risk score: `20.57`
-- Risk-on score: `47.14`
-- Articles: `8`
+- Generated: `2026-12-13T06:22:28.015951+00:00`
+- Market context score: `60.97`
+- News risk score: `25.5`
+- Macro risk score: `27.0`
+- Risk-on score: `45.0`
+- Articles: `9`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T06:00:00+00:00`
+- Day/swing latest: `2026-12-13T06:15:00+00:00`
 
 ## News Categories
 
+- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [commodity] BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall (Energy)
 - [macro] Blast at Serbia explosives factory kills 11 and injures more than 1,700 (BBC News)
 - [macro] It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25 (BBC News)
 - [macro] Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US (BBC News)
