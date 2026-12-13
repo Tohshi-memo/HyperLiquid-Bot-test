@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-13T17:52:28.132153+00:00`
-- Market context score: `29.02`
-- News risk score: `56.57`
-- Macro risk score: `37.71`
-- Risk-on score: `4.29`
-- Articles: `14`
+- Generated: `2026-12-13T18:07:28.304907+00:00`
+- Market context score: `34.38`
+- News risk score: `52.12`
+- Macro risk score: `24.0`
+- Risk-on score: `7.25`
+- Articles: `13`
 - Polymarket markets: `386`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-13T17:45:00+00:00`
+- Day/swing latest: `2026-12-13T18:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `7`, risk hits `5`, risk headline rate `0.5714`, policy hits `0`
-- macro: articles `5`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
+- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- crypto: articles `8`, risk hits `7`, risk headline rate `0.625`, policy hits `0`
+- macro: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] TV actor Lee Majors dies aged 87 (BBC News)
 - [crypto] Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] Sports betting reportedly linked to increases in US bankruptcy, suicide (Cointelegraph.com News)
 - [macro] Republicans win last two House seats of midterms following Louisiana runoffs (BBC News)
 - [macro] Smoke rises from site of Serbia blast as cause remains unclear (BBC News)
-- [crypto] Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 (Cointelegraph.com News)
