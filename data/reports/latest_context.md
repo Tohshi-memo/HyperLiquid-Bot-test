@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T22:52:38.357516+00:00`
-- Market context score: `47.49`
-- News risk score: `40.43`
-- Macro risk score: `39.13`
-- Risk-on score: `32.24`
-- Articles: `43`
+- Generated: `2026-12-14T23:07:39.753635+00:00`
+- Market context score: `47.98`
+- News risk score: `39.41`
+- Macro risk score: `38.65`
+- Risk-on score: `32.28`
+- Articles: `36`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,21 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T22:45:00+00:00`
+- Day/swing latest: `2026-12-14T23:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `2`
-- macro: articles `22`, risk hits `11`, risk headline rate `0.4545`, policy hits `1`
+- macro: articles `19`, risk hits `9`, risk headline rate `0.4211`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Massachusetts top court upholds ban on Kalshi sports contracts (Cointelegraph.com News)
 - [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
 - [macro] Morocco appoints first ambassador to Israel after Eisenkot becomes PM (BBC News)
 - [crypto] US regulator kicks off stablecoin licensing under new federal rules (Cointelegraph.com News)
-- [commodity] Texas data centers could triple state electric grid demand and take up land nearly the size of Austin (Energy)
 - [crypto] US disrupts Akira ransomware network following $3M USDT seizure (Cointelegraph.com News)
 - [crypto] Etherscan discloses server breach linked to Microsoft vulnerabilities (Cointelegraph.com News)
 - [macro] Some UK defence capabilities will soon be at lowest point, military chief warns (BBC News)
