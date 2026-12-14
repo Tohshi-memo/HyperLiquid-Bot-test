@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T14:52:28.500538+00:00`
+- Generated: `2026-12-14T15:07:31.776988+00:00`
 - Market context score: `48.0`
 - News risk score: `40.29`
 - Macro risk score: `34.98`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T14:45:00+00:00`
+- Day/swing latest: `2026-12-14T15:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] China earthquake kills 61 as rescuers search for survivors in freezing weather (BBC News)
+- [macro] In pictures: Lagos holds pet carnival in bid for Guinness World Record (BBC News)
 - [macro] Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her (Economy)
 - [macro] Israel's new cabinet approves inquiry into 7 October 2023 attack (BBC News)
 - [macro] Nigeria is world's second-deadliest conflict nation after Ukraine - report (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B (Cointelegraph.com News)
 - [macro] Fed's Warsh may not be able to avoid the Cook case much longer (Economy)
 - [crypto] UK launches inquiry into stablecoins, digital pound and tokenization (Cointelegraph.com News)
-- [macro] Meta resolves outage after Instagram, Facebook and WhatsApp go down (BBC News)
-- [macro] Six soldiers killed and nine injured in drone attacks in Colombia, army says (BBC News)
