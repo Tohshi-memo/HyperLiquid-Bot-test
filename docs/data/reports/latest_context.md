@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T14:07:29.954446+00:00`
+- Generated: `2026-12-14T14:22:28.058712+00:00`
 - Market context score: `48.29`
 - News risk score: `39.97`
 - Macro risk score: `34.91`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T14:00:00+00:00`
+- Day/swing latest: `2026-12-14T14:15:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her (Economy)
+- [macro] Israel's new cabinet approves inquiry into 7 October 2023 attack (BBC News)
+- [macro] Nigeria is world's second-deadliest conflict nation after Ukraine - report (BBC News)
 - [crypto] Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] AJ Bell latest firm hit by suspected cyber attack (BBC News)
 - [crypto] Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B (Cointelegraph.com News)
-- [macro] Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her (Economy)
 - [macro] Fed's Warsh may not be able to avoid the Cook case much longer (Economy)
 - [crypto] UK launches inquiry into stablecoins, digital pound and tokenization (Cointelegraph.com News)
 - [macro] Meta resolves outage after Instagram, Facebook and WhatsApp go down (BBC News)
 - [macro] Six soldiers killed and nine injured in drone attacks in Colombia, army says (BBC News)
-- [macro] Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns (BBC News)
-- [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
