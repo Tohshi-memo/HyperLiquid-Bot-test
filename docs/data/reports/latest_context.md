@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T03:52:25.482446+00:00`
+- Generated: `2026-12-14T04:07:26.360267+00:00`
 - Market context score: `39.99`
 - News risk score: `42.48`
 - Macro risk score: `30.73`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T03:45:00+00:00`
+- Day/swing latest: `2026-12-14T04:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
+- [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [crypto] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (Cointelegraph.com News)
 - [macro] Watch: Bondi surf lifesavers reflect on first anniversary of shooting (BBC News)
 - [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
