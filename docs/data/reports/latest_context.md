@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T18:52:43.881066+00:00`
+- Generated: `2026-12-14T19:07:31.329345+00:00`
 - Market context score: `48.29`
 - News risk score: `40.47`
 - Macro risk score: `40.04`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T18:45:00+00:00`
+- Day/swing latest: `2026-12-14T19:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
+- commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - crypto: articles `21`, risk hits `4`, risk headline rate `0.1429`, policy hits `6`
-- macro: articles `23`, risk hits `11`, risk headline rate `0.4348`, policy hits `1`
+- macro: articles `22`, risk hits `11`, risk headline rate `0.4545`, policy hits `1`
 
 ## Headlines
 
+- [commodity] Texas data centers could triple state electric grid demand and take up land nearly the size of Austin (Energy)
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
 - [crypto] Drift’s $150M recovery plan falls apart as successor exchange shuts down (Cointelegraph.com News)
 - [macro] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC News)
@@ -37,4 +38,3 @@
 - [macro] In the absence of answers, rumours swirl over deadly Serbian explosion (BBC News)
 - [macro] Has Zambia's president gone from democratic darling to 'ruthless autocrat'? (BBC News)
 - [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
-- [macro] Investment firm AJ Bell latest to be hit by suspected cyber-attack (BBC News)
