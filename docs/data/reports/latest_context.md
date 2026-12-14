@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T11:37:26.486785+00:00`
+- Generated: `2026-12-14T11:52:29.883100+00:00`
 - Market context score: `53.1`
 - News risk score: `35.08`
 - Macro risk score: `26.47`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T11:30:00+00:00`
+- Day/swing latest: `2026-12-14T11:45:00+00:00`
 
 ## News Categories
 
@@ -33,8 +33,8 @@
 - [macro] India’s retail inflation jumps to 6.17% in November, undershooting forecasts (Economy)
 - [commodity] India’s retail inflation jumps to 6.17% in November, undershooting forecasts (Energy)
 - [macro] Israel's new cabinet approves inquiry into 7 October 2023 attack (BBC News)
+- [macro] King Mohammed welcomes first Israeli prime minister with Moroccan roots (BBC News)
 - [crypto] Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitwise lines up 10 crypto ETPs for Italy’s retail market (Cointelegraph.com News)
 - [commodity] BP agrees $3.6 billion deal to end more than 60 years of North Sea production (Energy)
 - [crypto] Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments (Cointelegraph.com News)
-- [macro] Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her (Economy)
