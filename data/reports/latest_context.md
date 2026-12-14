@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T23:22:35.348460+00:00`
-- Market context score: `46.6`
-- News risk score: `41.44`
-- Macro risk score: `38.61`
-- Risk-on score: `30.91`
-- Articles: `37`
-- Polymarket markets: `389`
+- Generated: `2026-12-14T23:37:43.039420+00:00`
+- Market context score: `47.64`
+- News risk score: `40.82`
+- Macro risk score: `36.29`
+- Risk-on score: `31.83`
+- Articles: `42`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,12 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T23:15:00+00:00`
+- Day/swing latest: `2026-12-14T23:30:00+00:00`
 
 ## News Categories
 
+- commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
-- macro: articles `19`, risk hits `9`, risk headline rate `0.4211`, policy hits `0`
+- macro: articles `21`, risk hits `10`, risk headline rate `0.4286`, policy hits `1`
 
 ## Headlines
 
@@ -33,7 +34,7 @@
 - [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
 - [macro] Morocco appoints first ambassador to Israel after Eisenkot becomes PM (BBC News)
 - [crypto] US regulator kicks off stablecoin licensing under new federal rules (Cointelegraph.com News)
+- [commodity] Texas data centers could triple state electric grid demand and take up land nearly the size of Austin (Energy)
 - [crypto] US disrupts Akira ransomware network following $3M USDT seizure (Cointelegraph.com News)
 - [crypto] Etherscan discloses server breach linked to Microsoft vulnerabilities (Cointelegraph.com News)
 - [macro] Some UK defence capabilities will soon be at lowest point, military chief warns (BBC News)
-- [macro] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC News)
