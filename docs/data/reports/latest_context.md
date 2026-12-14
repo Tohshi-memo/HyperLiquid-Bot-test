@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T02:37:36.950174+00:00`
+- Generated: `2026-12-14T02:52:37.756747+00:00`
 - Market context score: `41.34`
 - News risk score: `39.9`
 - Macro risk score: `33.09`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T02:30:00+00:00`
+- Day/swing latest: `2026-12-14T02:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
+- [macro] 39 dead in earthquake in north-west China - state media (BBC News)
 - [crypto] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (Cointelegraph.com News)
-- [macro] 16 dead in earthquake in north-west China - state media (BBC News)
 - [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
 - [macro] Canada's former Prime Minister Paul Martin dies aged 88 (BBC News)
 - [crypto] Bitcoin snaps 9-week losing streak with nearly 3% gain (Cointelegraph.com News)
