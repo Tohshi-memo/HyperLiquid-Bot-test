@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T10:07:29.394480+00:00`
-- Market context score: `52.09`
-- News risk score: `31.62`
-- Macro risk score: `29.93`
-- Risk-on score: `31.55`
-- Articles: `32`
+- Generated: `2026-12-14T10:22:32.455684+00:00`
+- Market context score: `49.36`
+- News risk score: `34.67`
+- Macro risk score: `29.78`
+- Risk-on score: `28.0`
+- Articles: `36`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T10:00:00+00:00`
+- Day/swing latest: `2026-12-14T10:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `2`, risk headline rate `0.1`, policy hits `2`
-- macro: articles `18`, risk hits `7`, risk headline rate `0.3333`, policy hits `1`
+- crypto: articles `12`, risk hits `3`, risk headline rate `0.1667`, policy hits `5`
+- macro: articles `20`, risk hits `7`, risk headline rate `0.3`, policy hits `1`
 
 ## Headlines
 
+- [macro] Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her (Economy)
+- [crypto] Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bitcoin slips below $47,000 after snapping a nine-week losing streak (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [macro] Nigeria ranks world's second-deadliest conflict nation after Ukraine (BBC News)
 - [macro] Israel's new cabinet approves inquiry into 7 October 2023 attack (BBC News)
+- [macro] Meta resolves outage after Instagram, Facebook and WhatsApp go down (BBC News)
 - [macro] China earthquake kills 61 as rescuers search for survivors in freezing weather (BBC News)
 - [macro] Scores killed as earthquake strikes mountainous Chinese region (BBC News)
 - [commodity] BP agrees $3.6 billion deal to end more than 60 years of North Sea production (Energy)
-- [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
-- [crypto] AI chip-backed debt climbs to $232 billion as tech stocks tumble (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Worst December in 13 years? Three things to know in Bitcoin this week (Cointelegraph.com News)
-- [crypto] Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
