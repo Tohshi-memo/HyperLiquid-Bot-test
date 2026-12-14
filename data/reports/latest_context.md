@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T07:37:27.331686+00:00`
-- Market context score: `46.89`
-- News risk score: `33.21`
-- Macro risk score: `27.2`
-- Risk-on score: `20.29`
-- Articles: `23`
+- Generated: `2026-12-14T07:52:27.943146+00:00`
+- Market context score: `52.13`
+- News risk score: `32.11`
+- Macro risk score: `27.16`
+- Risk-on score: `31.01`
+- Articles: `24`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T07:30:00+00:00`
+- Day/swing latest: `2026-12-14T07:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
-- crypto: articles `6`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
+- crypto: articles `7`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
 - macro: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Bitcoin ETFs draw $571M in first weekly inflows in seven weeks (Cointelegraph.com News)
 - [crypto] Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Anthropic boss says 'we don't know how' AI models work (BBC News)
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
 - [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
-- [crypto] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (Cointelegraph.com News)
