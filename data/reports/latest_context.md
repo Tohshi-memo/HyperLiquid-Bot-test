@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T05:52:28.418887+00:00`
-- Market context score: `39.99`
-- News risk score: `42.48`
+- Generated: `2026-12-14T06:07:29.397309+00:00`
+- Market context score: `45.09`
+- News risk score: `34.98`
 - Macro risk score: `30.73`
-- Risk-on score: `14.12`
+- Risk-on score: `19.12`
 - Articles: `23`
 - Polymarket markets: `391`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T05:45:00+00:00`
+- Day/swing latest: `2026-12-14T06:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
-- crypto: articles `6`, risk hits `4`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `6`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
 - macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Anthropic boss says 'we don't know how' AI models work (BBC News)
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
@@ -37,4 +38,3 @@
 - [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
 - [macro] Canada's former Prime Minister Paul Martin dies aged 88 (BBC News)
 - [crypto] Bitcoin snaps 9-week losing streak with nearly 3% gain (Cointelegraph.com News)
-- [macro] 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out (BBC News)
