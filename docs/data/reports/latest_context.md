@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T20:37:27.388856+00:00`
-- Market context score: `46.48`
-- News risk score: `40.38`
-- Macro risk score: `39.61`
-- Risk-on score: `30.13`
-- Articles: `45`
+- Generated: `2026-12-14T20:52:26.916955+00:00`
+- Market context score: `46.89`
+- News risk score: `40.13`
+- Macro risk score: `38.62`
+- Risk-on score: `30.45`
+- Articles: `46`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T20:30:00+00:00`
+- Day/swing latest: `2026-12-14T20:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - crypto: articles `19`, risk hits `4`, risk headline rate `0.1579`, policy hits `4`
-- macro: articles `22`, risk hits `11`, risk headline rate `0.4545`, policy hits `1`
+- macro: articles `23`, risk hits `11`, risk headline rate `0.4348`, policy hits `1`
 
 ## Headlines
 
@@ -36,5 +36,5 @@
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
 - [crypto] Drift’s $150M recovery plan falls apart as successor exchange shuts down (Cointelegraph.com News)
 - [macro] At least 13 killed in armed attack in Colombia, president says (BBC News)
+- [macro] Satellite images reveal scale of Serbia blast damage (BBC News)
 - [macro] Nigeria is world's second-deadliest conflict nation after Ukraine - report (BBC News)
-- [crypto] U.S. application window opens for stablecoin issuers, and OCC urges rapid action (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
