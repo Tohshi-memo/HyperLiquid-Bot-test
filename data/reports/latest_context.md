@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T09:22:35.792025+00:00`
-- Market context score: `50.73`
-- News risk score: `33.03`
-- Macro risk score: `32.67`
-- Risk-on score: `30.75`
-- Articles: `26`
+- Generated: `2026-12-14T09:37:27.121684+00:00`
+- Market context score: `52.32`
+- News risk score: `31.43`
+- Macro risk score: `29.51`
+- Risk-on score: `31.74`
+- Articles: `29`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T09:15:00+00:00`
+- Day/swing latest: `2026-12-14T09:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- commodity: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `10`, risk hits `2`, risk headline rate `0.1`, policy hits `2`
-- macro: articles `13`, risk hits `6`, risk headline rate `0.3846`, policy hits `1`
+- macro: articles `15`, risk hits `6`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [commodity] BP agrees $3.6 billion deal to end more than 60 years of North Sea production (Energy)
 - [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
 - [crypto] AI chip-backed debt climbs to $232 billion as tech stocks tumble (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [crypto] Worst December in 13 years? Three things to know in Bitcoin this week (Cointelegraph.com News)
 - [crypto] Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] India's biggest airline cancels more than 200 flights after Microsoft outage (BBC News)
 - [crypto] Bitcoin ETFs draw $571M in first weekly inflows in seven weeks (Cointelegraph.com News)
+- [macro] Race to find survivors as dozens feared trapped in India coal mine (BBC News)
 - [macro] Nigeria ranks world's second-deadliest conflict nation after Ukraine (BBC News)
-- [crypto] Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [commodity] Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins (Energy)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
