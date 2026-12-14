@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T06:35:00.368683+00:00`
+- Generated: `2026-12-14T06:37:53.198596+00:00`
 - Market context score: `45.83`
 - News risk score: `33.88`
 - Macro risk score: `30.69`
