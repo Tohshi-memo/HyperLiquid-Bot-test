@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T18:37:43.986510+00:00`
-- Market context score: `48.63`
-- News risk score: `39.85`
-- Macro risk score: `39.78`
-- Risk-on score: `34.52`
-- Articles: `45`
-- Polymarket markets: `389`
+- Generated: `2026-12-14T18:52:43.881066+00:00`
+- Market context score: `48.29`
+- News risk score: `40.47`
+- Macro risk score: `40.04`
+- Risk-on score: `34.4`
+- Articles: `47`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T18:30:00+00:00`
+- Day/swing latest: `2026-12-14T18:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
+- commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
 - crypto: articles `21`, risk hits `4`, risk headline rate `0.1429`, policy hits `6`
-- macro: articles `22`, risk hits `10`, risk headline rate `0.4091`, policy hits `1`
+- macro: articles `23`, risk hits `11`, risk headline rate `0.4348`, policy hits `1`
 
 ## Headlines
 
+- [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
 - [crypto] Drift’s $150M recovery plan falls apart as successor exchange shuts down (Cointelegraph.com News)
+- [macro] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC News)
 - [macro] At least 13 killed in armed attack in Colombia, president says (BBC News)
 - [macro] Nigeria is world's second-deadliest conflict nation after Ukraine - report (BBC News)
 - [crypto] U.S. application window opens for stablecoin issuers, and OCC urges rapid action (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [macro] Has Zambia's president gone from democratic darling to 'ruthless autocrat'? (BBC News)
 - [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
 - [macro] Investment firm AJ Bell latest to be hit by suspected cyber-attack (BBC News)
-- [crypto] Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (Cointelegraph.com News)
-- [macro] Japanese choose 'storm' as nation's word of the year (BBC News)
