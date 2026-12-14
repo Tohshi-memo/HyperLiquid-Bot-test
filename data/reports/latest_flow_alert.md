@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-14T06:55:30.082249+00:00`
+- Generated: `2026-12-14T07:00:41.943598+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `5245148.92`
-- Polymarket volume z-score: `-0.77`
+- Polymarket 24h volume: `5233111.53`
+- Polymarket volume z-score: `-0.78`
 
 ## Top Polymarket Markets
 
-- Will the Iranian regime fall before 2027? | 24h volume: `359222.561575` | liquidity: `506984.31933`
-- Will the Iranian regime fall by June 30, 2027? | 24h volume: `279087.183094` | liquidity: `239670.8132`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `241998.86044199998` | liquidity: `164696.78956`
-- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `215601.46314400004` | liquidity: `83769.14284`
-- Will China invade Taiwan by end of 2026? | 24h volume: `211314.616281` | liquidity: `296737.3977`
-- Will Bitcoin dip to $46,000 December 7-13? | 24h volume: `173953.74507499998` | liquidity: `25110.99994`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `158594.43740600004` | liquidity: `428562.16796`
-- Will Nicolás Maduro be the leader of Venezuela end of 2026? | 24h volume: `156432.00261299996` | liquidity: `67360.69266`
+- Will the Iranian regime fall before 2027? | 24h volume: `359222.56157499994` | liquidity: `506984.31933`
+- Will the Iranian regime fall by June 30, 2027? | 24h volume: `279087.183094` | liquidity: `238712.8037`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `241998.86044200003` | liquidity: `164696.78956`
+- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `215596.46314400004` | liquidity: `83769.14284`
+- Will China invade Taiwan by end of 2026? | 24h volume: `211280.606281` | liquidity: `296737.3977`
+- Will Bitcoin dip to $46,000 December 7-13? | 24h volume: `169715.93451699996` | liquidity: `25110.99994`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `158594.437406` | liquidity: `428562.16796`
+- Will Nicolás Maduro be the leader of Venezuela end of 2026? | 24h volume: `156383.322613` | liquidity: `67360.69266`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
