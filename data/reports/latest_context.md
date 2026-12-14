@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T09:37:27.121684+00:00`
+- Generated: `2026-12-14T09:52:25.750435+00:00`
 - Market context score: `52.32`
 - News risk score: `31.43`
 - Macro risk score: `29.51`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T09:30:00+00:00`
+- Day/swing latest: `2026-12-14T09:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] China earthquake kills 61 as rescuers search for survivors in freezing weather (BBC News)
 - [commodity] BP agrees $3.6 billion deal to end more than 60 years of North Sea production (Energy)
 - [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
 - [crypto] AI chip-backed debt climbs to $232 billion as tech stocks tumble (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] India's biggest airline cancels more than 200 flights after Microsoft outage (BBC News)
 - [crypto] Bitcoin ETFs draw $571M in first weekly inflows in seven weeks (Cointelegraph.com News)
 - [macro] Race to find survivors as dozens feared trapped in India coal mine (BBC News)
-- [macro] Nigeria ranks world's second-deadliest conflict nation after Ukraine (BBC News)
