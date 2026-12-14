@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T05:07:27.197726+00:00`
-- Market context score: `39.41`
-- News risk score: `43.06`
-- Macro risk score: `31.89`
-- Risk-on score: `13.75`
-- Articles: `22`
+- Generated: `2026-12-14T05:22:24.975063+00:00`
+- Market context score: `37.09`
+- News risk score: `46.73`
+- Macro risk score: `30.69`
+- Risk-on score: `11.26`
+- Articles: `24`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T05:00:00+00:00`
+- Day/swing latest: `2026-12-14T05:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
-- crypto: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
-- macro: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
+- crypto: articles `7`, risk hits `5`, risk headline rate `0.4286`, policy hits `0`
+- macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Anthropic boss says 'we don't know how' AI models work (BBC News)
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
 - [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [crypto] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Canada's former Prime Minister Paul Martin dies aged 88 (BBC News)
 - [crypto] Bitcoin snaps 9-week losing streak with nearly 3% gain (Cointelegraph.com News)
 - [macro] 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out (BBC News)
-- [macro] Should India's bank customers be worried about their money? (BBC News)
-- [macro] Should India's bank customers be worried about their money? (BBC News)
