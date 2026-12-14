@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T18:22:33.659785+00:00`
-- Market context score: `49.07`
-- News risk score: `38.52`
-- Macro risk score: `37.22`
-- Risk-on score: `33.41`
-- Articles: `46`
-- Polymarket markets: `390`
+- Generated: `2026-12-14T18:37:43.986510+00:00`
+- Market context score: `48.63`
+- News risk score: `39.85`
+- Macro risk score: `39.78`
+- Risk-on score: `34.52`
+- Articles: `45`
+- Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T18:15:00+00:00`
+- Day/swing latest: `2026-12-14T18:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
-- crypto: articles `22`, risk hits `4`, risk headline rate `0.1364`, policy hits `6`
-- macro: articles `21`, risk hits `9`, risk headline rate `0.381`, policy hits `1`
+- commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
+- crypto: articles `21`, risk hits `4`, risk headline rate `0.1429`, policy hits `6`
+- macro: articles `22`, risk hits `10`, risk headline rate `0.4091`, policy hits `1`
 
 ## Headlines
 
@@ -34,7 +34,7 @@
 - [crypto] U.S. application window opens for stablecoin issuers, and OCC urges rapid action (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] In the absence of answers, rumours swirl over deadly Serbian explosion (BBC News)
 - [macro] Has Zambia's president gone from democratic darling to 'ruthless autocrat'? (BBC News)
+- [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
 - [macro] Investment firm AJ Bell latest to be hit by suspected cyber-attack (BBC News)
 - [crypto] Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (Cointelegraph.com News)
 - [macro] Japanese choose 'storm' as nation's word of the year (BBC News)
-- [crypto] Massachusetts' top court re-opens door for state to halt Kalshi sports betting (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
