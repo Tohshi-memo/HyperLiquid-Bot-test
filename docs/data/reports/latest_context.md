@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T08:22:32.247294+00:00`
-- Market context score: `52.27`
-- News risk score: `31.7`
-- Macro risk score: `29.0`
-- Risk-on score: `31.67`
-- Articles: `25`
+- Generated: `2026-12-14T08:37:40.915265+00:00`
+- Market context score: `50.95`
+- News risk score: `32.98`
+- Macro risk score: `31.57`
+- Risk-on score: `30.78`
+- Articles: `26`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T08:15:00+00:00`
+- Day/swing latest: `2026-12-14T08:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - crypto: articles `9`, risk hits `2`, risk headline rate `0.1111`, policy hits `2`
-- macro: articles `12`, risk hits `3`, risk headline rate `0.25`, policy hits `1`
+- macro: articles `13`, risk hits `5`, risk headline rate `0.3077`, policy hits `1`
 
 ## Headlines
 
@@ -33,8 +33,8 @@
 - [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [crypto] Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin ETFs draw $571M in first weekly inflows in seven weeks (Cointelegraph.com News)
+- [macro] Nigeria ranks world's second-deadliest conflict nation after Ukraine (BBC News)
 - [crypto] Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] China earthquake kills 61 as rescuers search for survivors in freezing weather (BBC News)
-- [macro] Trump to host new Israeli PM in Florida next week (BBC News)
