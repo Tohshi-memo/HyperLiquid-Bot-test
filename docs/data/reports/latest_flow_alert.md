@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-14T10:10:29.736505+00:00`
+- Generated: `2026-12-14T10:15:34.691847+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -13,13 +13,13 @@
 
 ## Top Polymarket Markets
 
-- Will the Iranian regime fall before 2027? | 24h volume: `404391.2523519999` | liquidity: `612488.19698`
-- Will the Iranian regime fall by June 30, 2027? | 24h volume: `280304.3919960001` | liquidity: `254646.18829882`
-- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `211787.88586900005` | liquidity: `153781.41098`
-- Will China invade Taiwan by end of 2026? | 24h volume: `204605.249148` | liquidity: `330976.658833149`
+- Will the Iranian regime fall before 2027? | 24h volume: `404391.2523519999` | liquidity: `628315.11399`
+- Will the Iranian regime fall by June 30, 2027? | 24h volume: `280304.3919960001` | liquidity: `250970.44949882`
+- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `211787.88586900005` | liquidity: `161793.29773`
+- Will China invade Taiwan by end of 2026? | 24h volume: `204605.249148` | liquidity: `327476.658833149`
 - Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `162498.97485700005` | liquidity: `433752.265181004`
 - Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `159234.58777500005` | liquidity: `172412.555456002`
 - Will Bitcoin dip to $46,000 December 7-13? | 24h volume: `155546.974383` | liquidity: `20659.53161`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `151590.654248` | liquidity: `704831.03492272`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `151590.654248` | liquidity: `705159.56492272`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
