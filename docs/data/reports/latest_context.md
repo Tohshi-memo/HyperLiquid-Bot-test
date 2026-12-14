@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T14:37:37.063816+00:00`
+- Generated: `2026-12-14T14:52:28.500538+00:00`
 - Market context score: `48.0`
 - News risk score: `40.29`
 - Macro risk score: `34.98`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T14:30:00+00:00`
+- Day/swing latest: `2026-12-14T14:45:00+00:00`
 
 ## News Categories
 
@@ -32,7 +32,7 @@
 - [macro] Israel's new cabinet approves inquiry into 7 October 2023 attack (BBC News)
 - [macro] Nigeria is world's second-deadliest conflict nation after Ukraine - report (BBC News)
 - [crypto] Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] AJ Bell latest firm hit by suspected cyber attack (BBC News)
+- [macro] Investment firm AJ Bell latest to be hit by suspected cyber-attack (BBC News)
 - [crypto] Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B (Cointelegraph.com News)
 - [macro] Fed's Warsh may not be able to avoid the Cook case much longer (Economy)
 - [crypto] UK launches inquiry into stablecoins, digital pound and tokenization (Cointelegraph.com News)
