@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T06:52:32.185296+00:00`
-- Market context score: `45.83`
-- News risk score: `33.88`
-- Macro risk score: `30.69`
-- Risk-on score: `19.83`
-- Articles: `24`
+- Generated: `2026-12-14T07:07:34.923109+00:00`
+- Market context score: `46.35`
+- News risk score: `33.36`
+- Macro risk score: `29.67`
+- Risk-on score: `20.16`
+- Articles: `25`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T06:45:00+00:00`
+- Day/swing latest: `2026-12-14T07:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
+- commodity: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - crypto: articles `7`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
 - macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
 
 ## Headlines
 
 - [crypto] Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [commodity] Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] China earthquake kills 61 as rescuers search for survivors in freezing weather (BBC News)
+- [macro] Trump to host new Israeli PM in Florida next week (BBC News)
 - [crypto] Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Anthropic boss says 'we don't know how' AI models work (BBC News)
 - [commodity] 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (Energy)
 - [macro] BP agrees $3.6bn deal to exit North Sea after 60 years (BBC News)
 - [crypto] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (Cointelegraph.com News)
-- [macro] Watch: Bondi surf lifesavers reflect on first anniversary of shooting (BBC News)
-- [macro] Burnham will call out Putin if he joins G20 via video (BBC News)
