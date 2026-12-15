@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T04:37:26.755928+00:00`
-- Market context score: `37.83`
+- Generated: `2026-12-15T04:52:39.627330+00:00`
+- Market context score: `43.83`
 - News risk score: `44.5`
 - Macro risk score: `34.86`
-- Risk-on score: `12.59`
+- Risk-on score: `25.93`
 - Articles: `39`
-- Polymarket markets: `390`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T04:30:00+00:00`
+- Day/swing latest: `2026-12-15T04:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Bitcoin slips below $45,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 (BBC News)
 - [macro] 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94 (BBC News)
 - [macro] US signs trade deals with Vietnam and India at G20 (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Guterres laments deepening conflict and division in farewell to United Nations (BBC News)
 - [crypto] US states sue to block CFTC’s new prediction market rule (Cointelegraph.com News)
 - [macro] How India became the world's 'protest capital' (BBC News)
-- [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
