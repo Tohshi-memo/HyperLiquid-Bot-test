@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T10:52:28.185651+00:00`
-- Market context score: `50.15`
-- News risk score: `41.56`
-- Macro risk score: `26.4`
-- Risk-on score: `34.29`
-- Articles: `36`
+- Generated: `2026-12-15T11:07:23.972961+00:00`
+- Market context score: `51.36`
+- News risk score: `39.92`
+- Macro risk score: `25.85`
+- Risk-on score: `35.38`
+- Articles: `38`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T10:45:00+00:00`
+- Day/swing latest: `2026-12-15T11:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `11`, risk hits `5`, risk headline rate `0.3636`, policy hits `0`
-- macro: articles `23`, risk hits `5`, risk headline rate `0.2174`, policy hits `0`
+- crypto: articles `12`, risk hits `5`, risk headline rate `0.3333`, policy hits `0`
+- macro: articles `24`, risk hits `5`, risk headline rate `0.2083`, policy hits `0`
 
 ## Headlines
 
+- [macro] Oklahoma town reels after police force quits following violent traffic stop (BBC News)
+- [crypto] EU regulator urges crypto users to avoid unauthorized providers (Cointelegraph.com News)
+- [macro] South Africa's poet laureate Wally Serote dies aged 82 (BBC News)
 - [macro] Millions of drivers face possible payment delays after car finance compensation scheme axed (BBC News)
 - [crypto] Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 (BBC News)
@@ -35,6 +38,3 @@
 - [commodity] Exxon told senators a proposed oil windfall tax would raise fuel costs (Energy)
 - [crypto] Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK (Cointelegraph.com News)
 - [macro] UK electric vehicle sales target to be cut by government (BBC News)
-- [macro] What's at stake as Trump and Xi meet for the fourth time this year? (BBC News)
-- [macro] Pay growth fails to outstrip price rises for first time in more than three years (BBC News)
-- [macro] Hope and anguish as Indian miners remain trapped since Sunday (BBC News)
