@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T00:37:23.918884+00:00`
-- Market context score: `47.91`
-- News risk score: `42.6`
-- Macro risk score: `37.83`
-- Risk-on score: `34.5`
-- Articles: `41`
+- Generated: `2026-12-15T00:52:27.941318+00:00`
+- Market context score: `48.22`
+- News risk score: `42.88`
+- Macro risk score: `36.43`
+- Risk-on score: `34.91`
+- Articles: `45`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T00:30:00+00:00`
+- Day/swing latest: `2026-12-15T00:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `16`, risk hits `4`, risk headline rate `0.25`, policy hits `2`
-- macro: articles `22`, risk hits `11`, risk headline rate `0.4545`, policy hits `1`
+- macro: articles `26`, risk hits `12`, risk headline rate `0.4231`, policy hits `1`
 
 ## Headlines
 
+- [macro] How India became the world's 'protest capital' (BBC News)
+- [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
 - [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
 - [crypto] Trezor says more data leaked from Skladon, affecting 114K customers (Cointelegraph.com News)
 - [commodity] Trump Media shareholders approve merger with cash-strapped nuclear fusion company (Energy)
 - [macro] Billionaire Warren Buffett leaves millions for longtime employees (BBC News)
+- [macro] Billionaire Warren Buffett leaves millions for longtime employees (BBC News)
 - [crypto] Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] A schoolboy killed a girl, then was declared insane. Her mum is suing for answers (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Massachusetts top court upholds ban on Kalshi sports contracts (Cointelegraph.com News)
-- [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
-- [macro] Morocco appoints first ambassador to Israel after Eisenkot becomes PM (BBC News)
-- [crypto] US regulator kicks off stablecoin licensing under new federal rules (Cointelegraph.com News)
