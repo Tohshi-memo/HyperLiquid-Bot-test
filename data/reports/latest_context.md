@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-14T23:52:28.677239+00:00`
-- Market context score: `46.8`
-- News risk score: `41.8`
-- Macro risk score: `37.74`
-- Risk-on score: `31.33`
-- Articles: `43`
+- Generated: `2026-12-15T00:07:25.489788+00:00`
+- Market context score: `47.55`
+- News risk score: `41.36`
+- Macro risk score: `35.89`
+- Risk-on score: `31.93`
+- Articles: `45`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-14T23:45:00+00:00`
+- Day/swing latest: `2026-12-15T00:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- commodity: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
-- macro: articles `22`, risk hits `11`, risk headline rate `0.4545`, policy hits `1`
+- macro: articles `23`, risk hits `11`, risk headline rate `0.4348`, policy hits `1`
 
 ## Headlines
 
+- [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
 - [crypto] Trezor says more data leaked from Skladon, affecting 114K customers (Cointelegraph.com News)
+- [commodity] Trump Media shareholders approve merger with cash-strapped nuclear fusion company (Energy)
 - [macro] Billionaire Warren Buffett leaves millions for longtime employees (BBC News)
 - [crypto] Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Teenager pleads not guilty to murder of chef in New York subway attack (BBC News)
 - [macro] Morocco appoints first ambassador to Israel after Eisenkot becomes PM (BBC News)
 - [crypto] US regulator kicks off stablecoin licensing under new federal rules (Cointelegraph.com News)
-- [commodity] Texas data centers could triple state electric grid demand and take up land nearly the size of Austin (Energy)
-- [crypto] US disrupts Akira ransomware network following $3M USDT seizure (Cointelegraph.com News)
