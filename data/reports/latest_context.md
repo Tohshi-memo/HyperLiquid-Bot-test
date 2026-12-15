@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T04:07:26.946716+00:00`
-- Market context score: `37.7`
-- News risk score: `44.24`
-- Macro risk score: `36.66`
-- Risk-on score: `12.77`
-- Articles: `38`
+- Generated: `2026-12-15T04:22:34.005909+00:00`
+- Market context score: `38.18`
+- News risk score: `43.77`
+- Macro risk score: `35.72`
+- Risk-on score: `13.08`
+- Articles: `39`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T04:00:00+00:00`
+- Day/swing latest: `2026-12-15T04:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
-- macro: articles `22`, risk hits `11`, risk headline rate `0.4545`, policy hits `0`
+- macro: articles `23`, risk hits `11`, risk headline rate `0.4348`, policy hits `0`
 
 ## Headlines
 
+- [macro] US signs trade deals with Vietnam and India at G20 (BBC News)
 - [macro] China's economy shows continued weakness in November as key economic indicators disappoint (Economy)
 - [macro] First major redesign of euro banknotes revealed (BBC News)
 - [macro] Guterres laments deepening conflict and division in farewell to United Nations (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
 - [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
 - [crypto] Trezor says more data leaked from Skladon, affecting 114K customers (Cointelegraph.com News)
-- [commodity] Trump Media shareholders approve merger with cash-strapped nuclear fusion company (Energy)
