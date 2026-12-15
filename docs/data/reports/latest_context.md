@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T09:52:25.300691+00:00`
-- Market context score: `43.67`
-- News risk score: `46.18`
+- Generated: `2026-12-15T10:07:29.438783+00:00`
+- Market context score: `42.72`
+- News risk score: `48.68`
 - Macro risk score: `28.36`
 - Risk-on score: `24.55`
-- Articles: `31`
+- Articles: `32`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T09:45:00+00:00`
+- Day/swing latest: `2026-12-15T10:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `9`, risk hits `5`, risk headline rate `0.4444`, policy hits `0`
+- crypto: articles `10`, risk hits `6`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `21`, risk hits `6`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK (Cointelegraph.com News)
 - [macro] Car finance compensation delay fears after key scheme is abandoned (BBC News)
 - [macro] UK electric vehicle sales target to be cut by government (BBC News)
 - [macro] Pay growth fails to outstrip price rises for first time in more than three years (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Ghana's controversial anti-LGBT bill heads to president for approval (BBC News)
 - [crypto] Bitcoin falls below $45K as tech sell-off spreads to Asia (Cointelegraph.com News)
 - [macro] 'Some of them I do not like', Trump on G20 leaders (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
