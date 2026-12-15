@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T20:37:32.968252+00:00`
-- Market context score: `45.43`
-- News risk score: `44.42`
-- Macro risk score: `24.08`
-- Risk-on score: `25.35`
-- Articles: `52`
+- Generated: `2026-12-15T20:52:33.105921+00:00`
+- Market context score: `43.81`
+- News risk score: `45.8`
+- Macro risk score: `24.8`
+- Risk-on score: `23.17`
+- Articles: `51`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T20:30:00+00:00`
+- Day/swing latest: `2026-12-15T20:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `21`, risk hits `11`, risk headline rate `0.381`, policy hits `5`
-- macro: articles `28`, risk hits `4`, risk headline rate `0.1429`, policy hits `0`
+- crypto: articles `22`, risk hits `12`, risk headline rate `0.4091`, policy hits `5`
+- macro: articles `26`, risk hits `4`, risk headline rate `0.1538`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bank of England lays out final terms for sterling stablecoins (Cointelegraph.com News)
 - [macro] Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive (BBC News)
 - [crypto] Ethereum tests faster staking exits as $2B in ETH awaits withdrawal (Cointelegraph.com News)
 - [macro] Trump agrees to answer questions under oath in BBC defamation lawsuit (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Watch: Crowds cross border in major Ukraine-Russia prisoner swap (BBC News)
 - [crypto] Google Cloud shuts down blockchain node services amid institutional push (Cointelegraph.com News)
-- [macro] Russia and Ukraine begin largest prisoner exchange of the war (BBC News)
