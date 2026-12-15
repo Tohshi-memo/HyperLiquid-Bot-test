@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-15T13:05:49.972097+00:00`
+- Generated: `2026-12-15T13:10:28.620549+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `7922578.66`
+- Polymarket 24h volume: `7918778.92`
 - Polymarket volume z-score: `-0.38`
 
 ## Top Polymarket Markets
 
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `662547.808762` | liquidity: `384956.25866457`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `613292.058258` | liquidity: `388600.57874457`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `464370.632874` | liquidity: `188850.518776`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `455346.342146` | liquidity: `229932.863353012`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `354307.585966` | liquidity: `709704.679165026`
-- Will Jean-Luc Mélenchon win the 2027 French presidential election? | 24h volume: `299658.133498` | liquidity: `970719.50302508`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `222614.090576` | liquidity: `62037.861612105`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `209573.0803` | liquidity: `106368.315283111`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `662376.778762` | liquidity: `385117.93456457`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `613292.058258` | liquidity: `400040.27794457`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `464370.632874` | liquidity: `188849.953736`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `455346.342146` | liquidity: `229930.881353012`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `354123.045966` | liquidity: `709702.680165026`
+- Will Jean-Luc Mélenchon win the 2027 French presidential election? | 24h volume: `300658.133498` | liquidity: `960625.10622508`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `222614.090576` | liquidity: `62257.321612105`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `209671.081868` | liquidity: `105417.236663021`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
