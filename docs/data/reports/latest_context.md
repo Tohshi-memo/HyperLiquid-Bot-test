@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T09:37:34.985524+00:00`
-- Market context score: `45.1`
-- News risk score: `44.28`
-- Macro risk score: `28.41`
-- Risk-on score: `26.12`
-- Articles: `33`
+- Generated: `2026-12-15T09:52:25.300691+00:00`
+- Market context score: `43.67`
+- News risk score: `46.18`
+- Macro risk score: `28.36`
+- Risk-on score: `24.55`
+- Articles: `31`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T09:30:00+00:00`
+- Day/swing latest: `2026-12-15T09:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `5`, risk headline rate `0.4`, policy hits `1`
-- macro: articles `22`, risk hits `6`, risk headline rate `0.2727`, policy hits `0`
+- crypto: articles `9`, risk hits `5`, risk headline rate `0.4444`, policy hits `0`
+- macro: articles `21`, risk hits `6`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [macro] Car finance compensation delay fears after key scheme is abandoned (BBC News)
 - [macro] UK electric vehicle sales target to be cut by government (BBC News)
 - [macro] Pay growth fails to outstrip price rises for first time in more than three years (BBC News)
-- [macro] Car finance compensation scheme abandoned after watchdog errors (BBC News)
 - [macro] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 (BBC News)
 - [macro] Hope and anguish as Indian miners remain trapped since Sunday (BBC News)
 - [crypto] Quantum computers are prone to errors. Researchers may have a way to fix that. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
