@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T00:52:27.941318+00:00`
-- Market context score: `48.22`
-- News risk score: `42.88`
-- Macro risk score: `36.43`
-- Risk-on score: `34.91`
-- Articles: `45`
+- Generated: `2026-12-15T01:07:29.392561+00:00`
+- Market context score: `47.46`
+- News risk score: `43.58`
+- Macro risk score: `37.32`
+- Risk-on score: `34.14`
+- Articles: `43`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T00:45:00+00:00`
+- Day/swing latest: `2026-12-15T01:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `4`, risk headline rate `0.25`, policy hits `2`
-- macro: articles `26`, risk hits `12`, risk headline rate `0.4231`, policy hits `1`
+- crypto: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `2`
+- macro: articles `25`, risk hits `12`, risk headline rate `0.44`, policy hits `1`
 
 ## Headlines
 
+- [macro] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC News)
 - [macro] How India became the world's 'protest capital' (BBC News)
 - [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
 - [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Billionaire Warren Buffett leaves millions for longtime employees (BBC News)
 - [crypto] Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] A schoolboy killed a girl, then was declared insane. Her mum is suing for answers (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
