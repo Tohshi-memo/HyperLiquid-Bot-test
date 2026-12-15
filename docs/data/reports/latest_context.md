@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T01:52:29.501217+00:00`
-- Market context score: `43.66`
-- News risk score: `44.97`
-- Macro risk score: `34.82`
-- Risk-on score: `25.93`
-- Articles: `42`
+- Generated: `2026-12-15T02:07:33.746700+00:00`
+- Market context score: `48.21`
+- News risk score: `42.58`
+- Macro risk score: `34.83`
+- Risk-on score: `34.02`
+- Articles: `41`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T01:45:00+00:00`
+- Day/swing latest: `2026-12-15T02:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
+- crypto: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
 - macro: articles `24`, risk hits `11`, risk headline rate `0.4167`, policy hits `0`
 
 ## Headlines
 
-- [crypto] Coalition of 24 US states sue to block CFTC’s new prediction market rule (Cointelegraph.com News)
+- [crypto] US states sue to block CFTC’s new prediction market rule (Cointelegraph.com News)
 - [macro] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC News)
 - [macro] How India became the world's 'protest capital' (BBC News)
 - [macro] Will the Nvidia scandal help rival chip makers? (BBC News)
