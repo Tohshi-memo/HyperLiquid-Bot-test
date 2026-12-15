@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T08:37:28.050650+00:00`
+- Generated: `2026-12-15T08:52:28.071615+00:00`
 - Market context score: `43.78`
 - News risk score: `46.38`
 - Macro risk score: `27.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T08:30:00+00:00`
+- Day/swing latest: `2026-12-15T08:45:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Pay growth fails to outstrip price rises for first time in more than three years (BBC News)
 - [macro] Car finance compensation scheme abandoned after watchdog errors (BBC News)
 - [macro] Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 (BBC News)
-- [macro] Pay growth fails to outstrip price rises for first time in more than three years (BBC News)
 - [macro] Hope and anguish as Indian miners remain trapped since Sunday (BBC News)
 - [crypto] Quantum computers are prone to errors. Researchers may have a way to fix that. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Ghana's controversial anti-LGBT bill heads to president for approval (BBC News)
