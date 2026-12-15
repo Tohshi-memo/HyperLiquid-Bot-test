@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T22:22:44.175060+00:00`
+- Generated: `2026-12-15T22:37:26.694049+00:00`
 - Market context score: `43.02`
 - News risk score: `46.59`
 - Macro risk score: `24.7`
 - Risk-on score: `22.05`
 - Articles: `53`
-- Polymarket markets: `387`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T22:15:00+00:00`
+- Day/swing latest: `2026-12-15T22:30:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin dormant for 15 years moves at record pace: Galaxy (Cointelegraph.com News)
 - [crypto] WisdomTree secures SEC relief for tokenized ETF shares (Cointelegraph.com News)
 - [macro] Russia and Ukraine begin largest prisoner exchange of the war (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive (BBC News)
 - [crypto] Ethereum tests faster staking exits as $2B in ETH awaits withdrawal (Cointelegraph.com News)
 - [macro] Trump agrees to answer questions under oath in BBC defamation lawsuit (BBC News)
-- [crypto] US stablecoin rules could push Circle and SoFi toward Treasurys (Cointelegraph.com News)
