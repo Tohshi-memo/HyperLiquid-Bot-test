@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-15T06:55:29.366793+00:00`
+- Generated: `2026-12-15T07:00:33.522017+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6828399.77`
+- Polymarket 24h volume: `6861083.65`
 - Polymarket volume z-score: `-0.5`
 
 ## Top Polymarket Markets
 
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `534093.589969` | liquidity: `786496.9470466`
-- Will Tulsi Gabbard win the 2028 US Presidential Election? | 24h volume: `475260.25` | liquidity: `1070202.33205`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `401326.907207` | liquidity: `193553.905135007`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `393697.131164` | liquidity: `236227.11358402`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `381804.526332` | liquidity: `970681.51848585`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `341544.053406` | liquidity: `568661.427175022`
-- Will the Iranian regime fall before 2027? | 24h volume: `261260.200973` | liquidity: `584852.402965362`
-- Iran full airspace closure by December 15, 2026? | 24h volume: `210081.633574` | liquidity: `72668.065014`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `542988.146045` | liquidity: `781905.13046986`
+- Will Tulsi Gabbard win the 2028 US Presidential Election? | 24h volume: `475260.25` | liquidity: `1070212.90705`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `401908.157207` | liquidity: `192807.856165007`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `393697.131164` | liquidity: `236226.83828402`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `381883.466332` | liquidity: `965952.63358585`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `341965.893406` | liquidity: `568427.357485022`
+- Will the Iranian regime fall before 2027? | 24h volume: `261260.200973` | liquidity: `584838.232885362`
+- Iran full airspace closure by December 15, 2026? | 24h volume: `210081.633574` | liquidity: `70415.037964`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
