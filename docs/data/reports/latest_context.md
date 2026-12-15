@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T02:07:33.746700+00:00`
+- Generated: `2026-12-15T02:22:27.719021+00:00`
 - Market context score: `48.21`
 - News risk score: `42.58`
 - Macro risk score: `34.83`
 - Risk-on score: `34.02`
 - Articles: `41`
-- Polymarket markets: `388`
+- Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T02:00:00+00:00`
+- Day/swing latest: `2026-12-15T02:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] China's economy shows continued weakness in November as key economic indicators disappoint (Economy)
 - [crypto] US states sue to block CFTC’s new prediction market rule (Cointelegraph.com News)
 - [macro] Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' (BBC News)
 - [macro] How India became the world's 'protest capital' (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] Trump Media shareholders approve merger with cash-strapped nuclear fusion company (Energy)
 - [macro] Billionaire Warren Buffett leaves millions for longtime employees (BBC News)
 - [macro] Billionaire Warren Buffett leaves millions for longtime employees (BBC News)
-- [crypto] Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
