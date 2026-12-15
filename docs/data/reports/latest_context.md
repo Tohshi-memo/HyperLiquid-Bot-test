@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-15T17:52:32.209585+00:00`
+- Generated: `2026-12-15T18:07:29.439650+00:00`
 - Market context score: `47.16`
 - News risk score: `43.48`
 - Macro risk score: `25.57`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-15T17:45:00+00:00`
+- Day/swing latest: `2026-12-15T18:00:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [commodity] Gas prices fall to the lowest since early March but are stubbornly high for mid-December (Energy)
 - [macro] Trump agrees to answer questions under oath in BBC defamation lawsuit (BBC News)
 - [crypto] WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Google Cloud shuts down blockchain node services amid institutional push (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] AfD premier plans office to organise 'remigration' from eastern German state (BBC News)
 - [macro] The economy isn't doing Main Street many favors (Economy)
-- [macro] Belgium confirms raids on houses linked to DR Congo president (BBC News)
