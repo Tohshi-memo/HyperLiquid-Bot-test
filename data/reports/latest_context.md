@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T17:07:43.422737+00:00`
+- Generated: `2026-12-16T17:22:51.823195+00:00`
 - Market context score: `50.07`
 - News risk score: `38.39`
 - Macro risk score: `36.38`
 - Risk-on score: `35.21`
 - Articles: `39`
-- Polymarket markets: `389`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T17:00:00+00:00`
+- Day/swing latest: `2026-12-16T17:15:00+00:00`
 
 ## News Categories
 
@@ -37,4 +37,4 @@
 - [macro] Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
-- [macro] France's National Rally rejects call not to attend Auschwitz survivor tribute (BBC News)
+- [macro] France's National Rally criticised over plan to attend tribute to Auschwitz survivor (BBC News)
