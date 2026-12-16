@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T09:37:45.271325+00:00`
-- Market context score: `55.88`
-- News risk score: `32.68`
-- Macro risk score: `30.86`
-- Risk-on score: `41.21`
-- Articles: `20`
+- Generated: `2026-12-16T09:52:37.690137+00:00`
+- Market context score: `59.23`
+- News risk score: `27.76`
+- Macro risk score: `31.0`
+- Risk-on score: `44.55`
+- Articles: `19`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T09:30:00+00:00`
+- Day/swing latest: `2026-12-16T09:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `1`
+- crypto: articles `8`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 - macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `1`
 
 ## Headlines
 
+- [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
 - [macro] UK inflation rate remains at 3.6% (BBC News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
 - [crypto] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (Cointelegraph.com News)
@@ -34,6 +35,5 @@
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
 - [macro] Avengers Doomsday: Reviews pan Marvel's hyped reunion (BBC News)
 - [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
