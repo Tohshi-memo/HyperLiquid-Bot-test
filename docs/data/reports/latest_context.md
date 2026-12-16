@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T09:07:42.768477+00:00`
-- Market context score: `50.19`
-- News risk score: `37.49`
-- Macro risk score: `34.17`
-- Risk-on score: `33.88`
-- Articles: `23`
-- Polymarket markets: `388`
+- Generated: `2026-12-16T09:22:31.142845+00:00`
+- Market context score: `54.07`
+- News risk score: `34.43`
+- Macro risk score: `34.38`
+- Risk-on score: `40.0`
+- Articles: `21`
+- Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T09:00:00+00:00`
+- Day/swing latest: `2026-12-16T09:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `1`
+- crypto: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `1`
 - macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
-- [crypto] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (Cointelegraph.com News)
 - [macro] UK inflation rate remains at 3.6% (BBC News)
-- [crypto] Zcash updates Zebra, clears key hurdle for quantum-resistant payments (Cointelegraph.com News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
+- [crypto] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (Cointelegraph.com News)
+- [crypto] Zcash updates Zebra, clears key hurdle for quantum-resistant payments (Cointelegraph.com News)
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
