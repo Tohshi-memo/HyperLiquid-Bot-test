@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T08:07:34.634007+00:00`
-- Market context score: `47.62`
-- News risk score: `40.4`
-- Macro risk score: `29.55`
-- Risk-on score: `28.88`
-- Articles: `21`
-- Polymarket markets: `389`
+- Generated: `2026-12-16T08:22:28.405941+00:00`
+- Market context score: `46.21`
+- News risk score: `41.58`
+- Macro risk score: `34.17`
+- Risk-on score: `28.48`
+- Articles: `23`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T08:00:00+00:00`
+- Day/swing latest: `2026-12-16T08:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `1`
-- macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `0`
+- crypto: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `1`
+- macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [macro] UK inflation rate remains at 3.6% (BBC News)
+- [crypto] Zcash updates Zebra, clears key hurdle for quantum-resistant payments (Cointelegraph.com News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
@@ -35,5 +37,3 @@
 - [macro] Doomsday for Doomsday: Critics pan Marvel's Avengers reunion (BBC News)
 - [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
 - [crypto] Ava Labs CEO denies promoting prediction markets amid Turkey probe (Cointelegraph.com News)
-- [crypto] Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal (BBC News)
