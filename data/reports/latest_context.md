@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T02:37:25.359740+00:00`
+- Generated: `2026-12-16T02:52:29.120525+00:00`
 - Market context score: `41.96`
 - News risk score: `45.55`
 - Macro risk score: `24.82`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T02:30:00+00:00`
+- Day/swing latest: `2026-12-16T02:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Trump closes G20 summit by defending relationship with Putin (BBC News)
 - [crypto] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says (Cointelegraph.com News)
 - [macro] G20 exposes rifts between Trump and allies on Russia (BBC News)
 - [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin dormant for 15 years moves at record pace: Galaxy (Cointelegraph.com News)
 - [crypto] WisdomTree secures SEC relief for tokenized ETF shares (Cointelegraph.com News)
-- [macro] Russia and Ukraine begin largest prisoner exchange of the war (BBC News)
