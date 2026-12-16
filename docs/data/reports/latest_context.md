@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T19:22:38.243000+00:00`
+- Generated: `2026-12-16T19:37:31.330204+00:00`
 - Market context score: `47.49`
 - News risk score: `43.02`
 - Macro risk score: `37.16`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T19:15:00+00:00`
+- Day/swing latest: `2026-12-16T19:30:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Minnesota seeks arrest of immigration agent charged over Alex Pretti's death (BBC News)
+- [macro] Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says (BBC News)
 - [macro] US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC News)
 - [crypto] Gemini seeks $50M debt raise, flags potential Bitcoin sales (Cointelegraph.com News)
-- [macro] US immigration agent charged over death of Alex Pretti still being sought (BBC News)
 - [crypto] U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] For the first time in three years, bitcoin is falling harder than other coins (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] New BBC licence fee plan for every household set out by Nandy (BBC News)
 - [crypto] Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (Cointelegraph.com News)
 - [macro] US prosecutors re-file child sex abuse charges against actor Timothy Busfield (BBC News)
 - [macro] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry (Market Insider)
-- [macro] Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says (BBC News)
