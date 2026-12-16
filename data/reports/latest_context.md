@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T07:37:26.444393+00:00`
+- Generated: `2026-12-16T07:52:35.945419+00:00`
 - Market context score: `50.4`
 - News risk score: `37.67`
 - Macro risk score: `24.1`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T07:30:00+00:00`
+- Day/swing latest: `2026-12-16T07:45:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
 - [macro] The key questions Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [crypto] Ava Labs CEO denies promoting prediction markets amid Turkey probe (Cointelegraph.com News)
 - [crypto] Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal (BBC News)
-- [crypto] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says (Cointelegraph.com News)
