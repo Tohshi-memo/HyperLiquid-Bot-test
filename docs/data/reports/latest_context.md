@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T21:52:26.278798+00:00`
-- Market context score: `47.39`
-- News risk score: `41.74`
-- Macro risk score: `36.1`
-- Risk-on score: `31.98`
-- Articles: `47`
+- Generated: `2026-12-16T22:07:27.830227+00:00`
+- Market context score: `48.75`
+- News risk score: `41.52`
+- Macro risk score: `35.16`
+- Risk-on score: `34.46`
+- Articles: `48`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T21:45:00+00:00`
+- Day/swing latest: `2026-12-16T22:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `23`, risk hits `7`, risk headline rate `0.2174`, policy hits `3`
-- macro: articles `23`, risk hits `10`, risk headline rate `0.3913`, policy hits `0`
+- macro: articles `24`, risk hits `10`, risk headline rate `0.375`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
 - [macro] US Supreme Court to review E Jean Carroll judgement against Trump (BBC News)
+- [macro] Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (BBC News)
+- [crypto] Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (Cointelegraph.com News)
 - [macro] New BBC licence fee plan for every household set out by culture secretary (BBC News)
 - [crypto] Commodity markets split on 24/7 trading as crypto platforms gain ground (Cointelegraph.com News)
 - [macro] 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico (BBC News)
+- [macro] Google to pay record $1bn over 'pushing' AI tools on children and schools (BBC News)
 - [crypto] Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says (BBC News)
 - [crypto] Drift Foundation says recovery efforts will continue despite Velocity closure (Cointelegraph.com News)
-- [macro] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry (Market Insider)
-- [macro] Minnesota seeks arrest of immigration agent charged over Alex Pretti's death (BBC News)
-- [macro] US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC News)
