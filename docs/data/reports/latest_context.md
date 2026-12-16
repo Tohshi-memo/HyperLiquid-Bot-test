@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T14:22:58.276677+00:00`
+- Generated: `2026-12-16T14:38:13.913319+00:00`
 - Market context score: `53.5`
 - News risk score: `34.32`
 - Macro risk score: `33.38`
 - Risk-on score: `38.25`
 - Articles: `37`
-- Polymarket markets: `389`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T14:15:00+00:00`
+- Day/swing latest: `2026-12-16T14:30:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
+- [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
 - [macro] Travelodge criticised for ending bookings for rough sleepers (BBC News)
 - [macro] Florida couple charged after pet raccoon kills baby at nursery (BBC News)
 - [crypto] Bitcoin's obituaries are back, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy (FRB: Speeches)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti (BBC News)
-- [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
 - [crypto] Ethereum staking holds up despite 1.5M ETH exit queue: Figment (Cointelegraph.com News)
 - [crypto] Turkey makes first known arrests over promotion of crypto prediction markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] AI paper claims cryptographic advance, poses no immediate Bitcoin threat (Cointelegraph.com News)
