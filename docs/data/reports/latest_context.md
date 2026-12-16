@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T13:22:26.502850+00:00`
+- Generated: `2026-12-16T13:37:25.247711+00:00`
 - Market context score: `54.62`
 - News risk score: `33.17`
 - Macro risk score: `31.12`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T13:15:00+00:00`
+- Day/swing latest: `2026-12-16T13:30:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Travelodge criticised for ending bookings for rough sleepers (BBC News)
 - [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
 - [crypto] Ethereum staking holds up despite 1.5M ETH exit queue: Figment (Cointelegraph.com News)
 - [crypto] Turkey makes first known arrests over promotion of crypto prediction markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [macro] What is happening to UK prices? (BBC News)
 - [crypto] Ether's slump leaves Tether's USDT as crypto's second-largest token (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] The Range, Wilko and Homebase warn customer data accessed in latest cyber breach (BBC News)
-- [crypto] Live updates: Bitcoin set to re-test lows as stocks and dollar surge (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
