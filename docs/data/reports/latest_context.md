@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T13:37:25.247711+00:00`
-- Market context score: `54.62`
-- News risk score: `33.17`
-- Macro risk score: `31.12`
-- Risk-on score: `38.92`
-- Articles: `32`
+- Generated: `2026-12-16T13:52:28.324196+00:00`
+- Market context score: `51.88`
+- News risk score: `35.01`
+- Macro risk score: `34.86`
+- Risk-on score: `35.8`
+- Articles: `35`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T13:30:00+00:00`
+- Day/swing latest: `2026-12-16T13:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `17`, risk hits `4`, risk headline rate `0.1176`, policy hits `4`
-- macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `1`
+- macro: articles `18`, risk hits `6`, risk headline rate `0.3333`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
+- [macro] Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti (BBC News)
 - [macro] Travelodge criticised for ending bookings for rough sleepers (BBC News)
 - [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
 - [crypto] Ethereum staking holds up despite 1.5M ETH exit queue: Figment (Cointelegraph.com News)
@@ -35,5 +37,3 @@
 - [crypto] BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why cyber hacking is helping revive technology many thought obsolete (BBC News)
 - [macro] What is happening to UK prices? (BBC News)
-- [crypto] Ether's slump leaves Tether's USDT as crypto's second-largest token (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] The Range, Wilko and Homebase warn customer data accessed in latest cyber breach (BBC News)
