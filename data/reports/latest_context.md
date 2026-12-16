@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T10:37:33.049702+00:00`
-- Market context score: `57.85`
-- News risk score: `29.28`
-- Macro risk score: `33.87`
+- Generated: `2026-12-16T10:52:34.673755+00:00`
+- Market context score: `57.47`
+- News risk score: `29.84`
+- Macro risk score: `34.81`
 - Risk-on score: `43.85`
-- Articles: `22`
+- Articles: `23`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,22 +18,22 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T10:30:00+00:00`
+- Day/swing latest: `2026-12-16T10:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `9`, risk hits `0`, risk headline rate `0.0`, policy hits `2`
+- crypto: articles `10`, risk hits `0`, risk headline rate `0.0`, policy hits `4`
 - macro: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
 
 ## Headlines
 
+- [crypto] A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] The Range, Wilko and Homebase warn customer data accessed in latest cyber breach (BBC News)
 - [crypto] ZKsync votes to end mandatory tokenholder approval for protocol upgrades (Cointelegraph.com News)
 - [crypto] Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (Cointelegraph.com News)
-- [macro] The Range, Wilko and Homebase warn customer data accessed in latest cyber breach (BBC News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
 - [macro] UK inflation rate remains at 3.6% (BBC News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
 - [crypto] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (Cointelegraph.com News)
 - [crypto] Zcash updates Zebra, clears key hurdle for quantum-resistant payments (Cointelegraph.com News)
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
-- [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
