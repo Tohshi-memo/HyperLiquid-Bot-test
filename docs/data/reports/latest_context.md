@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T06:37:40.431618+00:00`
+- Generated: `2026-12-16T06:52:39.554428+00:00`
 - Market context score: `51.74`
 - News risk score: `35.92`
 - Macro risk score: `23.09`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T06:30:00+00:00`
+- Day/swing latest: `2026-12-16T06:45:00+00:00`
 
 ## News Categories
 
@@ -27,7 +27,7 @@
 
 ## Headlines
 
-- [macro] Government to propose mandatory £150 fee on all households to fund BBC (BBC News)
+- [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
 - [macro] The key questions Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
