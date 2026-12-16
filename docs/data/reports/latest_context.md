@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T02:52:29.120525+00:00`
-- Market context score: `41.96`
-- News risk score: `45.55`
-- Macro risk score: `24.82`
-- Risk-on score: `18.86`
-- Articles: `36`
+- Generated: `2026-12-16T03:07:25.565981+00:00`
+- Market context score: `42.66`
+- News risk score: `45.21`
+- Macro risk score: `21.29`
+- Risk-on score: `18.81`
+- Articles: `35`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T02:45:00+00:00`
+- Day/swing latest: `2026-12-16T03:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `15`, risk hits `10`, risk headline rate `0.4667`, policy hits `2`
-- macro: articles `20`, risk hits `4`, risk headline rate `0.2`, policy hits `0`
+- crypto: articles `14`, risk hits `10`, risk headline rate `0.5`, policy hits `1`
+- macro: articles `20`, risk hits `3`, risk headline rate `0.15`, policy hits `0`
 
 ## Headlines
 
+- [macro] Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal (BBC News)
 - [macro] Trump closes G20 summit by defending relationship with Putin (BBC News)
 - [crypto] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says (Cointelegraph.com News)
 - [macro] G20 exposes rifts between Trump and allies on Russia (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin dormant for 15 years moves at record pace: Galaxy (Cointelegraph.com News)
-- [crypto] WisdomTree secures SEC relief for tokenized ETF shares (Cointelegraph.com News)
