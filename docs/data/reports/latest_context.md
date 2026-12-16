@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T08:52:27.625896+00:00`
+- Generated: `2026-12-16T09:07:42.768477+00:00`
 - Market context score: `50.19`
 - News risk score: `37.49`
 - Macro risk score: `34.17`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T08:45:00+00:00`
+- Day/swing latest: `2026-12-16T09:00:00+00:00`
 
 ## News Categories
 
@@ -35,5 +35,5 @@
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
-- [macro] Doomsday for Doomsday: Critics pan Marvel's Avengers reunion (BBC News)
+- [macro] Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion (BBC News)
 - [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
