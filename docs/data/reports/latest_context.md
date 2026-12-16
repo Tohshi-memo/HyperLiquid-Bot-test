@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T04:22:25.581526+00:00`
-- Market context score: `45.33`
-- News risk score: `43.28`
-- Macro risk score: `22.9`
-- Risk-on score: `23.72`
-- Articles: `35`
+- Generated: `2026-12-16T04:37:34.588884+00:00`
+- Market context score: `46.14`
+- News risk score: `42.1`
+- Macro risk score: `22.86`
+- Risk-on score: `24.49`
+- Articles: `36`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T04:15:00+00:00`
+- Day/swing latest: `2026-12-16T04:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `10`, risk headline rate `0.4375`, policy hits `2`
+- crypto: articles `17`, risk hits `10`, risk headline rate `0.4118`, policy hits `2`
 - macro: articles `18`, risk hits `3`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
 - [crypto] Ava Labs CEO denies promoting prediction markets amid Turkey probe (Cointelegraph.com News)
 - [crypto] Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
 - [macro] Ballet helps children in Nairobi's biggest slum leap towards their dreams (BBC News)
 - [macro] They built a $200m migrant bail empire - now they face disturbing allegations of abuse (BBC News)
-- [macro] Tesco plans grocery deliveries by drone (BBC News)
