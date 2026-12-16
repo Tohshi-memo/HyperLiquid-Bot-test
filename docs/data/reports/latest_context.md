@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T01:52:27.714561+00:00`
-- Market context score: `42.16`
-- News risk score: `49.4`
-- Macro risk score: `26.42`
-- Risk-on score: `23.17`
-- Articles: `39`
+- Generated: `2026-12-16T02:07:26.627216+00:00`
+- Market context score: `41.16`
+- News risk score: `46.31`
+- Macro risk score: `26.36`
+- Risk-on score: `18.32`
+- Articles: `38`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T01:45:00+00:00`
+- Day/swing latest: `2026-12-16T02:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `15`, risk hits `11`, risk headline rate `0.5333`, policy hits `3`
-- macro: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
+- crypto: articles `15`, risk hits `10`, risk headline rate `0.4667`, policy hits `2`
+- macro: articles `21`, risk hits `4`, risk headline rate `0.1905`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says (Cointelegraph.com News)
 - [macro] G20 exposes rifts between Trump and allies on Russia (BBC News)
 - [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
 - [macro] Ballet helps children in Nairobi's biggest slum leap towards their dreams (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin dormant for 15 years moves at record pace: Galaxy (Cointelegraph.com News)
 - [crypto] WisdomTree secures SEC relief for tokenized ETF shares (Cointelegraph.com News)
 - [macro] Russia and Ukraine begin largest prisoner exchange of the war (BBC News)
-- [crypto] U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
