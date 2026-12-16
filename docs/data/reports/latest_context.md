@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T09:22:31.142845+00:00`
-- Market context score: `54.07`
-- News risk score: `34.43`
-- Macro risk score: `34.38`
-- Risk-on score: `40.0`
-- Articles: `21`
+- Generated: `2026-12-16T09:37:45.271325+00:00`
+- Market context score: `55.88`
+- News risk score: `32.68`
+- Macro risk score: `30.86`
+- Risk-on score: `41.21`
+- Articles: `20`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T09:15:00+00:00`
+- Day/swing latest: `2026-12-16T09:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `1`
-- macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `1`
+- macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `1`
 
 ## Headlines
 
@@ -35,5 +35,5 @@
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
-- [macro] Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion (BBC News)
+- [macro] Avengers Doomsday: Reviews pan Marvel's hyped reunion (BBC News)
 - [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
