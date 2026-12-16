@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T00:07:42.178751+00:00`
-- Market context score: `44.1`
-- News risk score: `45.68`
-- Macro risk score: `25.87`
-- Risk-on score: `24.12`
-- Articles: `41`
+- Generated: `2026-12-16T00:22:26.738653+00:00`
+- Market context score: `46.78`
+- News risk score: `43.77`
+- Macro risk score: `23.3`
+- Risk-on score: `27.5`
+- Articles: `44`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T00:00:00+00:00`
+- Day/swing latest: `2026-12-16T00:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `20`, risk hits `12`, risk headline rate `0.45`, policy hits `4`
-- macro: articles `19`, risk hits `3`, risk headline rate `0.1579`, policy hits `0`
+- crypto: articles `19`, risk hits `11`, risk headline rate `0.4211`, policy hits `3`
+- macro: articles `23`, risk hits `3`, risk headline rate `0.1304`, policy hits `0`
 
 ## Headlines
 
+- [macro] Tesco plans grocery deliveries by drone (BBC News)
+- [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin dormant for 15 years moves at record pace: Galaxy (Cointelegraph.com News)
 - [crypto] WisdomTree secures SEC relief for tokenized ETF shares (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [crypto] Aave proposal seeks to scale back token borrowing as risks outweigh revenue (Cointelegraph.com News)
 - [crypto] Bank of England lays out final terms for sterling stablecoins (Cointelegraph.com News)
 - [macro] Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive (BBC News)
-- [crypto] Ethereum tests faster staking exits as $2B in ETH awaits withdrawal (Cointelegraph.com News)
-- [macro] Trump agrees to answer questions under oath in BBC defamation lawsuit (BBC News)
