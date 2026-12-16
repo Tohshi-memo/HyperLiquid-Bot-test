@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T16:52:48.892806+00:00`
-- Market context score: `50.58`
-- News risk score: `37.88`
-- Macro risk score: `35.37`
-- Risk-on score: `35.53`
-- Articles: `40`
+- Generated: `2026-12-16T17:07:43.422737+00:00`
+- Market context score: `50.07`
+- News risk score: `38.39`
+- Macro risk score: `36.38`
+- Risk-on score: `35.21`
+- Articles: `39`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T16:45:00+00:00`
+- Day/swing latest: `2026-12-16T17:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `17`, risk hits `5`, risk headline rate `0.1765`, policy hits `3`
-- macro: articles `22`, risk hits `8`, risk headline rate `0.3636`, policy hits `1`
+- macro: articles `21`, risk hits `8`, risk headline rate `0.381`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
-- [macro] Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says (BBC News)
 - [macro] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case (BBC News)
+- [macro] Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says (BBC News)
 - [crypto] Bitcoin sinks below $43K as investors pull $780M from ETFs (Cointelegraph.com News)
 - [macro] Israel PM condemns 'racist' attacks on Arabs at anti-government protest (BBC News)
 - [crypto] 2026 in review: War in Iran, AI euphoria, and crypto capitulation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
