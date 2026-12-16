@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T03:37:30.823109+00:00`
-- Market context score: `45.59`
-- News risk score: `43.02`
-- Macro risk score: `22.39`
-- Risk-on score: `23.88`
-- Articles: `36`
+- Generated: `2026-12-16T03:52:26.894208+00:00`
+- Market context score: `45.33`
+- News risk score: `43.28`
+- Macro risk score: `22.9`
+- Risk-on score: `23.72`
+- Articles: `35`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,20 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T03:30:00+00:00`
+- Day/swing latest: `2026-12-16T03:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `16`, risk hits `10`, risk headline rate `0.4375`, policy hits `2`
-- macro: articles `19`, risk hits `3`, risk headline rate `0.1579`, policy hits `0`
+- macro: articles `18`, risk hits `3`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
 - [crypto] Ava Labs CEO denies promoting prediction markets amid Turkey probe (Cointelegraph.com News)
 - [crypto] Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal (BBC News)
-- [macro] Trump closes G20 summit by defending relationship with Putin (BBC News)
+- [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
 - [crypto] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says (Cointelegraph.com News)
 - [macro] G20 exposes rifts between Trump and allies on Russia (BBC News)
 - [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
