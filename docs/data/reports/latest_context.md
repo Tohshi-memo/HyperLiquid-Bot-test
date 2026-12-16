@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T22:37:45.175307+00:00`
-- Market context score: `46.71`
-- News risk score: `42.7`
-- Macro risk score: `36.64`
-- Risk-on score: `31.49`
-- Articles: `48`
+- Generated: `2026-12-16T22:52:27.386311+00:00`
+- Market context score: `46.68`
+- News risk score: `42.64`
+- Macro risk score: `36.14`
+- Risk-on score: `31.16`
+- Articles: `47`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T22:30:00+00:00`
+- Day/swing latest: `2026-12-16T22:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `22`, risk hits `7`, risk headline rate `0.2273`, policy hits `3`
+- crypto: articles `21`, risk hits `7`, risk headline rate `0.2381`, policy hits `1`
 - macro: articles `25`, risk hits `11`, risk headline rate `0.4`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [macro] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry (Market Insider)
 - [macro] Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Latvian security guard jailed for spying for Russia (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Commodity markets split on 24/7 trading as crypto platforms gain ground (Cointelegraph.com News)
 - [macro] 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico (BBC News)
 - [macro] Google to pay record $1bn over 'pushing' AI tools on children and schools (BBC News)
-- [crypto] Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
