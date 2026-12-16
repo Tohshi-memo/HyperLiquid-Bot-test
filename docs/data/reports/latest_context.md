@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T03:07:25.565981+00:00`
-- Market context score: `42.66`
-- News risk score: `45.21`
-- Macro risk score: `21.29`
-- Risk-on score: `18.81`
+- Generated: `2026-12-16T03:22:37.803793+00:00`
+- Market context score: `45.32`
+- News risk score: `44.36`
+- Macro risk score: `22.43`
+- Risk-on score: `24.43`
 - Articles: `35`
 - Polymarket markets: `387`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T03:00:00+00:00`
+- Day/swing latest: `2026-12-16T03:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `14`, risk hits `10`, risk headline rate `0.5`, policy hits `1`
-- macro: articles `20`, risk hits `3`, risk headline rate `0.15`, policy hits `0`
+- crypto: articles `15`, risk hits `10`, risk headline rate `0.4667`, policy hits `2`
+- macro: articles `19`, risk hits `3`, risk headline rate `0.1579`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal (BBC News)
 - [macro] Trump closes G20 summit by defending relationship with Putin (BBC News)
 - [crypto] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] They built a $200m migrant bail empire - now they face disturbing allegations of abuse (BBC News)
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Bitcoin dormant for 15 years moves at record pace: Galaxy (Cointelegraph.com News)
