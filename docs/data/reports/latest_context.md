@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T16:07:27.258118+00:00`
+- Generated: `2026-12-16T16:22:40.892729+00:00`
 - Market context score: `51.97`
 - News risk score: `37.52`
 - Macro risk score: `34.63`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T16:00:00+00:00`
+- Day/swing latest: `2026-12-16T16:15:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case (BBC News)
 - [macro] Israel PM condemns 'racist' attacks on Arabs at anti-government protest (BBC News)
 - [crypto] 2026 in review: War in Iran, AI euphoria, and crypto capitulation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Supreme Court agrees to hear Trump's appeal in E Jean Carroll case (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
 - [macro] France's National Rally rejects call not to attend Auschwitz survivor tribute (BBC News)
