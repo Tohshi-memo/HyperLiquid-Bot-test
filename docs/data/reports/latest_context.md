@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T10:07:29.931874+00:00`
-- Market context score: `56.92`
-- News risk score: `27.08`
-- Macro risk score: `29.63`
-- Risk-on score: `38.33`
-- Articles: `19`
+- Generated: `2026-12-16T10:22:28.276575+00:00`
+- Market context score: `54.78`
+- News risk score: `29.37`
+- Macro risk score: `34.03`
+- Risk-on score: `37.18`
+- Articles: `21`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T10:00:00+00:00`
+- Day/swing latest: `2026-12-16T10:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `7`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
-- macro: articles `12`, risk hits `3`, risk headline rate `0.25`, policy hits `1`
+- crypto: articles `8`, risk hits `0`, risk headline rate `0.0`, policy hits `2`
+- macro: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (Cointelegraph.com News)
+- [macro] The Range, Wilko and Homebase warn customer data accessed in latest cyber breach (BBC News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
 - [macro] UK inflation rate remains at 3.6% (BBC News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
@@ -35,5 +37,3 @@
 - [macro] Tesco plans grocery deliveries by drone (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Avengers Doomsday: Reviews pan Marvel's hyped reunion (BBC News)
-- [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
