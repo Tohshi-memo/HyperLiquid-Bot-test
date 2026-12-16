@@ -2,7 +2,7 @@
 
 Read this first to save AI quota. It tells the analysis which compact files are enough, and when a full JSON file is justified.
 
-- Updated: `2026-12-16T18:37:31.780136+00:00`
+- Updated: `2026-12-16T18:52:48.575187+00:00`
 - Asset price active records: `672`
 - Day/swing records: `12000`
 - Macro indicators: `11`
@@ -13,16 +13,16 @@ Read this first to save AI quota. It tells the analysis which compact files are 
 
 ## First Read Files
 
-- `data/reports/latest_ai_context_index.md` (2406 bytes): Human-readable map.
-- `data/processed/ai_context_index.json` (62158 bytes): Machine-readable map.
-- `data/reports/latest_canary_signals.md` (2395 bytes): Current canary signals.
-- `data/reports/latest_ai_analysis_brief.md` (875 bytes): BTC/ETH/HYPE/SOL compact stats.
+- `data/reports/latest_ai_context_index.md` (2374 bytes): Human-readable map.
+- `data/processed/ai_context_index.json` (62145 bytes): Machine-readable map.
+- `data/reports/latest_canary_signals.md` (2388 bytes): Current canary signals.
+- `data/reports/latest_ai_analysis_brief.md` (876 bytes): BTC/ETH/HYPE/SOL compact stats.
 - `data/reports/latest_macro_indicators.md` (1927 bytes): Macro rates, employment, inflation, dollar, and risk overview.
-- `data/processed/ai_analysis_pack.json` (50650 bytes): Compact strategy stats.
-- `data/reports/latest_asset_universe.md` (5735 bytes): Asset-class overview.
-- `data/reports/latest_asset_features.md` (2249 bytes): Individual asset screen.
-- `data/reports/latest_hip4_outcome.md` (10647 bytes): HIP-4 outcome market overview.
-- `data/reports/latest_relationship_scan.md` (3566 bytes): Mechanical relationship candidates.
+- `data/processed/ai_analysis_pack.json` (50598 bytes): Compact strategy stats.
+- `data/reports/latest_asset_universe.md` (5723 bytes): Asset-class overview.
+- `data/reports/latest_asset_features.md` (2252 bytes): Individual asset screen.
+- `data/reports/latest_hip4_outcome.md` (10648 bytes): HIP-4 outcome market overview.
+- `data/reports/latest_relationship_scan.md` (3563 bytes): Mechanical relationship candidates.
 - `data/reports/latest_sector_reactions.md` (4593 bytes): Delayed sector reaction overview.
 
 ## Asset Classes
