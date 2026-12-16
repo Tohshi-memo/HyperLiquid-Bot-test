@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T01:37:25.050998+00:00`
+- Generated: `2026-12-16T01:52:27.714561+00:00`
 - Market context score: `42.16`
 - News risk score: `49.4`
 - Macro risk score: `26.42`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T01:30:00+00:00`
+- Day/swing latest: `2026-12-16T01:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] G20 exposes rifts between Trump and allies on Russia (BBC News)
 - [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
 - [macro] Ballet helps children in Nairobi's biggest slum leap towards their dreams (BBC News)
 - [macro] They built a $200m migrant bail empire - now they face disturbing allegations of abuse (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] WisdomTree secures SEC relief for tokenized ETF shares (Cointelegraph.com News)
 - [macro] Russia and Ukraine begin largest prisoner exchange of the war (BBC News)
 - [crypto] U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Aave proposal seeks to scale back token borrowing as risks outweigh revenue (Cointelegraph.com News)
