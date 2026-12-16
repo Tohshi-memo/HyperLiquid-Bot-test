@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T16:22:40.892729+00:00`
+- Generated: `2026-12-16T16:37:40.850912+00:00`
 - Market context score: `51.97`
 - News risk score: `37.52`
 - Macro risk score: `34.63`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T16:15:00+00:00`
+- Day/swing latest: `2026-12-16T16:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Bitcoin sinks below $43K as investors pull $780M from ETFs (Cointelegraph.com News)
 - [macro] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case (BBC News)
 - [macro] Israel PM condemns 'racist' attacks on Arabs at anti-government protest (BBC News)
 - [crypto] 2026 in review: War in Iran, AI euphoria, and crypto capitulation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] France's National Rally rejects call not to attend Auschwitz survivor tribute (BBC News)
 - [macro] Travelodge criticised for ending bookings for rough sleepers (BBC News)
 - [macro] Florida couple charged after pet raccoon kills baby at nursery (BBC News)
-- [crypto] Bitcoin's obituaries are back, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
