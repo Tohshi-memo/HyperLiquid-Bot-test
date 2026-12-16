@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T05:07:29.865469+00:00`
-- Market context score: `45.42`
-- News risk score: `42.3`
-- Macro risk score: `26.52`
-- Risk-on score: `24.46`
-- Articles: `30`
+- Generated: `2026-12-16T05:22:23.339190+00:00`
+- Market context score: `45.88`
+- News risk score: `41.84`
+- Macro risk score: `25.61`
+- Risk-on score: `24.75`
+- Articles: `31`
 - Polymarket markets: `387`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T05:00:00+00:00`
+- Day/swing latest: `2026-12-16T05:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `16`, risk hits `9`, risk headline rate `0.375`, policy hits `2`
-- macro: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
+- macro: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `0`
 
 ## Headlines
 
+- [macro] Doomsday for Doomsday: Critics pan Marvel's Avengers reunion (BBC News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
 - [crypto] Crypto insurers could scrutinize post-quantum plans at next renewals (Cointelegraph.com News)
 - [crypto] Ava Labs CEO denies promoting prediction markets amid Turkey probe (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] G20 exposes rifts between Trump and allies on Russia (BBC News)
 - [macro] Japan exports growth in November sharply misses estimates, imports overshoot expectations (Economy)
 - [macro] Ballet helps children in Nairobi's biggest slum leap towards their dreams (BBC News)
-- [macro] They built a $200m migrant bail empire - now they face disturbing allegations of abuse (BBC News)
