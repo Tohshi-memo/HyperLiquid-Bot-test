@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T15:52:25.415696+00:00`
-- Market context score: `54.22`
-- News risk score: `34.71`
-- Macro risk score: `32.86`
-- Risk-on score: `40.0`
-- Articles: `35`
+- Generated: `2026-12-16T16:07:27.258118+00:00`
+- Market context score: `51.97`
+- News risk score: `37.52`
+- Macro risk score: `34.63`
+- Risk-on score: `38.04`
+- Articles: `38`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T15:45:00+00:00`
+- Day/swing latest: `2026-12-16T16:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `15`, risk hits `4`, risk headline rate `0.1333`, policy hits `3`
-- macro: articles `19`, risk hits `6`, risk headline rate `0.3158`, policy hits `1`
+- crypto: articles `17`, risk hits `5`, risk headline rate `0.1765`, policy hits `3`
+- macro: articles `20`, risk hits `7`, risk headline rate `0.35`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [macro] Israel PM condemns 'racist' attacks on Arabs at anti-government protest (BBC News)
+- [crypto] 2026 in review: War in Iran, AI euphoria, and crypto capitulation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Supreme Court agrees to hear Trump's appeal in E Jean Carroll case (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [macro] US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap (BBC News)
@@ -35,6 +38,3 @@
 - [macro] Travelodge criticised for ending bookings for rough sleepers (BBC News)
 - [macro] Florida couple charged after pet raccoon kills baby at nursery (BBC News)
 - [crypto] Bitcoin's obituaries are back, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [policy] Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy (FRB: Speeches)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti (BBC News)
