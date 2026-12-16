@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T11:07:37.602287+00:00`
+- Generated: `2026-12-16T11:22:27.071599+00:00`
 - Market context score: `53.48`
 - News risk score: `33.82`
 - Macro risk score: `34.63`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T11:00:00+00:00`
+- Day/swing latest: `2026-12-16T11:15:00+00:00`
 
 ## News Categories
 
@@ -33,7 +33,7 @@
 - [crypto] ZKsync votes to end mandatory tokenholder approval for protocol upgrades (Cointelegraph.com News)
 - [crypto] Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (Cointelegraph.com News)
 - [macro] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not (BBC News)
-- [macro] UK inflation rate remains at 3.6% (BBC News)
+- [macro] UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs (BBC News)
 - [macro] Government to propose £150 fee on all households to fund BBC (BBC News)
 - [crypto] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (Cointelegraph.com News)
 - [crypto] Zcash updates Zebra, clears key hurdle for quantum-resistant payments (Cointelegraph.com News)
