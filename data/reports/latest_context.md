@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T22:22:28.948571+00:00`
-- Market context score: `47.92`
-- News risk score: `42.49`
-- Macro risk score: `36.61`
-- Risk-on score: `33.97`
-- Articles: `49`
+- Generated: `2026-12-16T22:37:45.175307+00:00`
+- Market context score: `46.71`
+- News risk score: `42.7`
+- Macro risk score: `36.64`
+- Risk-on score: `31.49`
+- Articles: `48`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T22:15:00+00:00`
+- Day/swing latest: `2026-12-16T22:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `23`, risk hits `7`, risk headline rate `0.2174`, policy hits `3`
+- crypto: articles `22`, risk hits `7`, risk headline rate `0.2273`, policy hits `3`
 - macro: articles `25`, risk hits `11`, risk headline rate `0.4`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [macro] Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (BBC News)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Latvian security guard jailed for spying for Russia (BBC News)
 - [macro] US Supreme Court to review E Jean Carroll judgement against Trump (BBC News)
-- [macro] Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (BBC News)
 - [crypto] Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (Cointelegraph.com News)
 - [macro] New BBC licence fee plan for every household set out by culture secretary (BBC News)
 - [crypto] Commodity markets split on 24/7 trading as crypto platforms gain ground (Cointelegraph.com News)
 - [macro] 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico (BBC News)
 - [macro] Google to pay record $1bn over 'pushing' AI tools on children and schools (BBC News)
 - [crypto] Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says (BBC News)
