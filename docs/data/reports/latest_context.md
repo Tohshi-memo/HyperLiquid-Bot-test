@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T21:37:30.762679+00:00`
+- Generated: `2026-12-16T21:52:26.278798+00:00`
 - Market context score: `47.39`
 - News risk score: `41.74`
 - Macro risk score: `36.1`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T21:30:00+00:00`
+- Day/swing latest: `2026-12-16T21:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
+- [macro] US Supreme Court to review E Jean Carroll judgement against Trump (BBC News)
 - [macro] New BBC licence fee plan for every household set out by culture secretary (BBC News)
-- [macro] US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case (BBC News)
 - [crypto] Commodity markets split on 24/7 trading as crypto platforms gain ground (Cointelegraph.com News)
 - [macro] 'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico (BBC News)
 - [crypto] Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
