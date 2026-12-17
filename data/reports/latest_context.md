@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T15:07:35.054441+00:00`
+- Generated: `2026-12-17T15:22:51.583481+00:00`
 - Market context score: `50.43`
 - News risk score: `36.71`
 - Macro risk score: `29.94`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T15:00:00+00:00`
+- Day/swing latest: `2026-12-17T15:15:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] European Central Bank follows Fed with rate hike after surprise UK hold (Economy)
 - [macro] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says (BBC News)
 - [macro] Seven missing after fire breaks out on tanker off Djibouti's coast (BBC News)
 - [macro] Interest rates held at 4% in knife-edge vote but February rise possible (BBC News)
-- [macro] European Central Bank follows Fed with rate hike after surprise UK hold (Economy)
 - [macro] Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC News)
 - [macro] TikTok fined €1.9bn and told to stop 'addictive features' (BBC News)
 - [macro] TikTok fined €1.9bn and told to stop 'addictive features' (BBC News)
