@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T18:22:28.720417+00:00`
+- Generated: `2026-12-17T18:37:29.549722+00:00`
 - Market context score: `46.8`
 - News risk score: `41.92`
 - Macro risk score: `36.44`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T18:15:00+00:00`
+- Day/swing latest: `2026-12-17T18:30:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [macro] Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again (BBC News)
 - [crypto] Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nigeria hit by nationwide blackouts after power grid collapse (BBC News)
 - [crypto] Bitcoin holds above $45K as tech stocks rally, ECB raises rates (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Crypto for Advisors: Payments, trust and AI: the year in digital assets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Oil prices surge 3% as Iran escalates attacks on Middle East tankers (Energy)
-- [policy] Federal Reserve Board issues enforcement action with former employee of Heritage State Bank (FRB: Press Release - All Releases)
