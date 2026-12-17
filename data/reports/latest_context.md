@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T14:52:48.854211+00:00`
-- Market context score: `54.37`
-- News risk score: `35.64`
-- Macro risk score: `28.29`
-- Risk-on score: `39.38`
-- Articles: `41`
+- Generated: `2026-12-17T15:07:35.054441+00:00`
+- Market context score: `50.43`
+- News risk score: `36.71`
+- Macro risk score: `29.94`
+- Risk-on score: `32.15`
+- Articles: `42`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T14:45:00+00:00`
+- Day/swing latest: `2026-12-17T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
-- macro: articles `25`, risk hits `8`, risk headline rate `0.24`, policy hits `8`
+- macro: articles `26`, risk hits `9`, risk headline rate `0.2692`, policy hits `8`
 
 ## Headlines
 
+- [macro] Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says (BBC News)
 - [macro] Seven missing after fire breaks out on tanker off Djibouti's coast (BBC News)
 - [macro] Interest rates held at 4% in knife-edge vote but February rise possible (BBC News)
 - [macro] European Central Bank follows Fed with rate hike after surprise UK hold (Economy)
@@ -35,6 +36,5 @@
 - [macro] TikTok fined €1.9bn and told to stop 'addictive features' (BBC News)
 - [macro] TikTok fined €1.9bn and told to stop 'addictive features' (BBC News)
 - [crypto] Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (Cointelegraph.com News)
+- [macro] Pilots were warned of bad weather before fatal Florida jet crash (BBC News)
 - [macro] What's happening to UK interest rates and what does it mean for mortgages? (BBC News)
-- [macro] Israel's new government condemned for advancing plans for 3,000 settler homes (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
