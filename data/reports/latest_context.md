@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T20:22:37.780312+00:00`
-- Market context score: `46.32`
-- News risk score: `40.62`
-- Macro risk score: `34.91`
-- Risk-on score: `28.2`
-- Articles: `45`
+- Generated: `2026-12-17T20:37:56.612876+00:00`
+- Market context score: `44.7`
+- News risk score: `41.91`
+- Macro risk score: `36.89`
+- Risk-on score: `26.43`
+- Articles: `46`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T20:15:00+00:00`
+- Day/swing latest: `2026-12-17T20:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `19`, risk hits `5`, risk headline rate `0.2105`, policy hits `3`
 - macro: articles `23`, risk hits `6`, risk headline rate `0.2174`, policy hits `8`
-- policy: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `4`
+- policy: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `6`
 
 ## Headlines
 
+- [policy] Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy (FRB: Press Release - All Releases)
 - [crypto] S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (Cointelegraph.com News)
 - [commodity] Oil prices surge 4% as Iran escalates attacks on Middle East tankers (Energy)
 - [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nigeria hit by nationwide blackouts after power grid collapse (BBC News)
 - [crypto] Bitcoin holds above $45K as tech stocks rally, ECB raises rates (Cointelegraph.com News)
-- [crypto] Crypto lobby resets Washington strategy as Democrats take Congress (Cointelegraph.com News)
