@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T10:52:28.669989+00:00`
-- Market context score: `51.33`
-- News risk score: `36.04`
-- Macro risk score: `25.32`
-- Risk-on score: `31.83`
-- Articles: `38`
+- Generated: `2026-12-17T11:07:30.674306+00:00`
+- Market context score: `52.82`
+- News risk score: `38.25`
+- Macro risk score: `25.25`
+- Risk-on score: `37.0`
+- Articles: `40`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T10:45:00+00:00`
+- Day/swing latest: `2026-12-17T11:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
 - macro: articles `28`, risk hits `8`, risk headline rate `0.2143`, policy hits `4`
 
 ## Headlines
 
+- [crypto] Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says (BBC News)
+- [macro] South Africa criticises Nigeria and Kenya over silence at G20 exclusion (BBC News)
+- [crypto] EU adopts 22nd Russia sanctions package targeting crypto firms (Cointelegraph.com News)
 - [macro] Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC News)
 - [crypto] Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nigeria hit by nationwide blackout after power grid collapse (BBC News)
 - [macro] Trump vetoes Epstein files bill minutes before deadline (BBC News)
 - [crypto] Zcash activates quantum-resistant payments in latest network upgrade (Cointelegraph.com News)
-- [macro] South Africa criticises Nigeria and Kenya over silence at G20 exclusion (BBC News)
 - [macro] Modi’s mega trade deals could turn India into a $2 trillion export powerhouse (Economy)
-- [crypto] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (Cointelegraph.com News)
-- [commodity] ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market (Energy)
-- [macro] New Zealand mayor to undergo conflict resolution training after threat to kill journalist (BBC News)
