@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T14:40:41.393117+00:00`
+- Generated: `2026-12-17T14:52:48.854211+00:00`
 - Market context score: `54.37`
 - News risk score: `35.64`
 - Macro risk score: `28.29`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T14:30:00+00:00`
+- Day/swing latest: `2026-12-17T14:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Seven missing after fire breaks out on tanker off Djibouti's coast (BBC News)
 - [macro] Interest rates held at 4% in knife-edge vote but February rise possible (BBC News)
 - [macro] European Central Bank follows Fed with rate hike after surprise UK hold (Economy)
 - [macro] Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC News)
@@ -37,4 +38,3 @@
 - [macro] What's happening to UK interest rates and what does it mean for mortgages? (BBC News)
 - [macro] Israel's new government condemned for advancing plans for 3,000 settler homes (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Crypto ETFs face uncertain 2027 recovery after billions in US outflows (Cointelegraph.com News)
