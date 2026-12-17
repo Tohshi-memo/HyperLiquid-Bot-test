@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T08:52:33.398748+00:00`
-- Market context score: `52.74`
+- Generated: `2026-12-17T09:07:29.224234+00:00`
+- Market context score: `52.89`
 - News risk score: `37.74`
-- Macro risk score: `29.63`
-- Risk-on score: `38.04`
-- Articles: `43`
-- Polymarket markets: `391`
+- Macro risk score: `29.13`
+- Risk-on score: `38.19`
+- Articles: `44`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -17,17 +17,18 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:170, fx:6, index:27, metal:21, unknown:1300`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `None`
-- Day/swing latest: `None`
+- Day/swing records: `12000`
+- Day/swing latest: `2026-12-17T09:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `1`
-- macro: articles `32`, risk hits `12`, risk headline rate `0.2812`, policy hits `4`
+- macro: articles `33`, risk hits `12`, risk headline rate `0.2727`, policy hits `4`
 
 ## Headlines
 
+- [macro] Modi’s mega trade deals could turn India into a $2 trillion export powerhouse (Economy)
 - [macro] Trump vetoes Epstein files bill minutes before deadline (BBC News)
 - [macro] South Africa criticises Nigeria and Kenya over silence at G20 exclusion (BBC News)
 - [macro] Poundland saved in last-minute rescue deal (BBC News)
@@ -37,4 +38,3 @@
 - [macro] New Zealand mayor to undergo conflict resolution training after threat to kill journalist (BBC News)
 - [macro] Watch: Moment Trump's Epstein files veto comes minutes before deadline (BBC News)
 - [macro] India and EU sign 'mother of all deals' as Trump reshapes global trade (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
