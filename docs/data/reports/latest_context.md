@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T09:52:30.813315+00:00`
+- Generated: `2026-12-17T10:07:28.110319+00:00`
 - Market context score: `50.76`
 - News risk score: `37.76`
 - Macro risk score: `28.77`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T09:45:00+00:00`
+- Day/swing latest: `2026-12-17T10:00:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Poundland saved in last-minute rescue deal (BBC News)
+- [macro] Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC News)
 - [crypto] Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nigeria hit by nationwide blackout after power grid collapse (BBC News)
 - [macro] Trump vetoes Epstein files bill minutes before deadline (BBC News)
