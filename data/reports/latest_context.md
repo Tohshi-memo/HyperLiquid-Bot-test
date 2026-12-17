@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T07:52:27.137995+00:00`
-- Market context score: `49.75`
-- News risk score: `38.52`
-- Macro risk score: `32.6`
-- Risk-on score: `33.18`
-- Articles: `35`
+- Generated: `2026-12-17T08:07:31.763740+00:00`
+- Market context score: `51.09`
+- News risk score: `37.15`
+- Macro risk score: `29.92`
+- Risk-on score: `34.0`
+- Articles: `39`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T07:45:00+00:00`
+- Day/swing latest: `2026-12-17T08:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `1`
-- macro: articles `25`, risk hits `11`, risk headline rate `0.32`, policy hits `4`
+- macro: articles `29`, risk hits `11`, risk headline rate `0.2759`, policy hits `4`
 
 ## Headlines
 
+- [macro] Poundland saved in last-minute rescue deal (BBC News)
+- [macro] Watch: Moment Trump's Epstein files veto comes minutes before deadline (BBC News)
 - [macro] Trump vetoes Epstein files bill minutes before deadline (BBC News)
 - [macro] India and EU sign 'mother of all deals' as Trump reshapes global trade (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Major privacy coin debuts quantum defenses on its mainnet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Justin Drake urges Tornado Cash users to exit ‘over the coming days’ (Cointelegraph.com News)
+- [macro] Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says (BBC News)
 - [macro] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says (BBC News)
 - [macro] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin (Economy)
-- [macro] Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks (BBC News)
-- [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
-- [macro] Former Bachelor Australia star pleads guilty to strangling wife (BBC News)
