@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T20:07:33.372059+00:00`
-- Market context score: `47.52`
+- Generated: `2026-12-17T20:22:37.780312+00:00`
+- Market context score: `46.32`
 - News risk score: `40.62`
 - Macro risk score: `34.91`
-- Risk-on score: `30.86`
+- Risk-on score: `28.2`
 - Articles: `45`
 - Polymarket markets: `389`
 
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T20:00:00+00:00`
+- Day/swing latest: `2026-12-17T20:15:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (Cointelegraph.com News)
 - [commodity] Oil prices surge 4% as Iran escalates attacks on Middle East tankers (Energy)
 - [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
 - [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Nigeria hit by nationwide blackouts after power grid collapse (BBC News)
 - [crypto] Bitcoin holds above $45K as tech stocks rally, ECB raises rates (Cointelegraph.com News)
 - [crypto] Crypto lobby resets Washington strategy as Democrats take Congress (Cointelegraph.com News)
-- [macro] Five countries first to receive cash from UN loss and damage climate fund (BBC News)
