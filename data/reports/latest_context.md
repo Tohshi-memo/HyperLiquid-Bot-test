@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T03:37:27.977150+00:00`
-- Market context score: `41.18`
-- News risk score: `47.25`
-- Macro risk score: `37.67`
-- Risk-on score: `23.43`
-- Articles: `45`
+- Generated: `2026-12-17T03:52:27.253278+00:00`
+- Market context score: `42.75`
+- News risk score: `46.4`
+- Macro risk score: `36.46`
+- Risk-on score: `25.75`
+- Articles: `44`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T03:30:00+00:00`
+- Day/swing latest: `2026-12-17T03:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
-- macro: articles `29`, risk hits `15`, risk headline rate `0.4138`, policy hits `4`
+- macro: articles `28`, risk hits `14`, risk headline rate `0.3929`, policy hits `4`
 
 ## Headlines
 
-- [macro] Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin (Economy)
+- [macro] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin (Economy)
 - [macro] Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [macro] Two catchy songs, one familiar tune and a $10m dispute (BBC News)
