@@ -2,7 +2,7 @@
 
 These are early-warning indicators for cross-market relationships. They are hypotheses to test, not trade signals by themselves.
 
-- Updated: `2026-12-17T19:22:46.504451+00:00`
+- Updated: `2026-12-17T19:25:14.693985+00:00`
 - Correlation status: `ready`
 - Asset price records: `672`
 - Minimum samples for correlation: `24`
@@ -13,10 +13,10 @@ These are early-warning indicators for cross-market relationships. They are hypo
 
 ## Class Returns
 
-- 15m: commodity avg `0.0109` n `13`; crypto_alt avg `0.017` n `240`; crypto_major avg `0.0623` n `8`; equity avg `-0.0427` n `170`; fx avg `0.0009` n `6`; index avg `0.0108` n `27`; metal avg `0.0412` n `21`; unknown avg `-0.3043` n `1279`
-- 1h: commodity avg `0.0405` n `13`; crypto_alt avg `-0.0388` n `240`; crypto_major avg `-0.2159` n `8`; equity avg `0.019` n `170`; fx avg `0.0072` n `6`; index avg `0.0064` n `27`; metal avg `-0.0344` n `21`; unknown avg `-0.2374` n `1259`
-- 4h: commodity avg `0.1533` n `13`; crypto_alt avg `1.4617` n `240`; crypto_major avg `1.1409` n `8`; equity avg `1.045` n `170`; fx avg `0.0345` n `6`; index avg `0.1572` n `27`; metal avg `0.2705` n `21`; unknown avg `96.9643` n `1244`
-- 24h: commodity avg `0.3024` n `13`; crypto_alt avg `6.1038` n `240`; crypto_major avg `6.0534` n `8`; equity avg `5.4198` n `170`; fx avg `-0.1304` n `6`; index avg `0.5049` n `27`; metal avg `0.8811` n `21`; unknown avg `115.5145` n `1096`
+- 15m: commodity avg `0.0284` n `13`; crypto_alt avg `0.0044` n `240`; crypto_major avg `0.0688` n `8`; equity avg `-0.0385` n `170`; fx avg `0.0047` n `6`; index avg `0.0116` n `27`; metal avg `0.0509` n `21`; unknown avg `-0.1365` n `1279`
+- 1h: commodity avg `0.0579` n `13`; crypto_alt avg `-0.0513` n `240`; crypto_major avg `-0.2094` n `8`; equity avg `0.0232` n `170`; fx avg `0.011` n `6`; index avg `0.0072` n `27`; metal avg `-0.0247` n `21`; unknown avg `3.3285` n `1259`
+- 4h: commodity avg `0.1709` n `13`; crypto_alt avg `1.4486` n `240`; crypto_major avg `1.1476` n `8`; equity avg `1.05` n `170`; fx avg `0.0382` n `6`; index avg `0.158` n `27`; metal avg `0.2803` n `21`; unknown avg `97.1928` n `1244`
+- 24h: commodity avg `0.321` n `13`; crypto_alt avg `6.0905` n `240`; crypto_major avg `6.0608` n `8`; equity avg `5.4244` n `170`; fx avg `-0.1267` n `6`; index avg `0.5057` n `27`; metal avg `0.8911` n `21`; unknown avg `115.4988` n `1096`
 
 ## Correlations
 
