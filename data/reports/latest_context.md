@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T19:07:29.328964+00:00`
+- Generated: `2026-12-17T19:22:46.504451+00:00`
 - Market context score: `46.98`
 - News risk score: `41.42`
 - Macro risk score: `35.54`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T19:00:00+00:00`
+- Day/swing latest: `2026-12-17T19:15:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [commodity] Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers (Energy)
 - [crypto] Russia, Brazil move to close gaps in crypto regulation (Cointelegraph.com News)
 - [macro] Key moments: Lutnick grilled in Senate over Nvidia chips (BBC News)
 - [macro] Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again (BBC News)
@@ -38,4 +39,3 @@
 - [crypto] Crypto lobby resets Washington strategy as Democrats take Congress (Cointelegraph.com News)
 - [macro] Five countries first to receive cash from UN loss and damage climate fund (BBC News)
 - [macro] US lawmakers vote to ban Chinese vehicle sales until 2042 (BBC News)
-- [crypto] Crypto for Advisors: Payments, trust and AI: the year in digital assets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
