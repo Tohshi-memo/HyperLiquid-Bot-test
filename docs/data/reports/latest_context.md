@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T05:52:27.357368+00:00`
-- Market context score: `47.05`
-- News risk score: `42.2`
-- Macro risk score: `33.83`
-- Risk-on score: `30.76`
-- Articles: `41`
+- Generated: `2026-12-17T06:07:34.744873+00:00`
+- Market context score: `48.81`
+- News risk score: `39.51`
+- Macro risk score: `33.88`
+- Risk-on score: `32.41`
+- Articles: `40`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T05:45:00+00:00`
+- Day/swing latest: `2026-12-17T06:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
+- crypto: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `1`
 - macro: articles `26`, risk hits `12`, risk headline rate `0.3462`, policy hits `4`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Major privacy coin debuts quantum defenses on its mainnet (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Justin Drake urges Tornado Cash users to exit ‘over the coming days’ (Cointelegraph.com News)
 - [macro] Trump vetoes Epstein files bill minutes before deadline (BBC News)
@@ -37,4 +38,3 @@
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [macro] Former Bachelor Australia star pleads guilty to strangling wife (BBC News)
 - [macro] Two catchy songs, one familiar tune and a $10m dispute (BBC News)
-- [macro] Covid disrupted Radhika's schooling at 10. Five years on, has she caught up? (BBC News)
