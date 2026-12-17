@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T21:07:36.842891+00:00`
+- Generated: `2026-12-17T21:22:36.425266+00:00`
 - Market context score: `44.17`
 - News risk score: `43.72`
 - Macro risk score: `37.56`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T21:00:00+00:00`
+- Day/swing latest: `2026-12-17T21:15:00+00:00`
 
 ## News Categories
 
@@ -29,13 +29,13 @@
 
 ## Headlines
 
+- [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
+- [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
 - [crypto] Japan’s megabanks near stablecoin trading approval: Report (Cointelegraph.com News)
 - [crypto] UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [policy] Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy (FRB: Press Release - All Releases)
 - [crypto] S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (Cointelegraph.com News)
 - [commodity] Oil prices surge 4% as Iran escalates attacks on Middle East tankers (Energy)
-- [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
-- [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
 - [crypto] Russia, Brazil move to close gaps in crypto regulation (Cointelegraph.com News)
 - [macro] Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again (BBC News)
 - [crypto] Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
