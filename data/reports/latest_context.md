@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T04:37:38.296409+00:00`
+- Generated: `2026-12-17T04:52:23.857464+00:00`
 - Market context score: `44.05`
 - News risk score: `44.69`
 - Macro risk score: `34.52`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T04:30:00+00:00`
+- Day/swing latest: `2026-12-17T04:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says (BBC News)
 - [macro] Singapore non-oil exports growth plunges in November, missing expectations by a wide margin (Economy)
 - [macro] Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Young Africans hired to play video games for Chinese players (BBC News)
 - [macro] US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC News)
 - [commodity] Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready (Energy)
-- [macro] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says (BBC News)
