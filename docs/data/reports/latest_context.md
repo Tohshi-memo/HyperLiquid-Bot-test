@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T03:07:23.331440+00:00`
-- Market context score: `41.9`
-- News risk score: `46.4`
-- Macro risk score: `36.46`
-- Risk-on score: `23.84`
-- Articles: `44`
+- Generated: `2026-12-17T03:22:24.357891+00:00`
+- Market context score: `42.2`
+- News risk score: `46.25`
+- Macro risk score: `35.67`
+- Risk-on score: `24.1`
+- Articles: `45`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T03:00:00+00:00`
+- Day/swing latest: `2026-12-17T03:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
-- macro: articles `28`, risk hits `14`, risk headline rate `0.3929`, policy hits `4`
+- macro: articles `29`, risk hits `14`, risk headline rate `0.3793`, policy hits `4`
 
 ## Headlines
 
+- [macro] Singapore export growth plunges sharply in November, missing expectations by a wide margin (Economy)
 - [macro] Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks (BBC News)
 - [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
 - [macro] Two catchy songs, one familiar tune and a $10m dispute (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready (Energy)
 - [macro] Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says (BBC News)
 - [macro] Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal (BBC News)
-- [crypto] SEC staff says certain DeFi lending activities don’t require registration (Cointelegraph.com News)
