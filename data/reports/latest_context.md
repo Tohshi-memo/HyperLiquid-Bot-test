@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T01:52:27.752914+00:00`
-- Market context score: `45.42`
-- News risk score: `44.77`
-- Macro risk score: `33.48`
-- Risk-on score: `29.17`
-- Articles: `47`
+- Generated: `2026-12-17T02:07:28.630624+00:00`
+- Market context score: `45.08`
+- News risk score: `45.16`
+- Macro risk score: `32.99`
+- Risk-on score: `28.55`
+- Articles: `46`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T01:45:00+00:00`
+- Day/swing latest: `2026-12-17T02:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `5`, risk headline rate `0.3125`, policy hits `1`
-- macro: articles `29`, risk hits `12`, risk headline rate `0.3448`, policy hits `4`
-- policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
+- crypto: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
+- macro: articles `30`, risk hits `12`, risk headline rate `0.3333`, policy hits `4`
 
 ## Headlines
 
+- [macro] The key questions US Commerce Secretary Lutnick could face over Nvidia scandal (BBC News)
+- [macro] Two catchy songs, one familiar tune and a $10m dispute (BBC News)
 - [macro] Covid disrupted Radhika's schooling at 10. Five years on, has she caught up? (BBC News)
 - [macro] Young Africans hired to play video games for Chinese players (BBC News)
 - [macro] US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC News)
@@ -37,5 +38,3 @@
 - [macro] Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal (BBC News)
 - [crypto] SEC staff says certain DeFi lending activities don’t require registration (Cointelegraph.com News)
 - [macro] Vulnerable girls groomed by Russia to poison soldiers in Ukraine (BBC News)
-- [macro] Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress (BBC News)
-- [macro] My £83 a year pension forecast was a shock - it's never too late to start saving (BBC News)
