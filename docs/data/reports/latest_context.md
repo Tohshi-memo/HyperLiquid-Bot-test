@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-16T23:52:30.828602+00:00`
-- Market context score: `47.66`
-- News risk score: `41.61`
-- Macro risk score: `37.51`
-- Risk-on score: `32.99`
-- Articles: `47`
+- Generated: `2026-12-17T00:07:47.651687+00:00`
+- Market context score: `45.95`
+- News risk score: `42.94`
+- Macro risk score: `36.16`
+- Risk-on score: `29.81`
+- Articles: `46`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-16T23:45:00+00:00`
+- Day/swing latest: `2026-12-17T00:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `20`, risk hits `4`, risk headline rate `0.2`, policy hits `1`
-- macro: articles `26`, risk hits `12`, risk headline rate `0.4231`, policy hits `0`
+- crypto: articles `20`, risk hits `5`, risk headline rate `0.25`, policy hits `1`
+- macro: articles `25`, risk hits `11`, risk headline rate `0.4`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Robinhood joins crypto firms seeking US national bank charters (Cointelegraph.com News)
 - [macro] Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry (Market Insider)
 - [macro] Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (BBC News)
 - [macro] Burnham to unveil 10-year plan to 'put power back into people's hands' (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (Cointelegraph.com News)
 - [macro] BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack (BBC News)
 - [macro] New BBC licence fee plan for every household set out by culture secretary (BBC News)
-- [crypto] Commodity markets split on 24/7 trading as crypto platforms gain ground (Cointelegraph.com News)
