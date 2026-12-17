@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T16:52:36.317579+00:00`
+- Generated: `2026-12-17T17:07:27.930887+00:00`
 - Market context score: `46.84`
 - News risk score: `41.25`
 - Macro risk score: `33.19`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T16:45:00+00:00`
+- Day/swing latest: `2026-12-17T17:00:00+00:00`
 
 ## News Categories
 
@@ -30,7 +30,7 @@
 ## Headlines
 
 - [macro] Nigeria hit by nationwide blackout after power grid collapse (BBC News)
-- [macro] First ever climate loss and damage funds handed to five countries (BBC News)
+- [macro] Five countries to receive first ever payouts from UN climate fund (BBC News)
 - [macro] US lawmakers vote to ban Chinese vehicle sales until 2042 (BBC News)
 - [crypto] Crypto for Advisors: Payments, trust and AI: the year in digital assets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
