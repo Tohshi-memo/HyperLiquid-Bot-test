@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T19:25:14.693985+00:00`
+- Generated: `2026-12-17T19:37:40.060755+00:00`
 - Market context score: `46.98`
 - News risk score: `41.42`
 - Macro risk score: `35.54`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T19:15:00+00:00`
+- Day/swing latest: `2026-12-17T19:30:00+00:00`
 
 ## News Categories
 
@@ -29,9 +29,9 @@
 
 ## Headlines
 
+- [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
 - [commodity] Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers (Energy)
 - [crypto] Russia, Brazil move to close gaps in crypto regulation (Cointelegraph.com News)
-- [macro] Key moments: Lutnick grilled in Senate over Nvidia chips (BBC News)
 - [macro] Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again (BBC News)
 - [crypto] Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Nigeria hit by nationwide blackouts after power grid collapse (BBC News)
