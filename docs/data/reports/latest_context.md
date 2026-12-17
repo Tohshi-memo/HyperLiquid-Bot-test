@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-17T14:07:45.175264+00:00`
+- Generated: `2026-12-17T14:22:31.359940+00:00`
 - Market context score: `53.43`
 - News risk score: `36.71`
 - Macro risk score: `29.94`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-17T14:00:00+00:00`
+- Day/swing latest: `2026-12-17T14:15:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Interest rates held at 4% in knife-edge vote but February rise possible (BBC News)
+- [macro] European Central Bank follows Fed with rate hike after surprise UK hold (Economy)
 - [macro] Congress to vote on overriding Trump after he vetoes new Epstein bill (BBC News)
 - [macro] Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC News)
-- [macro] European Central Bank follows Fed with rate hike after surprise UK hold (Economy)
 - [macro] TikTok fined €1.9bn and told to stop 'addictive features' (BBC News)
 - [macro] TikTok fined €1.9bn and told to stop 'addictive features' (BBC News)
 - [crypto] Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (Cointelegraph.com News)
 - [macro] What's happening to UK interest rates and what does it mean for mortgages? (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Crypto ETFs face uncertain 2027 recovery after billions in US outflows (Cointelegraph.com News)
-- [crypto] Tokenized stocks find an unlikely growth engine in memecoins (Cointelegraph.com News)
