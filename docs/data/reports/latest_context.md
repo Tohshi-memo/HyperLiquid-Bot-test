@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T10:52:30.731129+00:00`
+- Generated: `2026-12-18T11:07:32.776878+00:00`
 - Market context score: `47.81`
 - News risk score: `35.53`
 - Macro risk score: `36.34`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T10:45:00+00:00`
+- Day/swing latest: `2026-12-18T11:00:00+00:00`
 
 ## News Categories
 
@@ -28,12 +28,12 @@
 
 ## Headlines
 
+- [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
+- [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
 - [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
 - [crypto] Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Flood of console sales for GTA 6 drives up UK retail activity (BBC News)
-- [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [crypto] Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft (Cointelegraph.com News)
-- [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
 - [macro] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
