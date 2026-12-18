@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T00:07:29.196858+00:00`
-- Market context score: `41.67`
+- Generated: `2026-12-18T00:22:27.322657+00:00`
+- Market context score: `41.07`
 - News risk score: `49.28`
 - Macro risk score: `36.08`
-- Risk-on score: `25.61`
+- Risk-on score: `24.28`
 - Articles: `49`
 - Polymarket markets: `389`
 
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T00:00:00+00:00`
+- Day/swing latest: `2026-12-18T00:15:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] Block agrees to $964M penalty over Cash App anti-money laundering failures (Cointelegraph.com News)
 - [macro] Amazon versus Walmart – the race for faster delivery (BBC News)
 - [macro] Why some cyclists run red lights - and what could stop them (BBC News)
 - [macro] Japan core inflation surges to highest in a year as markets brace for BOJ decision (Economy)
@@ -38,4 +39,3 @@
 - [macro] Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry (BBC News)
 - [crypto] North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
