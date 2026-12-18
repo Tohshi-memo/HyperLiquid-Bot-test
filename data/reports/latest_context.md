@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T13:22:33.999174+00:00`
-- Market context score: `45.17`
-- News risk score: `40.73`
-- Macro risk score: `40.33`
-- Risk-on score: `27.79`
-- Articles: `33`
+- Generated: `2026-12-18T13:37:33.870028+00:00`
+- Market context score: `45.99`
+- News risk score: `39.95`
+- Macro risk score: `38.76`
+- Risk-on score: `28.35`
+- Articles: `32`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T13:15:00+00:00`
+- Day/swing latest: `2026-12-18T13:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `3`
-- macro: articles `20`, risk hits `8`, risk headline rate `0.4`, policy hits `4`
+- macro: articles `19`, risk hits `7`, risk headline rate `0.3684`, policy hits `4`
 
 ## Headlines
 
@@ -32,7 +32,7 @@
 - [macro] Luigi Mangione faces up to life in prison at Friday sentencing (BBC News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] German states back commission to assess possible AfD ban (BBC News)
-- [macro] Eight people die as floods hit Tanzanian capital (BBC News)
+- [macro] Eight people die as floods hit Tanzania's main city (BBC News)
 - [crypto] Bitcoin’s year in summary: More pain, less gain (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Cartel of building firms overcharged for schools and hospitals, regulator says (BBC News)
 - [crypto] Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (Cointelegraph.com News)
