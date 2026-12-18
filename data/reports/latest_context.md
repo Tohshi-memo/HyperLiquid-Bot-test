@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T01:37:25.952853+00:00`
-- Market context score: `39.23`
-- News risk score: `51.41`
-- Macro risk score: `37.98`
-- Risk-on score: `22.73`
-- Articles: `48`
+- Generated: `2026-12-18T01:52:30.562018+00:00`
+- Market context score: `40.82`
+- News risk score: `49.5`
+- Macro risk score: `37.01`
+- Risk-on score: `24.28`
+- Articles: `47`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T01:30:00+00:00`
+- Day/swing latest: `2026-12-18T01:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `15`, risk hits `8`, risk headline rate `0.4`, policy hits `3`
-- macro: articles `29`, risk hits `10`, risk headline rate `0.2759`, policy hits `7`
+- crypto: articles `16`, risk hits `8`, risk headline rate `0.375`, policy hits `3`
+- macro: articles `27`, risk hits `9`, risk headline rate `0.2593`, policy hits `5`
 - policy: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `6`
 
 ## Headlines
 
+- [crypto] Coinbase joins OKX in offering retail perpetual futures in Australia (Cointelegraph.com News)
 - [macro] Analysis: Trump faces onslaught from Congress in preview of what's to come (BBC News)
 - [macro] Tragedy of a social media moderator in Spain and her family's fight for justice (BBC News)
 - [macro] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Amazon versus Walmart – the race for faster delivery (BBC News)
 - [macro] Why some cyclists run red lights - and what could stop them (BBC News)
 - [macro] Japan core inflation surges to highest in a year as markets brace for BOJ decision (Economy)
-- [macro] New Epstein files bill becomes law after US Congress overrides Trump veto (BBC News)
