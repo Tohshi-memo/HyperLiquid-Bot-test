@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T05:37:30.560464+00:00`
-- Market context score: `43.63`
-- News risk score: `44.44`
-- Macro risk score: `34.56`
-- Risk-on score: `25.31`
-- Articles: `32`
-- Polymarket markets: `390`
+- Generated: `2026-12-18T05:52:26.247910+00:00`
+- Market context score: `43.04`
+- News risk score: `45.02`
+- Macro risk score: `35.72`
+- Risk-on score: `24.94`
+- Articles: `31`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T05:30:00+00:00`
+- Day/swing latest: `2026-12-18T05:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `12`, risk hits `5`, risk headline rate `0.3333`, policy hits `0`
-- macro: articles `17`, risk hits `6`, risk headline rate `0.2941`, policy hits `2`
+- macro: articles `16`, risk hits `6`, risk headline rate `0.3125`, policy hits `2`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
 - [crypto] Bitcoin developers pitch 'Waystone' to guard against quantum computers (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto firms make case for flexibility in Ethereum’s quantum upgrade (Cointelegraph.com News)
 - [macro] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year (Economy)
@@ -38,4 +39,3 @@
 - [macro] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (BBC News)
 - [crypto] Coinbase joins OKX in offering retail perpetual futures in Australia (Cointelegraph.com News)
 - [macro] Tragedy of a social media moderator in Spain and her family's fight for justice (BBC News)
-- [macro] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking (BBC News)
