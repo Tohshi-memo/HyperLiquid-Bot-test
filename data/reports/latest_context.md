@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T21:37:33.355543+00:00`
+- Generated: `2026-12-18T21:52:44.820427+00:00`
 - Market context score: `53.5`
 - News risk score: `37.91`
 - Macro risk score: `33.52`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T21:30:00+00:00`
+- Day/swing latest: `2026-12-18T21:45:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ (Cointelegraph.com News)
 - [macro] Chile firefighters and forestry workers get long jail terms for starting deadly blazes (BBC News)
 - [crypto] Texas adopts new power grid fees for Bitcoin miners, AI data centers (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [commodity] Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] UN peacekeepers to phase out Lebanon withdrawal over next year (BBC News)
 - [macro] Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial (BBC News)
-- [macro] Black man stopped by police nearly a dozen times wins landmark Canada court case (BBC News)
