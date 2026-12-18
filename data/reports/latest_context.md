@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T17:37:29.484519+00:00`
-- Market context score: `41.39`
-- News risk score: `44.62`
-- Macro risk score: `37.55`
-- Risk-on score: `21.63`
-- Articles: `29`
+- Generated: `2026-12-18T17:52:45.665199+00:00`
+- Market context score: `41.94`
+- News risk score: `43.83`
+- Macro risk score: `38.27`
+- Risk-on score: `22.45`
+- Articles: `30`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T17:30:00+00:00`
+- Day/swing latest: `2026-12-18T17:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `3`
+- crypto: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `5`
 - macro: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `2`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (Cointelegraph.com News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
 - [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Roger becomes first chimp to get pacemaker, sanctuary says (BBC News)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] US man who faced nine execution dates told by judge he can walk free from court (BBC News)
