@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T11:07:32.776878+00:00`
-- Market context score: `47.81`
-- News risk score: `35.53`
-- Macro risk score: `36.34`
-- Risk-on score: `27.74`
-- Articles: `35`
+- Generated: `2026-12-18T11:22:30.496885+00:00`
+- Market context score: `50.59`
+- News risk score: `34.97`
+- Macro risk score: `36.24`
+- Risk-on score: `33.41`
+- Articles: `36`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T11:00:00+00:00`
+- Day/swing latest: `2026-12-18T11:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `2`
+- crypto: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `2`
 - macro: articles `24`, risk hits `8`, risk headline rate `0.3333`, policy hits `5`
 
 ## Headlines
 
+- [crypto] OKX credits regulated derivatives for its European volume surge (Cointelegraph.com News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
 - [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
-- [crypto] Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
