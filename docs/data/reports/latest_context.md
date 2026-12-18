@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T03:07:23.265366+00:00`
-- Market context score: `40.49`
-- News risk score: `47.98`
-- Macro risk score: `39.64`
-- Risk-on score: `23.25`
-- Articles: `43`
+- Generated: `2026-12-18T03:22:37.875376+00:00`
+- Market context score: `41.53`
+- News risk score: `47.11`
+- Macro risk score: `38.39`
+- Risk-on score: `24.36`
+- Articles: `42`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T03:00:00+00:00`
+- Day/swing latest: `2026-12-18T03:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `15`, risk hits `7`, risk headline rate `0.3333`, policy hits `3`
-- macro: articles `23`, risk hits `9`, risk headline rate `0.3043`, policy hits `5`
+- macro: articles `22`, risk hits `7`, risk headline rate `0.2727`, policy hits `4`
 - policy: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `6`
 
 ## Headlines
 
+- [macro] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year (Economy)
 - [macro] Analysis: Trump faces onslaught from Congress in preview of what's to come (BBC News)
-- [macro] Japan core inflation surges to highest in a year as markets brace for BOJ decision (Economy)
 - [commodity] ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market (Energy)
 - [macro] Crypto thefts soar past $9bn to new high, researchers say (BBC News)
 - [macro] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (BBC News)
