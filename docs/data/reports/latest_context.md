@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T18:22:30.738931+00:00`
+- Generated: `2026-12-18T18:37:42.567675+00:00`
 - Market context score: `41.94`
 - News risk score: `43.83`
 - Macro risk score: `38.27`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T18:15:00+00:00`
+- Day/swing latest: `2026-12-18T18:30:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [macro] Black man stopped by police nearly a dozen times wins landmark Canada court case (BBC News)
 - [crypto] Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (Cointelegraph.com News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
@@ -37,5 +38,4 @@
 - [macro] At least 15 migrants dead as dinghy hits rocks off Italian island (BBC News)
 - [policy] Bowman, Opening Remarks (FRB: Speeches)
 - [macro] German states back commission to assess possible ban on far-right AfD (BBC News)
-- [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
