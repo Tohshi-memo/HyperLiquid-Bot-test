@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T09:07:31.986443+00:00`
-- Market context score: `39.01`
+- Generated: `2026-12-18T09:22:31.418742+00:00`
+- Market context score: `39.91`
 - News risk score: `48.47`
 - Macro risk score: `36.24`
-- Risk-on score: `19.08`
+- Risk-on score: `21.08`
 - Articles: `36`
 - Polymarket markets: `392`
 
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T09:00:00+00:00`
+- Day/swing latest: `2026-12-18T09:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `10`, risk hits `5`, risk headline rate `0.4`, policy hits `2`
-- macro: articles `25`, risk hits `11`, risk headline rate `0.36`, policy hits `5`
+- macro: articles `25`, risk hits `9`, risk headline rate `0.36`, policy hits `5`
 
 ## Headlines
 
@@ -37,4 +37,4 @@
 - [macro] Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed (BBC News)
 - [crypto] Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (Cointelegraph.com News)
 - [macro] Anthropic unveils hundreds of potential biological AI discoveries (BBC News)
-- [macro] Sara Duterte says she accepts verdict ousting her as Philippines Vice President (BBC News)
+- [macro] Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction (BBC News)
