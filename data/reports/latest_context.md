@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T09:52:28.256298+00:00`
-- Market context score: `45.21`
-- News risk score: `41.82`
+- Generated: `2026-12-18T10:07:29.524971+00:00`
+- Market context score: `47.49`
+- News risk score: `36.2`
 - Macro risk score: `36.29`
-- Risk-on score: `27.26`
+- Risk-on score: `27.58`
 - Articles: `35`
 - Polymarket markets: `392`
 
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T09:45:00+00:00`
+- Day/swing latest: `2026-12-18T10:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `2`
+- crypto: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `2`
 - macro: articles `26`, risk hits `9`, risk headline rate `0.3462`, policy hits `6`
 
 ## Headlines
 
+- [macro] Grand Theft Auto VI drives surprise rise in UK retail sales (BBC News)
+- [crypto] Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft (Cointelegraph.com News)
 - [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
 - [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
-- [macro] Grand Theft Auto VI release boosts UK retail sales (BBC News)
 - [macro] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
 - [crypto] Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed (BBC News)
 - [macro] Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed (BBC News)
-- [crypto] Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (Cointelegraph.com News)
