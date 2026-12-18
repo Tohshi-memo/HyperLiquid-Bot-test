@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T15:37:28.398828+00:00`
+- Generated: `2026-12-18T15:52:41.649897+00:00`
 - Market context score: `43.48`
 - News risk score: `44.3`
 - Macro risk score: `41.3`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T15:30:00+00:00`
+- Day/swing latest: `2026-12-18T15:45:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] German states back commission to assess possible ban on far-right AfD (BBC News)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] US man who faced nine execution dates told by judge he can walk free from court (BBC News)
 - [crypto] Bitget secures Dubai license for spot and margin crypto trading (Cointelegraph.com News)
 - [macro] US fans enjoy 'Dunesday' as blockbuster films released on same day (BBC News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
-- [macro] German states back commission to assess possible ban on far-right AfD (BBC News)
 - [crypto] World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (Cointelegraph.com News)
 - [macro] Justin Timberlake tells documentary he was abused as a toddler (BBC News)
 - [macro] Eight people die as floods hit Tanzania's main city (BBC News)
