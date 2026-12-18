@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T16:52:48.617745+00:00`
+- Generated: `2026-12-18T17:07:34.104899+00:00`
 - Market context score: `42.27`
 - News risk score: `43.33`
 - Macro risk score: `37.44`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T16:45:00+00:00`
+- Day/swing latest: `2026-12-18T17:00:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
 - [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
 - [macro] At least 15 migrants dead as dinghy hits rocks off Italian island (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] US man who faced nine execution dates told by judge he can walk free from court (BBC News)
-- [crypto] Bitget secures Dubai license for spot and margin crypto trading (Cointelegraph.com News)
