@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T04:37:50.591184+00:00`
-- Market context score: `45.76`
-- News risk score: `43.11`
-- Macro risk score: `33.95`
-- Risk-on score: `28.69`
+- Generated: `2026-12-18T04:52:31.731522+00:00`
+- Market context score: `45.97`
+- News risk score: `42.57`
+- Macro risk score: `34.86`
+- Risk-on score: `29.05`
 - Articles: `35`
 - Polymarket markets: `390`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T04:30:00+00:00`
+- Day/swing latest: `2026-12-18T04:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `13`, risk hits `5`, risk headline rate `0.3077`, policy hits `3`
-- macro: articles `19`, risk hits `6`, risk headline rate `0.2632`, policy hits `2`
+- crypto: articles `14`, risk hits `5`, risk headline rate `0.2857`, policy hits `3`
+- macro: articles `18`, risk hits `6`, risk headline rate `0.2778`, policy hits `2`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Crypto firms make case for flexibility in Ethereum’s quantum upgrade (Cointelegraph.com News)
 - [macro] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year (Economy)
 - [macro] Analysis: Trump faces onslaught from Congress in preview of what's to come (BBC News)
 - [commodity] ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market (Energy)
@@ -38,4 +39,3 @@
 - [macro] Tragedy of a social media moderator in Spain and her family's fight for justice (BBC News)
 - [macro] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking (BBC News)
 - [crypto] Block agrees to $964M penalty over Cash App anti-money laundering failures (Cointelegraph.com News)
-- [macro] 'His death is still in my mind' - survivors recount horror of Nigeria communal attacks (BBC News)
