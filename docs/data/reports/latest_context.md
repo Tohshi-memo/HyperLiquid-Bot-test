@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T05:52:26.247910+00:00`
+- Generated: `2026-12-18T06:07:35.192493+00:00`
 - Market context score: `43.04`
 - News risk score: `45.02`
 - Macro risk score: `35.72`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T05:45:00+00:00`
+- Day/swing latest: `2026-12-18T06:00:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
 - [crypto] Bitcoin developers pitch 'Waystone' to guard against quantum computers (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto firms make case for flexibility in Ethereum’s quantum upgrade (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [macro] Crypto thefts soar past $9bn to new high, researchers say (BBC News)
 - [macro] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (BBC News)
 - [crypto] Coinbase joins OKX in offering retail perpetual futures in Australia (Cointelegraph.com News)
-- [macro] Tragedy of a social media moderator in Spain and her family's fight for justice (BBC News)
