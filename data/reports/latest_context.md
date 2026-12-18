@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T08:52:46.735968+00:00`
-- Market context score: `41.46`
-- News risk score: `46.78`
-- Macro risk score: `36.15`
-- Risk-on score: `23.08`
-- Articles: `37`
-- Polymarket markets: `391`
+- Generated: `2026-12-18T09:07:31.986443+00:00`
+- Market context score: `39.01`
+- News risk score: `48.47`
+- Macro risk score: `36.24`
+- Risk-on score: `19.08`
+- Articles: `36`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T08:45:00+00:00`
+- Day/swing latest: `2026-12-18T09:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `11`, risk hits `5`, risk headline rate `0.3636`, policy hits `2`
+- crypto: articles `10`, risk hits `5`, risk headline rate `0.4`, policy hits `2`
 - macro: articles `25`, risk hits `11`, risk headline rate `0.36`, policy hits `5`
 
 ## Headlines
@@ -32,7 +32,7 @@
 - [macro] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says (BBC News)
 - [macro] Japan lifts interest rate again, ending the year with most hikes since 1989 (BBC News)
 - [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
-- [crypto] BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed (BBC News)
 - [macro] Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed (BBC News)
 - [crypto] Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (Cointelegraph.com News)
