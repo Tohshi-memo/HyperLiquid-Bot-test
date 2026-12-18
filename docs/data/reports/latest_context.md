@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T21:52:44.820427+00:00`
-- Market context score: `53.5`
-- News risk score: `37.91`
-- Macro risk score: `33.52`
-- Risk-on score: `41.33`
-- Articles: `33`
+- Generated: `2026-12-18T22:07:40.429892+00:00`
+- Market context score: `53.04`
+- News risk score: `38.58`
+- Macro risk score: `33.56`
+- Risk-on score: `40.9`
+- Articles: `32`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T21:45:00+00:00`
+- Day/swing latest: `2026-12-18T22:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `3`
+- crypto: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `3`
 - macro: articles `16`, risk hits `5`, risk headline rate `0.3125`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ (Cointelegraph.com News)
 - [macro] Chile firefighters and forestry workers get long jail terms for starting deadly blazes (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Rihanna says her 'spirit just fell out of my body' during shooting at her house (BBC News)
 - [commodity] Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] UN peacekeepers to phase out Lebanon withdrawal over next year (BBC News)
-- [macro] Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial (BBC News)
