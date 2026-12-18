@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T07:37:33.199750+00:00`
-- Market context score: `41.64`
-- News risk score: `46.62`
-- Macro risk score: `38.7`
-- Risk-on score: `24.31`
+- Generated: `2026-12-18T07:52:39.066039+00:00`
+- Market context score: `41.89`
+- News risk score: `45.12`
+- Macro risk score: `37.88`
+- Risk-on score: `23.27`
 - Articles: `37`
 - Polymarket markets: `392`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T07:30:00+00:00`
+- Day/swing latest: `2026-12-18T07:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `12`, risk hits `5`, risk headline rate `0.3333`, policy hits `0`
+- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `13`, risk hits `5`, risk headline rate `0.3077`, policy hits `2`
 - macro: articles `22`, risk hits `10`, risk headline rate `0.3636`, policy hits `4`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (Cointelegraph.com News)
 - [macro] Anthropic unveils hundreds of potential biological AI discoveries (BBC News)
 - [macro] Sara Duterte says she accepts verdict ousting her as Philippines Vice President (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says (BBC News)
 - [crypto] Crypto firms make case for flexibility in Ethereum’s quantum upgrade (Cointelegraph.com News)
 - [macro] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year (Economy)
-- [macro] Luigi Mangione faces up to life in prison at Friday sentencing (BBC News)
