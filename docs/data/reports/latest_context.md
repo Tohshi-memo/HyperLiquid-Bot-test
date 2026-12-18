@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T13:07:41.600031+00:00`
+- Generated: `2026-12-18T13:22:33.999174+00:00`
 - Market context score: `45.17`
 - News risk score: `40.73`
 - Macro risk score: `40.33`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T13:00:00+00:00`
+- Day/swing latest: `2026-12-18T13:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
+- [macro] Luigi Mangione faces up to life in prison at Friday sentencing (BBC News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] German states back commission to assess possible AfD ban (BBC News)
 - [macro] Eight people die as floods hit Tanzanian capital (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (Cointelegraph.com News)
 - [macro] At least 14 migrants dead as dinghy hits rocks off Italian island (BBC News)
 - [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
-- [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
-- [crypto] OKX credits regulated derivatives for its European volume surge (Cointelegraph.com News)
