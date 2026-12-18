@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T07:07:34.733139+00:00`
-- Market context score: `41.15`
-- News risk score: `47.33`
-- Macro risk score: `37.61`
+- Generated: `2026-12-18T07:22:31.374552+00:00`
+- Market context score: `40.69`
+- News risk score: `48.03`
+- Macro risk score: `38.78`
 - Risk-on score: `23.4`
-- Articles: `31`
+- Articles: `36`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,24 +18,24 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T07:00:00+00:00`
+- Day/swing latest: `2026-12-18T07:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `11`, risk hits `5`, risk headline rate `0.3636`, policy hits `0`
-- macro: articles `17`, risk hits `8`, risk headline rate `0.3529`, policy hits `2`
+- macro: articles `22`, risk hits `10`, risk headline rate `0.3636`, policy hits `4`
 - policy: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] Anthropic unveils hundreds of potential biological AI discoveries (BBC News)
+- [macro] Sara Duterte says she accepts verdict ousting her as Philippines Vice President (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
 - [crypto] Bitcoin developers pitch 'Waystone' to guard against quantum computers (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says (BBC News)
 - [crypto] Crypto firms make case for flexibility in Ethereum’s quantum upgrade (Cointelegraph.com News)
 - [macro] Japan raises rates to fresh 31-year high as core inflation surges to highest in a year (Economy)
+- [macro] Luigi Mangione faces up to life in prison at Friday sentencing (BBC News)
 - [macro] Analysis: Trump faces onslaught from Congress in preview of what's to come (BBC News)
-- [commodity] ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market (Energy)
-- [macro] Crypto thefts soar past $9bn to new high, researchers say (BBC News)
-- [macro] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (BBC News)
-- [crypto] Coinbase joins OKX in offering retail perpetual futures in Australia (Cointelegraph.com News)
