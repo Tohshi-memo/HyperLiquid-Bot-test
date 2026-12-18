@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-18T17:50:36.315430+00:00`
+- Generated: `2026-12-18T17:55:37.023141+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `4983888.92`
-- Polymarket volume z-score: `-1.67`
+- Polymarket 24h volume: `5197428.81`
+- Polymarket volume z-score: `-1.46`
 
 ## Top Polymarket Markets
 
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `431220.50425` | liquidity: `511125.964123016`
-- Trump out as President before 2027? | 24h volume: `238126.753` | liquidity: `747573.931759004`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `236227.343843` | liquidity: `262794.010958022`
-- Will the U.S. invade Cuba in 2026? | 24h volume: `220165.483664` | liquidity: `99305.309581008`
-- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `219558.430705` | liquidity: `130749.779189106`
-- Will Kamala Harris win the 2028 Democratic presidential nomination? | 24h volume: `208677.189828` | liquidity: `299264.094671059`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `431220.50425` | liquidity: `520419.706443016`
+- Trump out as President before 2027? | 24h volume: `238125.753` | liquidity: `747573.861759004`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `236227.343843` | liquidity: `261238.441778022`
+- Russia x Ukraine ceasefire by December 31, 2026? | 24h volume: `226086.880705` | liquidity: `123598.801289106`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `220165.483664` | liquidity: `98835.943381008`
+- Will Mike Johnson win the 2028 Republican presidential nomination? | 24h volume: `209795.05` | liquidity: `244651.53431`
+- Will Kamala Harris win the 2028 Democratic presidential nomination? | 24h volume: `208677.189828` | liquidity: `299291.429671059`
 - Will John McEntee win the 2028 US Presidential Election? | 24h volume: `203585.86` | liquidity: `292144.54883`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `155817.994203` | liquidity: `1008721.39468734`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
