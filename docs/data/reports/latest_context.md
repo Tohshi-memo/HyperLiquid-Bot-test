@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T00:37:47.538728+00:00`
-- Market context score: `42.2`
-- News risk score: `47.5`
-- Macro risk score: `36.17`
-- Risk-on score: `25.33`
-- Articles: `48`
-- Polymarket markets: `389`
+- Generated: `2026-12-18T00:52:47.671613+00:00`
+- Market context score: `41.09`
+- News risk score: `48.9`
+- Macro risk score: `37.02`
+- Risk-on score: `24.37`
+- Articles: `52`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,24 +18,24 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T00:30:00+00:00`
+- Day/swing latest: `2026-12-18T00:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `18`, risk hits `8`, risk headline rate `0.3333`, policy hits `3`
-- macro: articles `26`, risk hits `7`, risk headline rate `0.2308`, policy hits `7`
+- macro: articles `30`, risk hits `10`, risk headline rate `0.2667`, policy hits `7`
 - policy: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `6`
 
 ## Headlines
 
+- [macro] Analysis: Trump faces onslaught from Congress in preview of what's to come (BBC News)
+- [macro] Tragedy of a social media moderator in Spain and her family's fight for justice (BBC News)
+- [macro] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking (BBC News)
 - [crypto] Block agrees to $964M penalty over Cash App anti-money laundering failures (Cointelegraph.com News)
+- [macro] 'His death is still in my mind' - survivors recount horror of Nigeria communal attacks (BBC News)
+- [macro] Amazon versus Walmart – the race for faster delivery (BBC News)
 - [macro] Amazon versus Walmart – the race for faster delivery (BBC News)
 - [macro] Why some cyclists run red lights - and what could stop them (BBC News)
 - [macro] Japan core inflation surges to highest in a year as markets brace for BOJ decision (Economy)
 - [macro] New Epstein files bill becomes law after US Congress overrides Trump veto (BBC News)
-- [macro] Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (BBC News)
-- [macro] US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing (BBC News)
-- [macro] Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry (BBC News)
-- [crypto] North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express (Cointelegraph.com News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
