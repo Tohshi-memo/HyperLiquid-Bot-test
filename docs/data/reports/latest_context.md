@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T14:52:33.172548+00:00`
+- Generated: `2026-12-18T15:07:54.782761+00:00`
 - Market context score: `41.01`
 - News risk score: `45.88`
 - Macro risk score: `44.45`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T14:45:00+00:00`
+- Day/swing latest: `2026-12-18T15:00:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
+- [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitget secures Dubai license for spot and margin crypto trading (Cointelegraph.com News)
 - [macro] US fans enjoy 'Dunesday' as blockbuster films released on same day (BBC News)
