@@ -1,7 +1,7 @@
 # Latest Asset Universe
 
-- Updated: `2026-12-18T18:53:07.928703+00:00`
-- Observed: `2026-12-18T18:45:00+00:00`
+- Updated: `2026-12-18T19:08:23.353334+00:00`
+- Observed: `2026-12-18T19:00:00+00:00`
 - Assets: `1786`
 - Priced assets: `1786`
 - Active history records: `672`
@@ -36,50 +36,50 @@
 
 ## Top By Volume
 
-- BTC: price `45749.5`, day_ntl_vlm `3687424973.16`
-- ETH: price `1500.55`, day_ntl_vlm `1038416552.37`
-- xyz:XYZ100: price `27763.5`, day_ntl_vlm `662895688.61`
-- xyz:ANT: price `144.885`, day_ntl_vlm `480193659.54`
-- HYPE: price `65.4565`, day_ntl_vlm `330377784.81`
+- BTC: price `45850.5`, day_ntl_vlm `3696660220.13`
+- ETH: price `1502.15`, day_ntl_vlm `1032672240.17`
+- xyz:XYZ100: price `27756.5`, day_ntl_vlm `665160929.48`
+- xyz:ANT: price `144.78`, day_ntl_vlm `474163980.75`
+- HYPE: price `65.4855`, day_ntl_vlm `329534682.34`
 
 ## Top 24h Gainers
 
-- xyz:QNT: price `66.431`, change_24h_pct `16.9333`
-- XTEN: price `0.181005`, change_24h_pct `16.5443`
-- io:IONQ: price `36.134`, change_24h_pct `12.6442`
-- STX: price `0.19787`, change_24h_pct `11.7531`
-- INIT: price `0.258855`, change_24h_pct `10.3013`
+- XTEN: price `0.18586`, change_24h_pct `20.8767`
+- xyz:QNT: price `66.4575`, change_24h_pct `17.5823`
+- io:IONQ: price `36.3175`, change_24h_pct `12.1222`
+- STX: price `0.19696`, change_24h_pct `11.5162`
+- INIT: price `0.261605`, change_24h_pct `10.6339`
 
 ## Top 24h Losers
 
-- xyz:SNXX: price `15.763`, change_24h_pct `-14.9922`
-- NOT: price `0.000285`, change_24h_pct `-11.215`
-- para:TREAD: price `1.39175`, change_24h_pct `-7.8128`
-- xyz:SNDK: price `89.817`, change_24h_pct `-7.6944`
-- io:SNDK: price `89.88`, change_24h_pct `-7.6923`
+- GALA: price `0.000909`, change_24h_pct `-19.6286`
+- xyz:SNXX: price `15.7225`, change_24h_pct `-14.6027`
+- NOT: price `0.000285`, change_24h_pct `-12.3077`
+- para:TREAD: price `1.3879`, change_24h_pct `-8.0678`
+- xyz:MUU: price `15.264`, change_24h_pct `-7.7425`
 
 ## Top By Asset Class
 
 ### Equity Perps
 
-- xyz:ANT: price `144.885`, day_ntl_vlm `480193659.54`
-- xyz:MU: price `809.855`, day_ntl_vlm `283454622.2`
-- xyz:SKHX: price `929.43`, day_ntl_vlm `267301258.03`
-- xyz:SOXL: price `45.0795`, day_ntl_vlm `227835192.93`
-- xyz:NVDA: price `139.015`, day_ntl_vlm `210599458.18`
-- xyz:SNDK: price `89.817`, day_ntl_vlm `152793247.35`
-- xyz:SPCX: price `151.295`, day_ntl_vlm `91584669.86`
-- xyz:GOOGL: price `282.455`, day_ntl_vlm `69500643.09`
-- xyz:SKHY: price `131.63`, day_ntl_vlm `60055027.09`
-- xyz:DRAM: price `42.0805`, day_ntl_vlm `55099595.27`
+- xyz:ANT: price `144.78`, day_ntl_vlm `474163980.75`
+- xyz:MU: price `806.635`, day_ntl_vlm `283461618.7`
+- xyz:SKHX: price `927.07`, day_ntl_vlm `268359112.12`
+- xyz:SOXL: price `45.017`, day_ntl_vlm `227728330.22`
+- xyz:NVDA: price `138.995`, day_ntl_vlm `198713402.56`
+- xyz:SNDK: price `89.698`, day_ntl_vlm `154275625.12`
+- xyz:SPCX: price `151.425`, day_ntl_vlm `91426748.81`
+- xyz:GOOGL: price `282.725`, day_ntl_vlm `69536102.49`
+- xyz:SKHY: price `131.425`, day_ntl_vlm `60809885.81`
+- xyz:DRAM: price `41.9375`, day_ntl_vlm `55162576.43`
 
 ### Index Perps
 
-- xyz:XYZ100: price `27763.5`, day_ntl_vlm `662895688.61`
-- xyz:SP500: price `7294.95`, day_ntl_vlm `318039974.33`
-- xyz:JP225: price `61537.0`, day_ntl_vlm `1262909.25`
-- xyz:KR200: price `804.11`, day_ntl_vlm `660742.66`
-- xyz:NIFTY: price `25756.0`, day_ntl_vlm `49501.09`
+- xyz:XYZ100: price `27756.5`, day_ntl_vlm `665160929.48`
+- xyz:SP500: price `7294.35`, day_ntl_vlm `316482909.95`
+- xyz:JP225: price `61484.5`, day_ntl_vlm `1296839.88`
+- xyz:KR200: price `803.93`, day_ntl_vlm `660742.66`
+- xyz:NIFTY: price `25756.5`, day_ntl_vlm `49501.09`
 - flx:USA500: price `7435.0`, day_ntl_vlm `0.0`
 - km:GLDMINE: price `73.889`, day_ntl_vlm `0.0`
 - km:SEMI: price `543.11`, day_ntl_vlm `0.0`
@@ -88,12 +88,12 @@
 
 ### Metal Perps
 
-- xyz:SILVER: price `42.9115`, day_ntl_vlm `44189061.17`
-- xyz:GOLD: price `3658.45`, day_ntl_vlm `37637580.43`
-- xyz:PLATINUM: price `1328.35`, day_ntl_vlm `3146077.4`
-- xyz:COPPER: price `5.4652`, day_ntl_vlm `2479436.4`
-- PAXG: price `3638.05`, day_ntl_vlm `1471388.8`
-- xyz:PALLADIUM: price `923.79`, day_ntl_vlm `1435946.05`
+- xyz:SILVER: price `42.8925`, day_ntl_vlm `44250748.1`
+- xyz:GOLD: price `3657.05`, day_ntl_vlm `37543848.89`
+- xyz:PLATINUM: price `1327.7`, day_ntl_vlm `3152133.32`
+- xyz:COPPER: price `5.4598`, day_ntl_vlm `2495012.48`
+- PAXG: price `3636.95`, day_ntl_vlm `1470330.19`
+- xyz:PALLADIUM: price `922.49`, day_ntl_vlm `1429168.84`
 - cash:GOLD: price `4035.0`, day_ntl_vlm `0.0`
 - cash:SILVER: price `59.831`, day_ntl_vlm `0.0`
 - flx:COPPER: price `6.33`, day_ntl_vlm `0.0`
@@ -101,10 +101,10 @@
 
 ### Commodity Perps
 
-- xyz:BRENTOIL: price `88.026`, day_ntl_vlm `26734264.3`
-- xyz:CL: price `81.145`, day_ntl_vlm `25089066.57`
-- xyz:NATGAS: price `3.12`, day_ntl_vlm `12125477.19`
-- xyz:HO: price `3.3633`, day_ntl_vlm `16281.69`
+- xyz:BRENTOIL: price `87.8915`, day_ntl_vlm `27159613.36`
+- xyz:CL: price `80.892`, day_ntl_vlm `25216495.85`
+- xyz:NATGAS: price `3.1236`, day_ntl_vlm `12171579.96`
+- xyz:HO: price `3.33895`, day_ntl_vlm `204633.35`
 - flx:GAS: price `3.2429`, day_ntl_vlm `0.0`
 - flx:OIL: price `76.4`, day_ntl_vlm `0.0`
 - km:USOIL: price `114.1`, day_ntl_vlm `0.0`
@@ -114,46 +114,46 @@
 
 ### FX Perps
 
-- xyz:JPY: price `161.53`, day_ntl_vlm `5905513.16`
-- xyz:EUR: price `1.0689`, day_ntl_vlm `5447033.11`
-- xyz:GBP: price `1.27755`, day_ntl_vlm `888902.08`
+- xyz:JPY: price `161.49`, day_ntl_vlm `5905269.12`
+- xyz:EUR: price `1.0691`, day_ntl_vlm `5442305.8`
+- xyz:GBP: price `1.2781`, day_ntl_vlm `902807.42`
 - km:EUR: price `1.1612`, day_ntl_vlm `0.0`
 - xyz:DXY: price `97.15`, day_ntl_vlm `0.0`
-- xyz:KRW: price `1341.1`, day_ntl_vlm `0.0`
+- xyz:KRW: price `1342.3`, day_ntl_vlm `0.0`
 
 ### Crypto Majors
 
-- BTC: price `45749.5`, day_ntl_vlm `3687424973.16`
-- ETH: price `1500.55`, day_ntl_vlm `1038416552.37`
-- HYPE: price `65.4565`, day_ntl_vlm `330377784.81`
-- SOL: price `57.7485`, day_ntl_vlm `127881729.5`
-- XRP: price `0.771195`, day_ntl_vlm `40239625.54`
-- DOGE: price `0.047528`, day_ntl_vlm `8539310.7`
-- BNB: price `443.825`, day_ntl_vlm `3397915.67`
+- BTC: price `45850.5`, day_ntl_vlm `3696660220.13`
+- ETH: price `1502.15`, day_ntl_vlm `1032672240.17`
+- HYPE: price `65.4855`, day_ntl_vlm `329534682.34`
+- SOL: price `57.9755`, day_ntl_vlm `125202073.16`
+- XRP: price `0.772005`, day_ntl_vlm `40055221.98`
+- DOGE: price `0.047627`, day_ntl_vlm `8623516.04`
+- BNB: price `444.285`, day_ntl_vlm `3398910.2`
 - flx:BTC: price `91470.2`, day_ntl_vlm `0.0`
 
 ### Crypto Alts
 
-- ZEC: price `655.785`, day_ntl_vlm `131432614.09`
-- ENA: price `0.115415`, day_ntl_vlm `22549796.42`
-- NEAR: price `2.33145`, day_ntl_vlm `17478159.65`
-- XMR: price `364.93`, day_ntl_vlm `16743944.95`
-- PUMP: price `0.002735`, day_ntl_vlm `12787901.63`
-- VVV: price `27.43`, day_ntl_vlm `12606225.97`
-- WLD: price `0.23`, day_ntl_vlm `9589386.81`
-- LIT: price `2.4696`, day_ntl_vlm `9211830.67`
-- kFLOKI: price `0.015485`, day_ntl_vlm `8863074.1`
-- MON: price `0.008599`, day_ntl_vlm `7433529.47`
+- ZEC: price `659.125`, day_ntl_vlm `130192181.92`
+- ENA: price `0.116635`, day_ntl_vlm `23256512.23`
+- NEAR: price `2.34435`, day_ntl_vlm `17423300.16`
+- XMR: price `366.68`, day_ntl_vlm `16683201.54`
+- PUMP: price `0.002756`, day_ntl_vlm `12842603.85`
+- VVV: price `27.636`, day_ntl_vlm `12531428.78`
+- WLD: price `0.23056`, day_ntl_vlm `9523800.57`
+- LIT: price `2.4789`, day_ntl_vlm `9220724.0`
+- kFLOKI: price `0.015487`, day_ntl_vlm `8862539.78`
+- MON: price `0.008609`, day_ntl_vlm `7300460.79`
 
 ### Unknown / Unclassified
 
-- xyz:SOXS: price `32.632`, day_ntl_vlm `16350422.29`
-- io:SOXL: price `45.07`, day_ntl_vlm `2458648.87`
-- io:EWY: price `126.165`, day_ntl_vlm `1466902.35`
-- io:AMD: price `514.38`, day_ntl_vlm `499293.4`
-- para:10Y: price `4.96955`, day_ntl_vlm `363673.8`
-- io:SOXS: price `32.6195`, day_ntl_vlm `224526.06`
-- xyz:APP: price `484.38`, day_ntl_vlm `101686.49`
-- xyz:RBLX: price `71.863`, day_ntl_vlm `76243.87`
-- para:AAOI: price `35.212`, day_ntl_vlm `74667.34`
-- mkts:BVIV: price `70.558`, day_ntl_vlm `74535.28`
+- xyz:SOXS: price `32.677`, day_ntl_vlm `16298269.97`
+- io:SOXL: price `45.0225`, day_ntl_vlm `2457565.02`
+- io:EWY: price `125.845`, day_ntl_vlm `1464083.14`
+- io:AMD: price `513.435`, day_ntl_vlm `485366.85`
+- para:10Y: price `4.97115`, day_ntl_vlm `383899.11`
+- io:SOXS: price `32.67`, day_ntl_vlm `225801.33`
+- xyz:APP: price `485.595`, day_ntl_vlm `101610.17`
+- xyz:RBLX: price `72.091`, day_ntl_vlm `76618.8`
+- para:AAOI: price `35.154`, day_ntl_vlm `74716.9`
+- mkts:BVIV: price `70.4995`, day_ntl_vlm `73228.17`
