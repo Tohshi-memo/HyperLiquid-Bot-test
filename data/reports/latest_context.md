@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T15:07:54.782761+00:00`
-- Market context score: `41.01`
-- News risk score: `45.88`
-- Macro risk score: `44.45`
-- Risk-on score: `24.45`
+- Generated: `2026-12-18T15:17:38.818575+00:00`
+- Market context score: `43.48`
+- News risk score: `44.3`
+- Macro risk score: `41.3`
+- Risk-on score: `27.41`
 - Articles: `31`
 - Polymarket markets: `390`
 
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T15:00:00+00:00`
+- Day/swing latest: `2026-12-18T15:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `12`, risk hits `3`, risk headline rate `0.25`, policy hits `3`
-- macro: articles `18`, risk hits `8`, risk headline rate `0.4444`, policy hits `4`
+- macro: articles `18`, risk hits `7`, risk headline rate `0.3889`, policy hits `4`
 
 ## Headlines
 
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
+- [macro] US man who faced nine execution dates told by judge he can walk free from court (BBC News)
 - [crypto] Bitget secures Dubai license for spot and margin crypto trading (Cointelegraph.com News)
 - [macro] US fans enjoy 'Dunesday' as blockbuster films released on same day (BBC News)
 - [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
-- [macro] German states back commission to assess possible AfD ban (BBC News)
+- [macro] German states back commission to assess possible ban on far-right AfD (BBC News)
 - [crypto] World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (Cointelegraph.com News)
 - [macro] Justin Timberlake tells documentary he was abused as a toddler (BBC News)
 - [macro] Eight people die as floods hit Tanzania's main city (BBC News)
-- [crypto] Bitcoin’s year in summary: More pain, less gain (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
