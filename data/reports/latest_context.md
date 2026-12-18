@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T01:52:30.562018+00:00`
-- Market context score: `40.82`
-- News risk score: `49.5`
-- Macro risk score: `37.01`
-- Risk-on score: `24.28`
-- Articles: `47`
+- Generated: `2026-12-18T02:07:30.067394+00:00`
+- Market context score: `40.49`
+- News risk score: `47.98`
+- Macro risk score: `39.64`
+- Risk-on score: `23.25`
+- Articles: `43`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T01:45:00+00:00`
+- Day/swing latest: `2026-12-18T02:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `16`, risk hits `8`, risk headline rate `0.375`, policy hits `3`
-- macro: articles `27`, risk hits `9`, risk headline rate `0.2593`, policy hits `5`
+- crypto: articles `15`, risk hits `7`, risk headline rate `0.3333`, policy hits `3`
+- macro: articles `24`, risk hits `9`, risk headline rate `0.2917`, policy hits `5`
 - policy: articles `3`, risk hits `4`, risk headline rate `1.0`, policy hits `6`
 
 ## Headlines
 
+- [macro] Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (BBC News)
 - [crypto] Coinbase joins OKX in offering retail perpetual futures in Australia (Cointelegraph.com News)
 - [macro] Analysis: Trump faces onslaught from Congress in preview of what's to come (BBC News)
 - [macro] Tragedy of a social media moderator in Spain and her family's fight for justice (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Amazon versus Walmart – the race for faster delivery (BBC News)
 - [macro] Amazon versus Walmart – the race for faster delivery (BBC News)
 - [macro] Why some cyclists run red lights - and what could stop them (BBC News)
-- [macro] Japan core inflation surges to highest in a year as markets brace for BOJ decision (Economy)
