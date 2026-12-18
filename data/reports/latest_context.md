@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T16:22:41.791105+00:00`
+- Generated: `2026-12-18T16:37:59.902828+00:00`
 - Market context score: `43.01`
 - News risk score: `42.24`
 - Macro risk score: `37.33`
 - Risk-on score: `23.13`
 - Articles: `31`
-- Polymarket markets: `389`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T16:15:00+00:00`
+- Day/swing latest: `2026-12-18T16:30:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,9 @@
 
 ## Headlines
 
+- [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
+- [macro] We have never seen this many cyber-attacks. This is why they're happening (BBC News)
+- [macro] At least 15 migrants dead as dinghy hits rocks off Italian island (BBC News)
 - [policy] Bowman, Opening Remarks (FRB: Speeches)
 - [macro] German states back commission to assess possible ban on far-right AfD (BBC News)
 - [macro] Roger becomes first chimp to get pacemaker, sanctuary says (BBC News)
@@ -36,6 +39,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] US man who faced nine execution dates told by judge he can walk free from court (BBC News)
 - [crypto] Bitget secures Dubai license for spot and margin crypto trading (Cointelegraph.com News)
-- [macro] US fans enjoy 'Dunesday' as blockbuster films released on same day (BBC News)
-- [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
-- [crypto] World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (Cointelegraph.com News)
