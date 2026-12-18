@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-18T10:22:31.150712+00:00`
-- Market context score: `48.39`
+- Generated: `2026-12-18T10:37:28.013082+00:00`
+- Market context score: `47.49`
 - News risk score: `36.2`
 - Macro risk score: `36.29`
-- Risk-on score: `29.58`
+- Risk-on score: `27.58`
 - Articles: `35`
 - Polymarket markets: `392`
 
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-18T10:15:00+00:00`
+- Day/swing latest: `2026-12-18T10:30:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [macro] Flood of console sales for GTA 6 drives up UK retail activity (BBC News)
+- [commodity] Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz (Energy)
 - [crypto] Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft (Cointelegraph.com News)
 - [macro] Trump says he has 'nothing to hide' after Congress overrides Epstein files veto (BBC News)
 - [macro] Ukraine strikes Russian bridge to Crimea, Moscow-installed official says (BBC News)
