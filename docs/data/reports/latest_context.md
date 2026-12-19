@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T12:37:34.716822+00:00`
-- Market context score: `64.8`
+- Generated: `2026-12-19T12:52:30.859033+00:00`
+- Market context score: `73.8`
 - News risk score: `21.75`
 - Macro risk score: `19.5`
-- Risk-on score: `47.5`
-- Articles: `8`
+- Risk-on score: `67.5`
+- Articles: `9`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T12:30:00+00:00`
+- Day/swing latest: `2026-12-19T12:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Dune apologises for costume designer's comments after China premiere cancelled (BBC News)
 - [macro] US says thousands of Somali refugees could be deported (BBC News)
 - [commodity] Countries are racing to build small nuclear reactors. They disagree on who should pay (Energy)
