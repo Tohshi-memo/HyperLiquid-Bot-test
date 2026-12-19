@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T13:07:39.911146+00:00`
+- Generated: `2026-12-19T13:22:30.323883+00:00`
 - Market context score: `64.8`
 - News risk score: `21.75`
 - Macro risk score: `19.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T13:00:00+00:00`
+- Day/swing latest: `2026-12-19T13:15:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [crypto] Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Dune apologises for costume designer's comments after China premiere cancelled (BBC News)
 - [macro] US says thousands of Somali refugees could be deported (BBC News)
 - [commodity] Countries are racing to build small nuclear reactors. They disagree on who should pay (Energy)
