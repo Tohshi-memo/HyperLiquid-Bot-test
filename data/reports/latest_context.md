@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T14:52:30.197511+00:00`
-- Market context score: `64.8`
-- News risk score: `21.75`
-- Macro risk score: `19.5`
-- Risk-on score: `47.5`
-- Articles: `10`
+- Generated: `2026-12-19T15:07:27.067279+00:00`
+- Market context score: `61.82`
+- News risk score: `24.67`
+- Macro risk score: `25.33`
+- Risk-on score: `45.56`
+- Articles: `12`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T14:45:00+00:00`
+- Day/swing latest: `2026-12-19T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
+- [macro] Romania accuses Russia of attacking three cargo ships in Nato country's waters (BBC News)
+- [crypto] Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Sydney to host William's environmental Earthshot Prize in 2027 (BBC News)
 - [crypto] Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +38,3 @@
 - [commodity] Countries are racing to build small nuclear reactors. They disagree on who should pay (Energy)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [macro] Fiji extends state of disaster as El Niño fuels severe drought (BBC News)
-- [macro] Release of new Epstein files faces uncertain path even with new law, legal experts say (BBC News)
-- [macro] Japan approves major defence spending boost in response to 'strong sense of crisis' (BBC News)
