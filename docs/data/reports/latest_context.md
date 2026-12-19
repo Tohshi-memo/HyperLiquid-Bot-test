@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T14:07:30.593710+00:00`
-- Market context score: `64.25`
-- News risk score: `22.29`
-- Macro risk score: `20.57`
-- Risk-on score: `47.14`
-- Articles: `9`
+- Generated: `2026-12-19T14:22:30.160264+00:00`
+- Market context score: `64.8`
+- News risk score: `21.75`
+- Macro risk score: `19.5`
+- Risk-on score: `47.5`
+- Articles: `10`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T14:00:00+00:00`
+- Day/swing latest: `2026-12-19T14:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
+- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [macro] Sydney to host William's environmental Earthshot Prize in 2027 (BBC News)
 - [crypto] Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Dune apologises for costume designer's comments after China premiere cancelled (BBC News)
