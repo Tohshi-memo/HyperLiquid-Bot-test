@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T08:22:26.622468+00:00`
-- Market context score: `48.13`
-- News risk score: `41.57`
-- Macro risk score: `20.57`
-- Risk-on score: `27.62`
-- Articles: `21`
+- Generated: `2026-12-19T08:37:52.776769+00:00`
+- Market context score: `48.68`
+- News risk score: `41.04`
+- Macro risk score: `19.5`
+- Risk-on score: `27.98`
+- Articles: `23`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T08:15:00+00:00`
+- Day/swing latest: `2026-12-19T08:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `7`, risk hits `3`, risk headline rate `0.4286`, policy hits `0`
-- macro: articles `13`, risk hits `2`, risk headline rate `0.1538`, policy hits `0`
+- macro: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `0`
 
 ## Headlines
 
+- [macro] Chinese premiere of Dune: Part Three cancelled (BBC News)
+- [macro] US says thousands of Somali refugees could be deported (BBC News)
 - [commodity] Countries are racing to build small nuclear reactors. They disagree on who should pay (Energy)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [macro] Fiji extends state of disaster as El Niño fuels severe drought (BBC News)
@@ -36,5 +38,3 @@
 - [macro] How Tulum's 'barefoot-luxury' tourism boom went bust (BBC News)
 - [macro] 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony (BBC News)
 - [macro] 'I feel like a beggar' - the financial burden cancer patients face in Kenya (BBC News)
-- [macro] Emotional testimony and an apology: Inside Luigi Mangione’s sentencing (BBC News)
-- [macro] US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster (BBC News)
