@@ -1,6 +1,6 @@
 # Latest HIP-4 Outcome Markets
 
-- Generated: `2026-12-19T05:37:38.823016+00:00`
+- Generated: `2026-12-19T05:52:33.175291+00:00`
 - Info endpoint: `https://api.hyperliquid.xyz/info`
 - Outcome markets: `366`
 - Outcome sides (rows): `732`
@@ -22,91 +22,91 @@
 
 ## Current Implied Probabilities
 
-- template:priceTouch [template:Yes] symbol `#538920` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:No] symbol `#538921` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#748910` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#748911` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [Yes] symbol `#14880` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [No] symbol `#14881` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestWinner [template:{shortNameA}] symbol `#768630` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestWinner [template:{shortNameB}] symbol `#768631` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestDraw2 [Yes] symbol `#755190` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestDraw2 [No] symbol `#755191` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [Yes] symbol `#14890` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [No] symbol `#14891` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:Yes] symbol `#583790` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:No] symbol `#583791` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template fallback [Yes] symbol `#755480` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template fallback [No] symbol `#755481` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#776690` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#776691` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:scalarPrice [template:Long] symbol `#769150` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:scalarPrice [template:Short] symbol `#769151` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#776490` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#776491` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [Yes] symbol `#715560` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [No] symbol `#715561` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [Yes] symbol `#755380` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
+- Recurring [Yes] symbol `#767650` underlying `BTC` prob `0.9973` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#767930` underlying `n/a` prob `0.9925` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14891` underlying `n/a` prob `0.9924` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:policyRateDecrease [No] symbol `#660621` underlying `n/a` prob `0.9922` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14871` underlying `n/a` prob `0.9906` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestWinner [template:{shortNameB}] symbol `#778171` underlying `n/a` prob `0.9898` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:No] symbol `#538971` underlying `n/a` prob `0.9897` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14921` underlying `n/a` prob `0.9895` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#754920` underlying `n/a` prob `0.9893` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#754900` underlying `n/a` prob `0.9883` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14771` underlying `n/a` prob `0.9877` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [No] symbol `#755321` underlying `n/a` prob `0.9862` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#781600` underlying `n/a` prob `0.9858` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#114991` underlying `n/a` prob `0.9846` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestDraw2 [No] symbol `#755331` underlying `n/a` prob `0.9842` price_source `allMids` vol24h `0.0` oi `0.0`
+- Recurring [Yes] symbol `#767660` underlying `ETH` prob `0.9823` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#754930` underlying `n/a` prob `0.9803` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#722580` underlying `n/a` prob `0.977` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14761` underlying `n/a` prob `0.9763` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#754910` underlying `n/a` prob `0.9758` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#781980` underlying `n/a` prob `0.9755` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#722560` underlying `n/a` prob `0.9743` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#722550` underlying `n/a` prob `0.9739` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:No] symbol `#539021` underlying `n/a` prob `0.9737` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#776370` underlying `n/a` prob `0.9725` price_source `allMids` vol24h `0.0` oi `0.0`
 
 ## Top by 24h Volume
 
-- template:priceTouch [template:Yes] symbol `#538920` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:No] symbol `#538921` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#748910` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#748911` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [Yes] symbol `#14880` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [No] symbol `#14881` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestWinner [template:{shortNameA}] symbol `#768630` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestWinner [template:{shortNameB}] symbol `#768631` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestDraw2 [Yes] symbol `#755190` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestDraw2 [No] symbol `#755191` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [Yes] symbol `#14890` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [No] symbol `#14891` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:Yes] symbol `#583790` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:No] symbol `#583791` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template fallback [Yes] symbol `#755480` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template fallback [No] symbol `#755481` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#776690` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#776691` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:scalarPrice [template:Long] symbol `#769150` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:scalarPrice [template:Short] symbol `#769151` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#776490` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#776491` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [Yes] symbol `#715560` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [No] symbol `#715561` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [Yes] symbol `#755380` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:Yes] symbol `#538920` underlying `n/a` prob `0.1749` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:No] symbol `#538921` underlying `n/a` prob `0.8251` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#748910` underlying `n/a` prob `0.9302` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:No] symbol `#748911` underlying `n/a` prob `0.0698` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [Yes] symbol `#14880` underlying `n/a` prob `0.17` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14881` underlying `n/a` prob `0.83` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestWinner [template:{shortNameA}] symbol `#768630` underlying `n/a` prob `0.4156` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestWinner [template:{shortNameB}] symbol `#768631` underlying `n/a` prob `0.5844` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestDraw2 [Yes] symbol `#755190` underlying `n/a` prob `0.1272` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestDraw2 [No] symbol `#755191` underlying `n/a` prob `0.8728` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [Yes] symbol `#14890` underlying `n/a` prob `0.0076` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14891` underlying `n/a` prob `0.9924` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:Yes] symbol `#583790` underlying `n/a` prob `0.1814` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:No] symbol `#583791` underlying `n/a` prob `0.8186` price_source `allMids` vol24h `0.0` oi `0.0`
+- template fallback [Yes] symbol `#755480` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template fallback [No] symbol `#755481` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#776690` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:No] symbol `#776691` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:scalarPrice [template:Long] symbol `#769150` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:scalarPrice [template:Short] symbol `#769151` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#776490` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:No] symbol `#776491` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [Yes] symbol `#715560` underlying `n/a` prob `0.2597` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [No] symbol `#715561` underlying `n/a` prob `0.7403` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [Yes] symbol `#755380` underlying `n/a` prob `0.1573` price_source `allMids` vol24h `0.0` oi `0.0`
 
 ## Top by Open Interest
 
-- template:priceTouch [template:Yes] symbol `#538920` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:No] symbol `#538921` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#748910` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#748911` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [Yes] symbol `#14880` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [No] symbol `#14881` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestWinner [template:{shortNameA}] symbol `#768630` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestWinner [template:{shortNameB}] symbol `#768631` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestDraw2 [Yes] symbol `#755190` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestDraw2 [No] symbol `#755191` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [Yes] symbol `#14890` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsTournamentParticipant [No] symbol `#14891` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:Yes] symbol `#583790` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:priceTouch [template:No] symbol `#583791` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template fallback [Yes] symbol `#755480` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template fallback [No] symbol `#755481` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#776690` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#776691` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:scalarPrice [template:Long] symbol `#769150` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:scalarPrice [template:Short] symbol `#769151` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:Yes] symbol `#776490` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:binaryPrice [template:No] symbol `#776491` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [Yes] symbol `#715560` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [No] symbol `#715561` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
-- template:sportsContestParticipant2 [Yes] symbol `#755380` underlying `n/a` prob `n/a` price_source `n/a` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:Yes] symbol `#538920` underlying `n/a` prob `0.1749` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:No] symbol `#538921` underlying `n/a` prob `0.8251` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#748910` underlying `n/a` prob `0.9302` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:No] symbol `#748911` underlying `n/a` prob `0.0698` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [Yes] symbol `#14880` underlying `n/a` prob `0.17` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14881` underlying `n/a` prob `0.83` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestWinner [template:{shortNameA}] symbol `#768630` underlying `n/a` prob `0.4156` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestWinner [template:{shortNameB}] symbol `#768631` underlying `n/a` prob `0.5844` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestDraw2 [Yes] symbol `#755190` underlying `n/a` prob `0.1272` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestDraw2 [No] symbol `#755191` underlying `n/a` prob `0.8728` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [Yes] symbol `#14890` underlying `n/a` prob `0.0076` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsTournamentParticipant [No] symbol `#14891` underlying `n/a` prob `0.9924` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:Yes] symbol `#583790` underlying `n/a` prob `0.1814` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:priceTouch [template:No] symbol `#583791` underlying `n/a` prob `0.8186` price_source `allMids` vol24h `0.0` oi `0.0`
+- template fallback [Yes] symbol `#755480` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template fallback [No] symbol `#755481` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#776690` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:No] symbol `#776691` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:scalarPrice [template:Long] symbol `#769150` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:scalarPrice [template:Short] symbol `#769151` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:Yes] symbol `#776490` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:binaryPrice [template:No] symbol `#776491` underlying `n/a` prob `0.5` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [Yes] symbol `#715560` underlying `n/a` prob `0.2597` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [No] symbol `#715561` underlying `n/a` prob `0.7403` price_source `allMids` vol24h `0.0` oi `0.0`
+- template:sportsContestParticipant2 [Yes] symbol `#755380` underlying `n/a` prob `0.1573` price_source `allMids` vol24h `0.0` oi `0.0`
 
 ## Request Errors
 
-- `allMids: 429 Client Error: Too Many Requests for url: https://api.hyperliquid.xyz/info`
+- None.
 
 ## Request Warnings
 
