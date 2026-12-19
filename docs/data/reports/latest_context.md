@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T06:07:34.045493+00:00`
-- Market context score: `47.06`
-- News risk score: `42.38`
-- Macro risk score: `30.75`
-- Risk-on score: `29.75`
-- Articles: `25`
+- Generated: `2026-12-19T06:22:55.713566+00:00`
+- Market context score: `47.62`
+- News risk score: `41.82`
+- Macro risk score: `29.65`
+- Risk-on score: `30.12`
+- Articles: `26`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T06:00:00+00:00`
+- Day/swing latest: `2026-12-19T06:15:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
 - macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Countries are racing to build small nuclear reactors. They disagree on who should pay (Energy)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [macro] Fiji extends state of disaster as El Niño fuels severe drought (BBC News)
 - [macro] Release of new Epstein files face uncertain path even with new law, legal experts say (BBC News)
@@ -37,4 +38,3 @@
 - [macro] 'I feel like a beggar' - the financial burden cancer patients face in Kenya (BBC News)
 - [macro] Emotional testimony and an apology: Inside Luigi Mangione’s sentencing (BBC News)
 - [macro] US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster (BBC News)
-- [macro] A little boy's thank you letter takes this Indian film to Oscars (BBC News)
