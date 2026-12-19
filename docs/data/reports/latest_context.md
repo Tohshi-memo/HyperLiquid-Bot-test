@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T05:07:43.142010+00:00`
+- Generated: `2026-12-19T05:22:31.071272+00:00`
 - Market context score: `47.69`
 - News risk score: `41.45`
 - Macro risk score: `31.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T05:00:00+00:00`
+- Day/swing latest: `2026-12-19T05:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
 - [macro] Fiji extends state of disaster as El Niño fuels severe drought (BBC News)
 - [macro] Release of new Epstein files face uncertain path even with new law, legal experts say (BBC News)
 - [macro] Japan approves major defence spending boost in response to 'strong sense of crisis' (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Emotional testimony and an apology: Inside Luigi Mangione’s sentencing (BBC News)
 - [macro] US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster (BBC News)
 - [macro] A little boy's thank you letter takes this Indian film to Oscars (BBC News)
-- [macro] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO (BBC News)
