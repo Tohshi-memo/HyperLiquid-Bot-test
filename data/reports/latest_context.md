@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T11:52:30.584065+00:00`
-- Market context score: `55.25`
-- News risk score: `22.29`
-- Macro risk score: `20.57`
-- Risk-on score: `27.14`
-- Articles: `14`
+- Generated: `2026-12-19T12:07:30.201144+00:00`
+- Market context score: `54.52`
+- News risk score: `23.0`
+- Macro risk score: `22.0`
+- Risk-on score: `26.67`
+- Articles: `12`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T11:45:00+00:00`
+- Day/swing latest: `2026-12-19T12:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `13`, risk hits `2`, risk headline rate `0.1538`, policy hits `0`
+- macro: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `0`
 
 ## Headlines
 
-- [macro] Chinese premiere of Dune: Part Three cancelled (BBC News)
+- [macro] Dune apologises for costume designer's comments after China premiere cancelled (BBC News)
 - [macro] US says thousands of Somali refugees could be deported (BBC News)
 - [commodity] Countries are racing to build small nuclear reactors. They disagree on who should pay (Energy)
 - [macro] Ukraine strikes Russian bridge to Crimea, Russia says (BBC News)
