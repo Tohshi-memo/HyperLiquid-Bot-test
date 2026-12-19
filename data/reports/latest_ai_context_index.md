@@ -2,26 +2,26 @@
 
 Read this first to save AI quota. It tells the analysis which compact files are enough, and when a full JSON file is justified.
 
-- Updated: `2026-12-19T18:52:33.918714+00:00`
+- Updated: `2026-12-19T18:57:29.163608+00:00`
 - Asset price active records: `672`
 - Day/swing records: `12000`
 - Macro indicators: `11`
 - Flow-alert history records: `8640`
 - Correlation status: `ready`
-- Asset price archives: `data/archive/asset_price_history_2026-05.jsonl.gz`, `data/archive/asset_price_history_2026-06.jsonl.gz`, `data/archive/asset_price_history_2026-12.jsonl.gz`
+- Asset price archives: `data/archive/asset_price_history_2026-05.jsonl.gz`, `data/archive/asset_price_history_2026-06.jsonl.gz`
 - Polymarket outcome archives: `data/archive/polymarket_outcome_history_2026-05.jsonl.gz`, `data/archive/polymarket_outcome_history_2026-06.jsonl.gz`
 
 ## First Read Files
 
 - `data/reports/latest_ai_context_index.md` (2374 bytes): Human-readable map.
-- `data/processed/ai_context_index.json` (61719 bytes): Machine-readable map.
-- `data/reports/latest_canary_signals.md` (2380 bytes): Current canary signals.
-- `data/reports/latest_ai_analysis_brief.md` (878 bytes): BTC/ETH/HYPE/SOL compact stats.
+- `data/processed/ai_context_index.json` (61741 bytes): Machine-readable map.
+- `data/reports/latest_canary_signals.md` (2382 bytes): Current canary signals.
+- `data/reports/latest_ai_analysis_brief.md` (876 bytes): BTC/ETH/HYPE/SOL compact stats.
 - `data/reports/latest_macro_indicators.md` (1927 bytes): Macro rates, employment, inflation, dollar, and risk overview.
-- `data/processed/ai_analysis_pack.json` (50615 bytes): Compact strategy stats.
-- `data/reports/latest_asset_universe.md` (5687 bytes): Asset-class overview.
-- `data/reports/latest_asset_features.md` (2260 bytes): Individual asset screen.
-- `data/reports/latest_hip4_outcome.md` (10725 bytes): HIP-4 outcome market overview.
+- `data/processed/ai_analysis_pack.json` (50611 bytes): Compact strategy stats.
+- `data/reports/latest_asset_universe.md` (5660 bytes): Asset-class overview.
+- `data/reports/latest_asset_features.md` (2259 bytes): Individual asset screen.
+- `data/reports/latest_hip4_outcome.md` (10736 bytes): HIP-4 outcome market overview.
 - `data/reports/latest_relationship_scan.md` (3551 bytes): Mechanical relationship candidates.
 - `data/reports/latest_sector_reactions.md` (4593 bytes): Delayed sector reaction overview.
 
