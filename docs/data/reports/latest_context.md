@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T04:37:33.608170+00:00`
+- Generated: `2026-12-19T04:52:31.585148+00:00`
 - Market context score: `47.69`
 - News risk score: `41.45`
 - Macro risk score: `31.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T04:30:00+00:00`
+- Day/swing latest: `2026-12-19T04:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Fiji extends state of disaster as El Niño fuels severe drought (BBC News)
 - [macro] Release of new Epstein files face uncertain path even with new law, legal experts say (BBC News)
 - [macro] Japan approves major defence spending boost in response to 'strong sense of crisis' (BBC News)
 - [macro] How Tulum's 'barefoot-luxury' tourism boom went bust (BBC News)
@@ -37,4 +38,3 @@
 - [macro] US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster (BBC News)
 - [macro] A little boy's thank you letter takes this Indian film to Oscars (BBC News)
 - [macro] Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO (BBC News)
-- [crypto] Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
