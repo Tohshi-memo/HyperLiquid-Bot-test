@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T20:38:01.972341+00:00`
-- Market context score: `63.52`
-- News risk score: `23.0`
-- Macro risk score: `22.0`
-- Risk-on score: `46.67`
-- Articles: `9`
+- Generated: `2026-12-19T20:52:31.148979+00:00`
+- Market context score: `64.25`
+- News risk score: `22.29`
+- Macro risk score: `20.57`
+- Risk-on score: `47.14`
+- Articles: `10`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T20:30:00+00:00`
+- Day/swing latest: `2026-12-19T20:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
+- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [macro] First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies' (BBC News)
 - [macro] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel (BBC News)
 - [macro] Anglo American copper mine in Chile ordered to suspend operations after spill (BBC News)
 - [macro] Romania accuses Russia of attacking three cargo ships in Nato country's waters (BBC News)
