@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T13:52:30.853065+00:00`
-- Market context score: `64.8`
-- News risk score: `21.75`
-- Macro risk score: `19.5`
-- Risk-on score: `47.5`
-- Articles: `10`
+- Generated: `2026-12-19T14:07:30.593710+00:00`
+- Market context score: `64.25`
+- News risk score: `22.29`
+- Macro risk score: `20.57`
+- Risk-on score: `47.14`
+- Articles: `9`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T13:45:00+00:00`
+- Day/swing latest: `2026-12-19T14:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
@@ -37,4 +37,3 @@
 - [macro] Fiji extends state of disaster as El Niño fuels severe drought (BBC News)
 - [macro] Release of new Epstein files faces uncertain path even with new law, legal experts say (BBC News)
 - [macro] Japan approves major defence spending boost in response to 'strong sense of crisis' (BBC News)
-- [macro] How Tulum's 'barefoot-luxury' tourism boom went bust (BBC News)
