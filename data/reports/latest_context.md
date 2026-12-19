@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-19T19:22:26.608883+00:00`
+- Generated: `2026-12-19T19:37:30.934708+00:00`
 - Market context score: `63.52`
 - News risk score: `23.0`
 - Macro risk score: `22.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-19T19:15:00+00:00`
+- Day/swing latest: `2026-12-19T19:30:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel (BBC News)
 - [macro] Anglo American copper mine in Chile ordered to suspend operations after spill (BBC News)
 - [macro] Romania accuses Russia of attacking three cargo ships in Nato country's waters (BBC News)
 - [macro] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general (BBC News)
@@ -35,4 +36,3 @@
 - [crypto] Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Dune distributor apologises for costume designer's comments after China premiere cancelled (BBC News)
-- [macro] US says thousands of Somali refugees could be deported (BBC News)
