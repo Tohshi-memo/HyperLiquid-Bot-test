@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T02:52:31.095079+00:00`
+- Generated: `2026-12-20T03:07:53.278751+00:00`
 - Market context score: `64.8`
 - News risk score: `21.75`
 - Macro risk score: `19.5`
 - Risk-on score: `47.5`
-- Articles: `9`
+- Articles: `8`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,10 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T02:45:00+00:00`
+- Day/swing latest: `2026-12-20T03:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
@@ -35,4 +34,3 @@
 - [macro] Anglo American copper mine in Chile ordered to suspend operations after spill (BBC News)
 - [macro] Romania accuses Russia of attacking three cargo ships in Nato country's waters (BBC News)
 - [macro] Ukraine says it has identified suspect in Kyiv car bomb that killed senior general (BBC News)
-- [crypto] Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
