@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T22:07:26.852831+00:00`
-- Market context score: `55.45`
-- News risk score: `22.49`
-- Macro risk score: `20.59`
-- Risk-on score: `27.78`
-- Articles: `13`
+- Generated: `2026-12-20T22:22:32.587682+00:00`
+- Market context score: `49.39`
+- News risk score: `31.4`
+- Macro risk score: `20.45`
+- Risk-on score: `21.78`
+- Articles: `14`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T22:00:00+00:00`
+- Day/swing latest: `2026-12-20T22:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `2`
+- crypto: articles `5`, risk hits `2`, risk headline rate `0.2`, policy hits `2`
 - macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [crypto] U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [crypto] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (Cointelegraph.com News)
 - [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
 - [macro] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government (BBC News)
-- [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [crypto] How the fight against financial crime is helping criminals (Cointelegraph.com News)
 - [commodity] Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says (Energy)
 - [macro] Maldives says it has documents showing historic claim to Chagos Islands (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
