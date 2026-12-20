@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:23:44.518126+00:00",
+  "updated_at": "2026-12-20T14:37:27.388211+00:00",
   "purpose": "Small cross-market canary pack for detecting early links among news, Polymarket flow, large-flow alerts, and HyperLiquid asset-class prices.",
   "sample_status": {
     "asset_price_records": 672,
@@ -13,209 +13,214 @@
   "signals": [
     {
       "name": "1h_index_leads_crypto",
-      "score": 1.1633,
+      "score": 1.7002,
       "message": "Index perps are stronger than crypto majors; possible risk-on canary."
+    },
+    {
+      "name": "1h_crypto_metal_divergence",
+      "score": -1.6893,
+      "message": "Crypto majors and metals are diverging; useful for risk/hedge regime checks."
     }
   ],
   "class_returns": {
     "15m": {
       "commodity": {
         "count": 13,
-        "avg_return_pct": 0.0001,
-        "median_return_pct": 0.0,
-        "up_pct": 23.08
-      },
-      "crypto_alt": {
-        "count": 240,
-        "avg_return_pct": -0.0325,
-        "median_return_pct": 0.0,
-        "up_pct": 27.92
-      },
-      "crypto_major": {
-        "count": 8,
-        "avg_return_pct": 0.0443,
-        "median_return_pct": 0.0133,
-        "up_pct": 50.0
-      },
-      "equity": {
-        "count": 170,
-        "avg_return_pct": -0.0032,
-        "median_return_pct": 0.0,
-        "up_pct": 40.0
-      },
-      "fx": {
-        "count": 6,
-        "avg_return_pct": -0.0033,
-        "median_return_pct": 0.0,
-        "up_pct": 16.67
-      },
-      "index": {
-        "count": 27,
-        "avg_return_pct": 0.0006,
-        "median_return_pct": 0.0,
-        "up_pct": 7.41
-      },
-      "metal": {
-        "count": 21,
-        "avg_return_pct": 0.0034,
-        "median_return_pct": 0.0,
-        "up_pct": 19.05
-      },
-      "unknown": {
-        "count": 1287,
-        "avg_return_pct": 0.9355,
-        "median_return_pct": 0.0,
-        "up_pct": 15.93
-      }
-    },
-    "1h": {
-      "commodity": {
-        "count": 13,
-        "avg_return_pct": -0.0095,
-        "median_return_pct": 0.0,
-        "up_pct": 7.69
-      },
-      "crypto_alt": {
-        "count": 240,
-        "avg_return_pct": -0.3439,
-        "median_return_pct": -0.1734,
-        "up_pct": 16.67
-      },
-      "crypto_major": {
-        "count": 8,
-        "avg_return_pct": -1.171,
-        "median_return_pct": -1.171,
-        "up_pct": 0.0
-      },
-      "equity": {
-        "count": 170,
-        "avg_return_pct": -0.1382,
-        "median_return_pct": -0.1122,
-        "up_pct": 7.06
-      },
-      "fx": {
-        "count": 6,
-        "avg_return_pct": -0.0008,
-        "median_return_pct": 0.0,
-        "up_pct": 16.67
-      },
-      "index": {
-        "count": 27,
-        "avg_return_pct": -0.0077,
-        "median_return_pct": 0.0,
-        "up_pct": 3.7
-      },
-      "metal": {
-        "count": 21,
-        "avg_return_pct": 0.0027,
-        "median_return_pct": 0.0,
-        "up_pct": 19.05
-      },
-      "unknown": {
-        "count": 1271,
-        "avg_return_pct": 2.0952,
-        "median_return_pct": 0.0,
-        "up_pct": 17.94
-      }
-    },
-    "4h": {
-      "commodity": {
-        "count": 13,
-        "avg_return_pct": 0.0412,
-        "median_return_pct": 0.0,
-        "up_pct": 30.77
-      },
-      "crypto_alt": {
-        "count": 240,
-        "avg_return_pct": 0.3612,
-        "median_return_pct": 0.0416,
-        "up_pct": 51.67
-      },
-      "crypto_major": {
-        "count": 8,
-        "avg_return_pct": 0.2772,
-        "median_return_pct": 0.2003,
-        "up_pct": 62.5
-      },
-      "equity": {
-        "count": 170,
-        "avg_return_pct": 0.0592,
-        "median_return_pct": 0.0078,
-        "up_pct": 54.12
-      },
-      "fx": {
-        "count": 6,
-        "avg_return_pct": 0.0166,
-        "median_return_pct": 0.0,
-        "up_pct": 33.33
-      },
-      "index": {
-        "count": 27,
-        "avg_return_pct": 0.0058,
-        "median_return_pct": 0.0,
-        "up_pct": 7.41
-      },
-      "metal": {
-        "count": 21,
-        "avg_return_pct": 0.018,
-        "median_return_pct": 0.0,
-        "up_pct": 28.57
-      },
-      "unknown": {
-        "count": 1257,
-        "avg_return_pct": 1.5957,
-        "median_return_pct": 0.0,
-        "up_pct": 21.08
-      }
-    },
-    "24h": {
-      "commodity": {
-        "count": 13,
-        "avg_return_pct": 0.0498,
+        "avg_return_pct": -0.0004,
         "median_return_pct": 0.0,
         "up_pct": 15.38
       },
       "crypto_alt": {
         "count": 240,
-        "avg_return_pct": -0.6759,
-        "median_return_pct": -0.8523,
-        "up_pct": 15.0
+        "avg_return_pct": -0.2176,
+        "median_return_pct": -0.1832,
+        "up_pct": 7.92
       },
       "crypto_major": {
         "count": 8,
-        "avg_return_pct": -0.6533,
-        "median_return_pct": -0.6044,
-        "up_pct": 25.0
+        "avg_return_pct": -0.3707,
+        "median_return_pct": -0.385,
+        "up_pct": 0.0
       },
       "equity": {
         "count": 170,
-        "avg_return_pct": -0.5314,
-        "median_return_pct": -0.4672,
-        "up_pct": 10.59
+        "avg_return_pct": -0.135,
+        "median_return_pct": -0.0825,
+        "up_pct": 5.88
       },
       "fx": {
         "count": 6,
-        "avg_return_pct": -0.0023,
-        "median_return_pct": 0.0,
-        "up_pct": 16.67
+        "avg_return_pct": 0.0072,
+        "median_return_pct": 0.002,
+        "up_pct": 50.0
       },
       "index": {
         "count": 27,
-        "avg_return_pct": -0.0354,
+        "avg_return_pct": -0.0075,
         "median_return_pct": 0.0,
         "up_pct": 3.7
       },
       "metal": {
         "count": 21,
-        "avg_return_pct": -0.0111,
+        "avg_return_pct": -0.0131,
         "median_return_pct": 0.0,
-        "up_pct": 9.52
+        "up_pct": 4.76
+      },
+      "unknown": {
+        "count": 1289,
+        "avg_return_pct": 0.4385,
+        "median_return_pct": 0.0,
+        "up_pct": 14.82
+      }
+    },
+    "1h": {
+      "commodity": {
+        "count": 13,
+        "avg_return_pct": -0.0057,
+        "median_return_pct": 0.0,
+        "up_pct": 7.69
+      },
+      "crypto_alt": {
+        "count": 240,
+        "avg_return_pct": -0.8261,
+        "median_return_pct": -0.8003,
+        "up_pct": 6.67
+      },
+      "crypto_major": {
+        "count": 8,
+        "avg_return_pct": -1.7169,
+        "median_return_pct": -1.9028,
+        "up_pct": 0.0
+      },
+      "equity": {
+        "count": 170,
+        "avg_return_pct": -0.3404,
+        "median_return_pct": -0.2557,
+        "up_pct": 4.71
+      },
+      "fx": {
+        "count": 6,
+        "avg_return_pct": 0.0029,
+        "median_return_pct": 0.0,
+        "up_pct": 16.67
+      },
+      "index": {
+        "count": 27,
+        "avg_return_pct": -0.0167,
+        "median_return_pct": 0.0,
+        "up_pct": 3.7
+      },
+      "metal": {
+        "count": 21,
+        "avg_return_pct": -0.0276,
+        "median_return_pct": 0.0,
+        "up_pct": 4.76
+      },
+      "unknown": {
+        "count": 1267,
+        "avg_return_pct": 3.8566,
+        "median_return_pct": 0.0,
+        "up_pct": 17.05
+      }
+    },
+    "4h": {
+      "commodity": {
+        "count": 13,
+        "avg_return_pct": 0.0392,
+        "median_return_pct": 0.0,
+        "up_pct": 30.77
+      },
+      "crypto_alt": {
+        "count": 240,
+        "avg_return_pct": 0.0188,
+        "median_return_pct": 0.0,
+        "up_pct": 35.83
+      },
+      "crypto_major": {
+        "count": 8,
+        "avg_return_pct": -0.2487,
+        "median_return_pct": -0.1756,
+        "up_pct": 25.0
+      },
+      "equity": {
+        "count": 170,
+        "avg_return_pct": -0.1228,
+        "median_return_pct": -0.0819,
+        "up_pct": 20.0
+      },
+      "fx": {
+        "count": 6,
+        "avg_return_pct": 0.0152,
+        "median_return_pct": 0.0,
+        "up_pct": 33.33
+      },
+      "index": {
+        "count": 27,
+        "avg_return_pct": -0.0105,
+        "median_return_pct": 0.0,
+        "up_pct": 3.7
+      },
+      "metal": {
+        "count": 21,
+        "avg_return_pct": 0.0048,
+        "median_return_pct": 0.0,
+        "up_pct": 14.29
+      },
+      "unknown": {
+        "count": 1261,
+        "avg_return_pct": 2.2547,
+        "median_return_pct": 0.0,
+        "up_pct": 20.14
+      }
+    },
+    "24h": {
+      "commodity": {
+        "count": 13,
+        "avg_return_pct": 0.0494,
+        "median_return_pct": 0.0,
+        "up_pct": 15.38
+      },
+      "crypto_alt": {
+        "count": 240,
+        "avg_return_pct": -0.9498,
+        "median_return_pct": -1.0271,
+        "up_pct": 13.75
+      },
+      "crypto_major": {
+        "count": 8,
+        "avg_return_pct": -1.0237,
+        "median_return_pct": -0.8931,
+        "up_pct": 12.5
+      },
+      "equity": {
+        "count": 170,
+        "avg_return_pct": -0.6348,
+        "median_return_pct": -0.5234,
+        "up_pct": 10.59
+      },
+      "fx": {
+        "count": 6,
+        "avg_return_pct": 0.0028,
+        "median_return_pct": 0.0,
+        "up_pct": 16.67
+      },
+      "index": {
+        "count": 27,
+        "avg_return_pct": -0.041,
+        "median_return_pct": 0.0,
+        "up_pct": 3.7
+      },
+      "metal": {
+        "count": 21,
+        "avg_return_pct": -0.0233,
+        "median_return_pct": 0.0,
+        "up_pct": 4.76
       },
       "unknown": {
         "count": 984,
-        "avg_return_pct": 0.8569,
+        "avg_return_pct": 1.435,
         "median_return_pct": 0.0,
-        "up_pct": 25.0
+        "up_pct": 24.29
       }
     }
   },
@@ -224,7 +229,7 @@
       "signal": "flow_alert_score",
       "target": "crypto_alt_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.1139,
+      "correlation": 0.1143,
       "strength": "weak_sample_signal"
     },
     {
@@ -238,56 +243,56 @@
       "signal": "flow_alert_score",
       "target": "commodity_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": -0.081,
+      "correlation": -0.0809,
       "strength": "weak_sample_signal"
     },
     {
       "signal": "flow_alert_score",
       "target": "crypto_major_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.0743,
+      "correlation": 0.0751,
       "strength": "weak_sample_signal"
     },
     {
       "signal": "polymarket_volume_24h",
       "target": "equity_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.0703,
-      "strength": "weak_sample_signal"
-    },
-    {
-      "signal": "flow_alert_score",
-      "target": "index_forward_1h_return_pct",
-      "sample_count": 668,
-      "correlation": 0.0661,
+      "correlation": 0.0726,
       "strength": "weak_sample_signal"
     },
     {
       "signal": "polymarket_volume_24h",
       "target": "crypto_alt_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.0646,
+      "correlation": 0.0696,
+      "strength": "weak_sample_signal"
+    },
+    {
+      "signal": "flow_alert_score",
+      "target": "index_forward_1h_return_pct",
+      "sample_count": 668,
+      "correlation": 0.0663,
       "strength": "weak_sample_signal"
     },
     {
       "signal": "polymarket_volume_24h",
       "target": "index_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.0636,
+      "correlation": 0.0647,
       "strength": "weak_sample_signal"
     },
     {
       "signal": "flow_alert_score",
       "target": "metal_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.0609,
+      "correlation": 0.0611,
       "strength": "weak_sample_signal"
     },
     {
       "signal": "flow_alert_score",
       "target": "equity_forward_1h_return_pct",
       "sample_count": 668,
-      "correlation": 0.0564,
+      "correlation": 0.0568,
       "strength": "weak_sample_signal"
     }
   ],
@@ -304,5 +309,5 @@
     "data/processed/flow_alert_history.json",
     "data/processed/asset_universe_latest.json"
   ],
-  "available_at": "2026-12-20T14:24:39.891157+00:00"
+  "available_at": "2026-12-20T14:38:31.472157+00:00"
 }
