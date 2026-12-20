@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T15:22:54.557673+00:00`
+- Generated: `2026-12-20T15:37:30.408893+00:00`
 - Market context score: `49.78`
 - News risk score: `28.0`
 - Macro risk score: `31.67`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T15:15:00+00:00`
+- Day/swing latest: `2026-12-20T15:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [crypto] How the fight against financial crime is helping criminals (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Microsoft accelerates post-quantum encryption development: Reuters (Cointelegraph.com News)
 - [macro] Jordan executes three men over deadly church shooting (BBC News)
 - [macro] Israeli PM Eisenkot says government 'will not surrender' as protests turn violent (BBC News)
-- [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
