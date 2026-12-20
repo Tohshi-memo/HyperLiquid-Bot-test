@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T07:07:47.155183+00:00`
-- Market context score: `65.56`
-- News risk score: `21.0`
-- Macro risk score: `18.0`
-- Risk-on score: `48.0`
-- Articles: `10`
+- Generated: `2026-12-20T07:22:32.452603+00:00`
+- Market context score: `65.22`
+- News risk score: `21.33`
+- Macro risk score: `18.67`
+- Risk-on score: `47.78`
+- Articles: `9`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T07:00:00+00:00`
+- Day/swing latest: `2026-12-20T07:15:00+00:00`
 
 ## News Categories
 
-- macro: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `0`
+- macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
 
 ## Headlines
 
@@ -35,4 +35,3 @@
 - [macro] Watch: Why thousands of protesters have taken to streets of Tel Aviv (BBC News)
 - [macro] His stunning exam results sparked suspicions of AI cheating - then he was found dead (BBC News)
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
-- [macro] Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel (BBC News)
