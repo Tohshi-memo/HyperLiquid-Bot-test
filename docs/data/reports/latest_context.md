@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T15:52:41.796479+00:00`
+- Generated: `2026-12-20T16:07:33.118084+00:00`
 - Market context score: `49.78`
 - News risk score: `28.0`
 - Macro risk score: `31.67`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T15:45:00+00:00`
+- Day/swing latest: `2026-12-20T16:00:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
-- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [crypto] How the fight against financial crime is helping criminals (Cointelegraph.com News)
 - [commodity] Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says (Energy)
 - [macro] Maldives says it has documents showing historic claim to Chagos Islands (BBC News)
