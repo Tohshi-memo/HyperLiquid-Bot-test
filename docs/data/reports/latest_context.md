@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T13:07:34.497662+00:00`
+- Generated: `2026-12-20T13:22:52.406977+00:00`
 - Market context score: `47.32`
 - News risk score: `30.5`
 - Macro risk score: `36.58`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T13:00:00+00:00`
+- Day/swing latest: `2026-12-20T13:15:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Maldives says it has documents showing historic claim to Chagos Islands (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Microsoft accelerates post-quantum encryption development: Reuters (Cointelegraph.com News)
 - [macro] Jordan executes three men over deadly church shooting (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Ethereum wallets should be quantum-safe without moving funds in 2027 (Cointelegraph.com News)
 - [crypto] Korean crypto investors feeling quantum anxiety as they near retirement: Report (Cointelegraph.com News)
 - [macro] Australia's Home Affairs department hit in latest wave of cyber-attacks (BBC News)
-- [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
