@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T09:22:51.299448+00:00`
+- Generated: `2026-12-20T09:37:51.092067+00:00`
 - Market context score: `65.22`
 - News risk score: `21.33`
 - Macro risk score: `18.67`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T09:15:00+00:00`
+- Day/swing latest: `2026-12-20T09:30:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] Eisenkot says government 'will not surrender' as Israel protests turn violent (BBC News)
 - [crypto] Ethereum wallets should be quantum-safe without moving funds in 2027 (Cointelegraph.com News)
 - [crypto] Korean crypto investors feeling quantum anxiety as they near retirement: Report (Cointelegraph.com News)
-- [macro] Dozens injured as Israel anti-government protests turn violent (BBC News)
 - [macro] Australia's Home Affairs department hit in latest wave of cyber-attacks (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [macro] Serbia seeks international help to investigate factory explosion (BBC News)
