@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T12:00:29.090932+00:00`
-- Market context score: `51.27`
-- News risk score: `26.18`
-- Macro risk score: `28.36`
+- Generated: `2026-12-20T12:07:35.947234+00:00`
+- Market context score: `50.56`
+- News risk score: `27.25`
+- Macro risk score: `30.15`
 - Risk-on score: `24.55`
-- Articles: `13`
+- Articles: `14`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -22,11 +22,12 @@
 
 ## News Categories
 
-- crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `2`
 - macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Microsoft accelerates post-quantum encryption development: Reuters (Cointelegraph.com News)
 - [macro] Jordan executes three men over deadly church shooting (BBC News)
 - [macro] Eisenkot says government 'will not surrender' as Israel protests turn violent (BBC News)
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Australia's Home Affairs department hit in latest wave of cyber-attacks (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [macro] Serbia seeks international help to investigate factory explosion (BBC News)
-- [macro] Hiking boom draws more Kenyans to the mountains despite safety concerns (BBC News)
