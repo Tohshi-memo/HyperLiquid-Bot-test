@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T11:07:26.597848+00:00`
+- Generated: `2026-12-20T11:22:32.276500+00:00`
 - Market context score: `51.27`
 - News risk score: `26.18`
 - Macro risk score: `28.36`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T11:00:00+00:00`
+- Day/swing latest: `2026-12-20T11:15:00+00:00`
 
 ## News Categories
 
@@ -27,10 +27,10 @@
 
 ## Headlines
 
+- [macro] Eisenkot says government 'will not surrender' as Israel protests turn violent (BBC News)
 - [macro] Jordan executes three men over deadly church shooting (BBC News)
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
-- [macro] Eisenkot says government 'will not surrender' as Israel protests turn violent (BBC News)
 - [crypto] Ethereum wallets should be quantum-safe without moving funds in 2027 (Cointelegraph.com News)
 - [crypto] Korean crypto investors feeling quantum anxiety as they near retirement: Report (Cointelegraph.com News)
 - [macro] Australia's Home Affairs department hit in latest wave of cyber-attacks (BBC News)
