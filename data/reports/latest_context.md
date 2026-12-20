@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T17:52:28.583290+00:00`
+- Generated: `2026-12-20T18:07:37.021047+00:00`
 - Market context score: `50.65`
 - News risk score: `27.12`
 - Macro risk score: `29.93`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T17:45:00+00:00`
+- Day/swing latest: `2026-12-20T18:00:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
 - [macro] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government (BBC News)
-- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [crypto] How the fight against financial crime is helping criminals (Cointelegraph.com News)
