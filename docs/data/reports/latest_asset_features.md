@@ -2,29 +2,29 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2026-12-20T16:07:33.118084+00:00`
-- Observed: `2026-12-20T16:00:00+00:00`
+- Generated: `2026-12-20T16:22:30.100845+00:00`
+- Observed: `2026-12-20T16:15:00+00:00`
 - Assets: `1796`
 
 ## Top Activity
 
 - `#14900` unknown price `0.43033` 4h `741.9683` vol `0.0` relationship `market_context_high->#14900_24h`
 - `#114990` unknown price `0.015365` 4h `0.0` vol `0.0` relationship `market_context_high->#114990_4h`
-- `#769681` unknown price `0.033665` 4h `28.6642` vol `0.0` relationship `news_risk_high->#769681_4h`
 - `#721081` unknown price `0.74882` 4h `0.0` vol `0.0` relationship `market_context_high->#721081_24h`
-- `#714821` unknown price `0.372` 4h `12.5567` vol `0.0` relationship `market_context_high->#714821_24h`
-- `#762881` unknown price `0.127485` 4h `8.1023` vol `0.0` relationship `market_context_high->#762881_24h`
+- `#714821` unknown price `0.35` 4h `3.0928` vol `0.0` relationship `market_context_high->#714821_24h`
+- `#769681` unknown price `0.023165` 4h `-11.4657` vol `0.0` relationship `market_context_high->#769681_1h`
 - `#14870` unknown price `0.01195` 4h `0.0` vol `0.0` relationship `market_context_high->#14870_24h`
-- `#778231` unknown price `0.644195` 4h `-0.3866` vol `0.0` relationship `market_context_high->#778231_24h`
-- `#714791` unknown price `0.671` 4h `5.9195` vol `0.0` relationship `market_context_high->#714791_24h`
-- `#714851` unknown price `0.172` 4h `19.8606` vol `0.0` relationship `market_context_high->#714851_24h`
-- `#715810` unknown price `0.000775` 4h `-99.7511` vol `0.0` relationship `market_context_high->#715810_24h`
-- `#769661` unknown price `0.1155` 4h `14.3564` vol `0.0` relationship `market_context_high->#769661_24h`
-- `#769571` unknown price `0.2495` 4h `8.243` vol `0.0` relationship `market_context_high->#769571_24h`
-- `#762811` unknown price `0.085755` 4h `12.3845` vol `0.0` relationship `market_context_high->#762811_24h`
-- `#600430` unknown price `0.09627` 4h `-6.0826` vol `0.0` relationship `market_context_high->#600430_24h`
-- `#748871` unknown price `0.033215` 4h `-5.3434` vol `0.0` relationship `market_context_high->#748871_24h`
-- `#714811` unknown price `0.867` 4h `-0.2875` vol `0.0` relationship `market_context_high->#714811_24h`
-- `#748901` unknown price `0.028045` 4h `0.0` vol `0.0` relationship `market_context_high->#748901_24h`
-- `#748881` unknown price `0.05523` 4h `12.3246` vol `0.0` relationship `market_context_high->#748881_24h`
-- `#769671` unknown price `0.458` 4h `7.0093` vol `0.0` relationship `market_context_high->#769671_24h`
+- `#714791` unknown price `0.6575` 4h `2.4942` vol `0.0` relationship `market_context_high->#714791_24h`
+- `#714851` unknown price `0.15` 4h `4.5296` vol `0.0` relationship `market_context_high->#714851_24h`
+- `#715810` unknown price `0.00075` 4h `-99.7593` vol `0.0` relationship `market_context_high->#715810_24h`
+- `#600430` unknown price `0.10098` 4h `-2.1559` vol `0.0` relationship `market_context_high->#600430_24h`
+- `#714811` unknown price `0.853` 4h `-1.8976` vol `0.0` relationship `market_context_high->#714811_24h`
+- `#715791` unknown price `0.9949` 4h `62.6916` vol `0.0` relationship `market_context_high->#715791_24h`
+- `#714881` unknown price `0.048` 4h `-4.9505` vol `0.0` relationship `market_context_high->#714881_24h`
+- `USELESS` crypto_alt price `0.12958` 4h `4.6139` vol `6062249.84` relationship `market_context_high->USELESS_24h`
+- `RESOLV` crypto_alt price `0.012311` 4h `8.143` vol `1970801.15` relationship `market_context_high->RESOLV_24h`
+- `#539150` unknown price `0.100805` 4h `-3.1699` vol `0.0` relationship `market_context_high->#539150_24h`
+- `#714841` unknown price `0.943` 4h `-0.6322` vol `0.0` relationship `market_context_high->#714841_24h`
+- `#715750` unknown price `0.994905` 4h `136.1232` vol `0.0` relationship `market_context_high->#715750_24h`
+- `#583810` unknown price `0.19516` 4h `-1.6603` vol `0.0` relationship `market_context_high->#583810_24h`
+- `#784350` unknown price `0.320865` 4h `-59.1432` vol `0.0` relationship `market_context_high->#784350_4h`
