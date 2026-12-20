@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T01:07:33.302819+00:00`
-- Market context score: `64.25`
-- News risk score: `22.29`
-- Macro risk score: `20.57`
-- Risk-on score: `47.14`
-- Articles: `8`
+- Generated: `2026-12-20T01:22:28.545082+00:00`
+- Market context score: `64.8`
+- News risk score: `21.75`
+- Macro risk score: `19.5`
+- Risk-on score: `47.5`
+- Articles: `9`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T01:00:00+00:00`
+- Day/swing latest: `2026-12-20T01:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [macro] Hiking boom draws more Kenyans to the mountains despite safety concerns (BBC News)
 - [macro] This family share a home with young offenders - and say it's tougher than regular prison (BBC News)
 - [macro] His stunning exam results sparked suspicions of AI cheating - then he was found dead (BBC News)
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
