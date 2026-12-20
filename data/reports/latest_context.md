@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T17:22:30.150926+00:00`
+- Generated: `2026-12-20T17:37:30.940402+00:00`
 - Market context score: `50.65`
 - News risk score: `27.12`
 - Macro risk score: `29.93`
 - Risk-on score: `24.55`
 - Articles: `16`
-- Polymarket markets: `389`
+- Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T17:15:00+00:00`
+- Day/swing latest: `2026-12-20T17:30:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 ## Headlines
 
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
+- [macro] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government (BBC News)
 - [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Maldives says it has documents showing historic claim to Chagos Islands (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Microsoft accelerates post-quantum encryption development: Reuters (Cointelegraph.com News)
-- [macro] Jordan executes three men over deadly church shooting (BBC News)
