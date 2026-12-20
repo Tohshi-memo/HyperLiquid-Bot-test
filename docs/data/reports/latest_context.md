@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T10:52:32.105562+00:00`
+- Generated: `2026-12-20T11:07:26.597848+00:00`
 - Market context score: `51.27`
 - News risk score: `26.18`
 - Macro risk score: `28.36`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T10:45:00+00:00`
+- Day/swing latest: `2026-12-20T11:00:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Jordan executes three men over deadly church shooting (BBC News)
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
 - [macro] Eisenkot says government 'will not surrender' as Israel protests turn violent (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [macro] Serbia seeks international help to investigate factory explosion (BBC News)
 - [macro] Hiking boom draws more Kenyans to the mountains despite safety concerns (BBC News)
-- [macro] This family share a home with young offenders - and say it's tougher than regular prison (BBC News)
