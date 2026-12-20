@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T13:52:50.527492+00:00`
-- Market context score: `48.65`
-- News risk score: `29.15`
-- Macro risk score: `33.92`
-- Risk-on score: `23.33`
+- Generated: `2026-12-20T14:07:26.416392+00:00`
+- Market context score: `47.38`
+- News risk score: `30.4`
+- Macro risk score: `36.42`
+- Risk-on score: `22.5`
 - Articles: `13`
 - Polymarket markets: `389`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T13:45:00+00:00`
+- Day/swing latest: `2026-12-20T14:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `2`
-- macro: articles `8`, risk hits `3`, risk headline rate `0.375`, policy hits `0`
+- crypto: articles `5`, risk hits `0`, risk headline rate `0.0`, policy hits `2`
+- macro: articles `7`, risk hits `3`, risk headline rate `0.4286`, policy hits `0`
 
 ## Headlines
 
+- [crypto] How the fight against financial crime is helping criminals (Cointelegraph.com News)
 - [commodity] Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says (Energy)
 - [macro] Maldives says it has documents showing historic claim to Chagos Islands (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
 - [macro] Iran bans sale of GTA 6 over violence and nudity (BBC News)
 - [crypto] Ethereum wallets should be quantum-safe without moving funds in 2027 (Cointelegraph.com News)
-- [crypto] Korean crypto investors feeling quantum anxiety as they near retirement: Report (Cointelegraph.com News)
