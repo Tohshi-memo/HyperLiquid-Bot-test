@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-20T08:37:43.828984+00:00`
-- Market context score: `65.22`
-- News risk score: `21.33`
-- Macro risk score: `18.67`
-- Risk-on score: `47.78`
-- Articles: `10`
+- Generated: `2026-12-20T08:52:29.618741+00:00`
+- Market context score: `64.8`
+- News risk score: `21.75`
+- Macro risk score: `19.5`
+- Risk-on score: `47.5`
+- Articles: `9`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-20T08:30:00+00:00`
+- Day/swing latest: `2026-12-20T08:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
+- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
@@ -36,4 +36,3 @@
 - [macro] This family share a home with young offenders - and say it's tougher than regular prison (BBC News)
 - [macro] Watch: Why thousands of protesters have taken to streets of Tel Aviv (BBC News)
 - [macro] His stunning exam results sparked suspicions of AI cheating - then he was found dead (BBC News)
-- [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
