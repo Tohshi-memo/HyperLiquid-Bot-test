@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T13:52:32.104289+00:00`
-- Market context score: `51.06`
-- News risk score: `37.25`
-- Macro risk score: `22.79`
-- Risk-on score: `31.31`
-- Articles: `42`
+- Generated: `2026-12-21T14:07:29.538742+00:00`
+- Market context score: `50.23`
+- News risk score: `38.69`
+- Macro risk score: `22.74`
+- Risk-on score: `30.66`
+- Articles: `44`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T13:45:00+00:00`
+- Day/swing latest: `2026-12-21T14:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `17`, risk hits `7`, risk headline rate `0.2941`, policy hits `2`
+- crypto: articles `19`, risk hits `8`, risk headline rate `0.3158`, policy hits `2`
 - macro: articles `24`, risk hits `3`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin developers propose new ways to protect BTC without retiring existing security (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Aptos community approves post-quantum signatures with 100% support (Cointelegraph.com News)
 - [crypto] Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (Cointelegraph.com News)
 - [macro] Four Seasons singer Frankie Valli dies aged 92 (BBC News)
 - [macro] China threatens 'measures' against US laws to restrict AI chip exports (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Aliens and Terminator actor Lance Henriksen dies at 86 (BBC News)
 - [crypto] Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards (Cointelegraph.com News)
 - [crypto] Ethereum plans to suspend security penalty over quantum attack concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Five children among 19 dead after flash flood engulfs Ecuadorean coastal town (BBC News)
-- [macro] US braces for storm that could bring Christmas travel disruption (BBC News)
