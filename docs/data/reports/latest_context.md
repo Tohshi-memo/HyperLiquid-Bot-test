@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T13:22:31.765385+00:00`
-- Market context score: `43.26`
-- News risk score: `39.9`
+- Generated: `2026-12-21T13:37:32.627613+00:00`
+- Market context score: `51.06`
+- News risk score: `37.25`
 - Macro risk score: `22.79`
-- Risk-on score: `16.21`
+- Risk-on score: `31.31`
 - Articles: `42`
 - Polymarket markets: `391`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T13:15:00+00:00`
+- Day/swing latest: `2026-12-21T13:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `17`, risk hits `9`, risk headline rate `0.3529`, policy hits `2`
+- crypto: articles `17`, risk hits `7`, risk headline rate `0.2941`, policy hits `2`
 - macro: articles `24`, risk hits `3`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (Cointelegraph.com News)
+- [macro] Four Seasons singer Frankie Valli dies aged 92 (BBC News)
 - [macro] China threatens 'measures' against US laws to restrict AI chip exports (BBC News)
 - [macro] China threatens 'measures' against US laws to restrict AI chip exports (BBC News)
 - [macro] European investigators to help Serbia establish cause of deadly explosion (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Ethereum plans to suspend security penalty over quantum attack concerns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Five children among 19 dead after flash flood engulfs Ecuadorean coastal town (BBC News)
 - [macro] US braces for storm that could bring Christmas travel disruption (BBC News)
-- [macro] When Frankie Valli was awarded a star on Hollywood Walk of Fame (BBC News)
-- [macro] One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027 (BBC News)
