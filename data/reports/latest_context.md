@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T19:07:59.404640+00:00`
+- Generated: `2026-12-21T19:22:31.969503+00:00`
 - Market context score: `52.58`
 - News risk score: `38.6`
 - Macro risk score: `24.64`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T19:00:00+00:00`
+- Day/swing latest: `2026-12-21T19:15:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
 - [commodity] Goldman and two other banks see a solar rebound in 2027. Here are their stock picks (Energy)
 - [crypto] Bitmine reaches 5% of Ether supply despite $11B in paper losses (Cointelegraph.com News)
-- [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
 - [crypto] Bitcoin falls toward $45K as Iran vows to break US naval blockade (Cointelegraph.com News)
 - [crypto] TAC bridge suffers 3rd security breach of 2026 as token plunges 88% (Cointelegraph.com News)
 - [macro] Greenland's PM says plan made in case he was seized by US (BBC News)
