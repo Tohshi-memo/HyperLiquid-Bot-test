@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T21:37:31.399897+00:00`
-- Market context score: `48.41`
-- News risk score: `39.9`
-- Macro risk score: `23.57`
-- Risk-on score: `27.95`
+- Generated: `2026-12-21T21:52:33.731855+00:00`
+- Market context score: `46.6`
+- News risk score: `41.5`
+- Macro risk score: `24.05`
+- Risk-on score: `25.45`
 - Articles: `44`
-- Polymarket markets: `392`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T21:30:00+00:00`
+- Day/swing latest: `2026-12-21T21:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `21`, risk hits `9`, risk headline rate `0.3333`, policy hits `1`
-- macro: articles `20`, risk hits `1`, risk headline rate `0.05`, policy hits `0`
+- crypto: articles `22`, risk hits `11`, risk headline rate `0.3636`, policy hits `1`
+- macro: articles `19`, risk hits `1`, risk headline rate `0.0526`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] US Congress passes AI chip export control legislation in wake of Nvidia scandal (BBC News)
+- [crypto] US Congress passes bill to ban prediction market bets on war, death (Cointelegraph.com News)
 - [crypto] AI models cast doubt on agentic payments gaining traction in 2027 (Cointelegraph.com News)
 - [policy] Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect (FRB: Press Release - All Releases)
 - [crypto] Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,5 +39,3 @@
 - [crypto] SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] BlackRock, VanEck funds rank highest in Solana token risk assessment (Cointelegraph.com News)
 - [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
-- [macro] Two polar bears killed in Iceland after rare sighting in country (BBC News)
-- [macro] Ukrainians in 'tormented city' see life upended by Russian strikes (BBC News)
