@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T20:52:32.409540+00:00`
-- Market context score: `50.69`
-- News risk score: `39.56`
-- Macro risk score: `23.0`
-- Risk-on score: `32.52`
-- Articles: `44`
+- Generated: `2026-12-21T21:07:39.009739+00:00`
+- Market context score: `47.27`
+- News risk score: `41.17`
+- Macro risk score: `25.61`
+- Risk-on score: `27.26`
+- Articles: `45`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T20:45:00+00:00`
+- Day/swing latest: `2026-12-21T21:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `21`, risk hits `9`, risk headline rate `0.3333`, policy hits `1`
 - macro: articles `21`, risk hits `2`, risk headline rate `0.0952`, policy hits `0`
+- policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [policy] Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect (FRB: Press Release - All Releases)
+- [crypto] Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Microsoft boss calls out 'ever-increasing tax' created by new AI models (BBC News)
 - [crypto] JPMorgan extends blockchain deposit services to Japanese lenders (Cointelegraph.com News)
 - [crypto] SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,5 +39,3 @@
 - [macro] Two polar bears killed in Iceland after rare sighting in country (BBC News)
 - [macro] Ukrainians in 'tormented city' see life upended by Russian strikes (BBC News)
 - [commodity] Goldman and two other banks see a solar rebound in 2027. Here are their stock picks (Energy)
-- [crypto] Bitmine reaches 5% of Ether supply despite $11B in paper losses (Cointelegraph.com News)
-- [macro] Large mosaic unearthed at school where Aristotle taught Alexander the Great (BBC News)
