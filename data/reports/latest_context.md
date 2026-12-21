@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T22:52:33.044978+00:00`
+- Generated: `2026-12-21T23:07:40.025453+00:00`
 - Market context score: `46.52`
 - News risk score: `41.98`
 - Macro risk score: `24.71`
 - Risk-on score: `25.95`
 - Articles: `39`
-- Polymarket markets: `392`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T22:45:00+00:00`
+- Day/swing latest: `2026-12-21T23:00:00+00:00`
 
 ## News Categories
 
@@ -29,11 +29,11 @@
 
 ## Headlines
 
+- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
+- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC News)
-- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
-- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] US Congress passes bill to ban prediction market bets on war, death (Cointelegraph.com News)
 - [crypto] AI models cast doubt on agentic payments gaining traction in 2027 (Cointelegraph.com News)
