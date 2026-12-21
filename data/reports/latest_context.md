@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T14:52:41.520219+00:00`
+- Generated: `2026-12-21T15:07:37.251152+00:00`
 - Market context score: `47.5`
 - News risk score: `39.89`
 - Macro risk score: `25.14`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T14:45:00+00:00`
+- Day/swing latest: `2026-12-21T15:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
+- [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] China threatens measures against US laws to restrict AI chip exports (BBC News)
 - [macro] China threatens measures against US laws to restrict AI chip exports (BBC News)
 - [macro] Lawsuit challenges Trump renaming of Lake Ontario to Lake America (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Bitcoin developers propose new ways to protect BTC without retiring existing security (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Aptos community approves post-quantum signatures with 100% support (Cointelegraph.com News)
 - [crypto] Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (Cointelegraph.com News)
-- [macro] Four Seasons singer Frankie Valli dies aged 92 (BBC News)
-- [macro] European investigators to help Serbia establish cause of deadly explosion (BBC News)
