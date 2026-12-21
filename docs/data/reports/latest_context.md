@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T14:22:54.610678+00:00`
-- Market context score: `50.23`
-- News risk score: `38.69`
-- Macro risk score: `22.74`
-- Risk-on score: `30.66`
-- Articles: `44`
-- Polymarket markets: `392`
+- Generated: `2026-12-21T14:37:29.748598+00:00`
+- Market context score: `47.66`
+- News risk score: `39.9`
+- Macro risk score: `24.65`
+- Risk-on score: `26.68`
+- Articles: `45`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T14:15:00+00:00`
+- Day/swing latest: `2026-12-21T14:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `19`, risk hits `8`, risk headline rate `0.3158`, policy hits `2`
-- macro: articles `24`, risk hits `3`, risk headline rate `0.125`, policy hits `0`
+- macro: articles `25`, risk hits `4`, risk headline rate `0.16`, policy hits `0`
 
 ## Headlines
 
+- [macro] China threatens measures against US laws to restrict AI chip exports (BBC News)
+- [macro] China threatens measures against US laws to restrict AI chip exports (BBC News)
+- [macro] Lawsuit challenges Trump renaming of Lake Ontario to Lake America (BBC News)
 - [commodity] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin developers propose new ways to protect BTC without retiring existing security (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Aptos community approves post-quantum signatures with 100% support (Cointelegraph.com News)
 - [crypto] Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (Cointelegraph.com News)
 - [macro] Four Seasons singer Frankie Valli dies aged 92 (BBC News)
-- [macro] China threatens measures against US laws to restrict AI chip exports (BBC News)
-- [macro] China threatens measures against US laws to restrict AI chip exports (BBC News)
 - [macro] European investigators to help Serbia establish cause of deadly explosion (BBC News)
-- [macro] Aliens and Terminator actor Lance Henriksen dies at 86 (BBC News)
