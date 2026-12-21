@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T16:52:33.016930+00:00`
-- Market context score: `50.43`
-- News risk score: `39.55`
-- Macro risk score: `24.57`
-- Risk-on score: `32.53`
-- Articles: `44`
+- Generated: `2026-12-21T17:07:47.937746+00:00`
+- Market context score: `50.74`
+- News risk score: `41.37`
+- Macro risk score: `25.62`
+- Risk-on score: `35.15`
+- Articles: `43`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T16:45:00+00:00`
+- Day/swing latest: `2026-12-21T17:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `19`, risk hits `8`, risk headline rate `0.3158`, policy hits `1`
-- macro: articles `24`, risk hits `4`, risk headline rate `0.1667`, policy hits `0`
+- crypto: articles `20`, risk hits `9`, risk headline rate `0.35`, policy hits `1`
+- macro: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
 
 ## Headlines
 
+- [crypto] TAC bridge suffers 3rd security breach of 2026 as token plunges 88% (Cointelegraph.com News)
 - [macro] Greenland's PM says plan made in case he was seized by US (BBC News)
 - [crypto] Tom Lee says Bitmine is done buying ether after amassing 5% of its supply (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Lawsuit challenges Trump renaming of Lake Ontario to Lake America (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
