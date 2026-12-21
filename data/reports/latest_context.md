@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T07:22:28.240541+00:00`
+- Generated: `2026-12-21T07:37:44.285862+00:00`
 - Market context score: `44.95`
 - News risk score: `47.38`
 - Macro risk score: `25.33`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T07:15:00+00:00`
+- Day/swing latest: `2026-12-21T07:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] 'The young are dying': Drones carrying heroin plague skies of India's Punjab (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [commodity] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue (Energy)
 - [macro] Thai police launch trafficking probe as 240 foreigners found on islands (BBC News)
 - [crypto] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate (Cointelegraph.com News)
-- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
