@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T04:52:27.787969+00:00`
-- Market context score: `51.61`
+- Generated: `2026-12-21T05:07:26.074772+00:00`
+- Market context score: `49.81`
 - News risk score: `41.18`
 - Macro risk score: `21.88`
-- Risk-on score: `35.5`
+- Risk-on score: `31.5`
 - Articles: `21`
 - Polymarket markets: `391`
 
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T04:45:00+00:00`
+- Day/swing latest: `2026-12-21T05:00:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] Thai police launch trafficking probe as 240 foreigners found on islands (BBC News)
 - [crypto] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate (Cointelegraph.com News)
 - [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
-- [macro] Over 120 migrants found on Thai island sparks trafficking investigation (BBC News)
 - [macro] Stanford student charged with rape is back in class - many on campus want to know why (BBC News)
 - [macro] Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules (BBC News)
 - [macro] US braces for storm that could bring Christmas travel disruption (BBC News)
