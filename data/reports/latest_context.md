@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T21:07:39.009739+00:00`
+- Generated: `2026-12-21T21:22:33.813152+00:00`
 - Market context score: `47.27`
 - News risk score: `41.17`
 - Macro risk score: `25.61`
 - Risk-on score: `27.26`
 - Articles: `45`
-- Polymarket markets: `391`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T21:00:00+00:00`
+- Day/swing latest: `2026-12-21T21:15:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] AI models cast doubt on agentic payments gaining traction in 2027 (Cointelegraph.com News)
 - [policy] Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect (FRB: Press Release - All Releases)
 - [crypto] Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Microsoft boss calls out 'ever-increasing tax' created by new AI models (BBC News)
@@ -38,4 +39,3 @@
 - [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
 - [macro] Two polar bears killed in Iceland after rare sighting in country (BBC News)
 - [macro] Ukrainians in 'tormented city' see life upended by Russian strikes (BBC News)
-- [commodity] Goldman and two other banks see a solar rebound in 2027. Here are their stock picks (Energy)
