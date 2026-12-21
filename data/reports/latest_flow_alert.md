@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-21T17:00:32.262087+00:00`
-- Flow alert score: `18.16`
+- Generated: `2026-12-21T17:05:38.765583+00:00`
+- Flow alert score: `17.96`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6443366.39`
-- Polymarket volume z-score: `0.29`
+- Polymarket 24h volume: `6379809.9`
+- Polymarket volume z-score: `0.24`
 
 ## Top Polymarket Markets
 
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `494931.141307` | liquidity: `304789.662536614`
-- Trump out as President before 2027? | 24h volume: `479791.51458` | liquidity: `334010.39469403`
-- Will Russia announce a new forced mobilization by December 31, 2026? | 24h volume: `475042.184951` | liquidity: `33169.244061151`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `266856.717892` | liquidity: `147484.007130705`
-- Will Satoshi move any Bitcoin by June 30, 2027? | 24h volume: `196447.624249` | liquidity: `63197.49975128`
-- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `167243.770111` | liquidity: `140072.088283109`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `495088.417671` | liquidity: `298639.943584576`
+- Trump out as President before 2027? | 24h volume: `479012.10458` | liquidity: `346083.73506403`
+- Will Russia announce a new forced mobilization by December 31, 2026? | 24h volume: `474538.70927` | liquidity: `39240.237851151`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `266856.717892` | liquidity: `146148.154710705`
+- Will Satoshi move any Bitcoin by June 30, 2027? | 24h volume: `196447.624249` | liquidity: `62411.02935128`
+- Will Delcy Rodríguez be the leader of Venezuela end of 2026? | 24h volume: `168208.073648` | liquidity: `136371.346541113`
 - Will the Fear & Greed Index be between 35 and 44 on December 18? | 24h volume: `147895.552141` | liquidity: `15628.977493002`
-- Will Abdul El-Sayed win the 2028 US Presidential Election? | 24h volume: `130588.292563` | liquidity: `249879.795160076`
+- Will Nicolás Maduro be the leader of Venezuela end of 2026? | 24h volume: `130665.88075` | liquidity: `128139.406250941`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
