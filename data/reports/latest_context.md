@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T18:22:38.318430+00:00`
-- Market context score: `56.57`
-- News risk score: `37.89`
-- Macro risk score: `21.66`
-- Risk-on score: `43.67`
+- Generated: `2026-12-21T18:37:34.526594+00:00`
+- Market context score: `56.86`
+- News risk score: `37.34`
+- Macro risk score: `22.13`
+- Risk-on score: `44.04`
 - Articles: `38`
 - Polymarket markets: `391`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T18:15:00+00:00`
+- Day/swing latest: `2026-12-21T18:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `18`, risk hits `8`, risk headline rate `0.3333`, policy hits `1`
-- macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `0`
+- crypto: articles `19`, risk hits `8`, risk headline rate `0.3158`, policy hits `1`
+- macro: articles `18`, risk hits `2`, risk headline rate `0.1111`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitmine reaches 5% of Ether supply despite $11B in paper losses (Cointelegraph.com News)
 - [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
 - [crypto] Bitcoin falls toward $45K as Iran vows to break US naval blockade (Cointelegraph.com News)
 - [crypto] TAC bridge suffers 3rd security breach of 2026 as token plunges 88% (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] China vows measures against US laws to restrict AI chip exports (BBC News)
 - [macro] China vows measures against US laws to restrict AI chip exports (BBC News)
 - [macro] 'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge (BBC News)
-- [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
