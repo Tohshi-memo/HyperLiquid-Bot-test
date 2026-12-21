@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T03:37:35.944748+00:00`
-- Market context score: `35.43`
-- News risk score: `49.88`
-- Macro risk score: `30.12`
-- Risk-on score: `10.0`
-- Articles: `8`
+- Generated: `2026-12-21T03:43:16.869027+00:00`
+- Market context score: `41.71`
+- News risk score: `47.76`
+- Macro risk score: `26.25`
+- Risk-on score: `20.71`
+- Articles: `18`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -23,15 +23,17 @@
 ## News Categories
 
 - crypto: articles `4`, risk hits `4`, risk headline rate `0.5`, policy hits `1`
-- macro: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
+- macro: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `0`
 
 ## Headlines
 
 - [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
+- [macro] Over 120 migrants found on Thai island sparks trafficking investigation (BBC News)
+- [macro] Stanford student charged with rape is back in class - many on campus want to know why (BBC News)
+- [macro] Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules (BBC News)
+- [macro] US braces for storm that could bring Christmas travel disruption (BBC News)
 - [crypto] Microsoft CEO warns AI risks tipping the scales in favor of hackers (Cointelegraph.com News)
+- [macro] Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC (BBC News)
+- [macro] We're optimistic about the new Spanish government (BBC News)
 - [crypto] Adam Back sparks speculation with comment about Satoshi moving bitcoin (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
-- [crypto] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (Cointelegraph.com News)
-- [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
-- [macro] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government (BBC News)
+- [macro] Drug-carrying drones leave India's Punjab gripped by fear and addiction (BBC News)
