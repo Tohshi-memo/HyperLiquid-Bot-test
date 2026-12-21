@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T00:07:27.310503+00:00`
+- Generated: `2026-12-21T00:22:35.275537+00:00`
 - Market context score: `47.6`
 - News risk score: `33.54`
 - Macro risk score: `20.57`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T00:00:00+00:00`
+- Day/swing latest: `2026-12-21T00:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [crypto] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
 - [crypto] How the fight against financial crime is helping criminals (Cointelegraph.com News)
 - [commodity] Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says (Energy)
-- [macro] Maldives says it has documents showing historic claim to Chagos Islands (BBC News)
