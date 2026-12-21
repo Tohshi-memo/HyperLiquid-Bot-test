@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T08:37:33.391776+00:00`
-- Market context score: `37.14`
-- News risk score: `47.93`
-- Macro risk score: `26.48`
-- Risk-on score: `10.79`
-- Articles: `27`
+- Generated: `2026-12-21T08:52:29.290825+00:00`
+- Market context score: `38.87`
+- News risk score: `45.39`
+- Macro risk score: `26.42`
+- Risk-on score: `12.46`
+- Articles: `28`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T08:30:00+00:00`
+- Day/swing latest: `2026-12-21T08:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `8`, risk hits `6`, risk headline rate `0.5`, policy hits `2`
+- crypto: articles `9`, risk hits `6`, risk headline rate `0.4444`, policy hits `2`
 - macro: articles `18`, risk hits `3`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’ (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] 'The young are dying': Drones carrying heroin plague skies of India's Punjab (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Four Seasons singer Frankie Valli has died aged 92 (BBC News)
 - [crypto] Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Burundi dismisses rebel claims over drone attacks in eastern DR Congo (BBC News)
-- [crypto] Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
