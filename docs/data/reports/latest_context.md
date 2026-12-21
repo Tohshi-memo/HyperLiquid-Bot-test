@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T22:22:30.374525+00:00`
-- Market context score: `45.89`
-- News risk score: `43.38`
-- Macro risk score: `23.63`
-- Risk-on score: `25.32`
-- Articles: `42`
+- Generated: `2026-12-21T22:37:31.187098+00:00`
+- Market context score: `46.96`
+- News risk score: `41.7`
+- Macro risk score: `23.65`
+- Risk-on score: `26.28`
+- Articles: `41`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T22:15:00+00:00`
+- Day/swing latest: `2026-12-21T22:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `19`, risk hits `11`, risk headline rate `0.4211`, policy hits `1`
+- crypto: articles `18`, risk hits `9`, risk headline rate `0.3889`, policy hits `1`
 - macro: articles `20`, risk hits `1`, risk headline rate `0.05`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
@@ -31,6 +31,7 @@
 
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] US Congress passes bill to ban prediction market bets on war, death (Cointelegraph.com News)
 - [crypto] AI models cast doubt on agentic payments gaining traction in 2027 (Cointelegraph.com News)
 - [policy] Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect (FRB: Press Release - All Releases)
@@ -38,4 +39,3 @@
 - [macro] Microsoft boss calls out 'ever-increasing tax' created by new AI models (BBC News)
 - [crypto] JPMorgan extends blockchain deposit services to Japanese lenders: Report (Cointelegraph.com News)
 - [crypto] SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC News)
