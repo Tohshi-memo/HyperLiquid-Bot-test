@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T03:08:19.222982+00:00`
+- Generated: `2026-12-21T03:22:32.980753+00:00`
 - Market context score: `37.09`
 - News risk score: `48.17`
 - Macro risk score: `26.78`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T03:00:00+00:00`
+- Day/swing latest: `2026-12-21T03:15:00+00:00`
 
 ## News Categories
 
@@ -27,12 +27,12 @@
 
 ## Headlines
 
+- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [crypto] Microsoft CEO warns AI risks tipping the scales in favor of hackers (Cointelegraph.com News)
 - [crypto] Adam Back sparks speculation with comment about Satoshi moving bitcoin (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [crypto] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (Cointelegraph.com News)
-- [macro] Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (BBC News)
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
 - [macro] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government (BBC News)
 - [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
