@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-21T02:45:35.287894+00:00`
+- Generated: `2026-12-21T02:50:32.853960+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `4953726.89`
-- Polymarket volume z-score: `-0.96`
+- Polymarket 24h volume: `5259592.23`
+- Polymarket volume z-score: `-0.7`
 
 ## Top Polymarket Markets
 
-- Will Russia announce a new forced mobilization by December 31, 2026? | 24h volume: `468476.010593` | liquidity: `45283.2712`
-- Will Pete Hegseth leave the Trump administration before 2027? | 24h volume: `336649.055311` | liquidity: `101328.237834218`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `267801.593618` | liquidity: `152175.545403879`
-- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `226459.37706` | liquidity: `218785.270220538`
-- Trump out as President before 2027? | 24h volume: `190209.884382` | liquidity: `483059.019532676`
-- Will Bitcoin reach $48,000 December 14-20? | 24h volume: `137310.951429` | liquidity: `41145.56547`
-- Will Runway default before 2028? | 24h volume: `136140.334313` | liquidity: `6144.327`
-- Will Bitcoin dip to $44,000 December 14-20? | 24h volume: `129175.726683` | liquidity: `37288.05705`
+- Will Russia announce a new forced mobilization by December 31, 2026? | 24h volume: `467270.811557` | liquidity: `48194.16683`
+- Will Pete Hegseth leave the Trump administration before 2027? | 24h volume: `330479.123665` | liquidity: `101741.066364218`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `268212.35886` | liquidity: `153561.961613879`
+- Jensen Huang announced resignation or removal again by December 31, 2026? | 24h volume: `230328.56706` | liquidity: `208911.79708`
+- Trump out as President before 2027? | 24h volume: `190209.884382` | liquidity: `483080.069372676`
+- Will Bitcoin reach $48,000 December 14-20? | 24h volume: `137730.088572` | liquidity: `41276.67957`
+- Will Runway default before 2028? | 24h volume: `136140.334313` | liquidity: `6521.4727`
+- Will Satoshi move any Bitcoin by June 30, 2027? | 24h volume: `131477.91975` | liquidity: `12699.0905178`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
