@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T08:23:00.401530+00:00`
-- Market context score: `36.86`
-- News risk score: `48.29`
-- Macro risk score: `27.13`
-- Risk-on score: `10.71`
-- Articles: `22`
-- Polymarket markets: `392`
+- Generated: `2026-12-21T08:37:33.391776+00:00`
+- Market context score: `37.14`
+- News risk score: `47.93`
+- Macro risk score: `26.48`
+- Risk-on score: `10.79`
+- Articles: `27`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T08:15:00+00:00`
+- Day/swing latest: `2026-12-21T08:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `8`, risk hits `6`, risk headline rate `0.5`, policy hits `2`
-- macro: articles `13`, risk hits `2`, risk headline rate `0.1538`, policy hits `0`
+- macro: articles `18`, risk hits `3`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
 - [macro] Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules (BBC News)
 - [macro] Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says (BBC News)
 - [macro] 'The young are dying': Drones carrying heroin plague skies of India's Punjab (BBC News)
+- [macro] Equatorial Guinea president's son freed after repaying money for plane sale (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Binance says Ukraine is a key market while hedging on 2027 local exchange plans (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Four Seasons singer Frankie Valli has died aged 92 (BBC News)
 - [crypto] Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Burundi dismisses rebel claims over drone attacks in eastern DR Congo (BBC News)
 - [crypto] Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [commodity] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue (Energy)
-- [macro] Thai police launch trafficking probe as 240 foreigners found on islands (BBC News)
-- [crypto] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate (Cointelegraph.com News)
