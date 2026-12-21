@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T15:52:47.309944+00:00`
+- Generated: `2026-12-21T16:07:34.966503+00:00`
 - Market context score: `47.12`
 - News risk score: `40.11`
 - Macro risk score: `25.1`
@@ -14,11 +14,11 @@
 - Asset universe count: `1819`
 - Asset price history records: `672`
 
-- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:187, fx:6, index:27, metal:21, unknown:1317`
+- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:188, fx:6, index:27, metal:21, unknown:1316`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T15:45:00+00:00`
+- Day/swing latest: `2026-12-21T16:00:00+00:00`
 
 ## News Categories
 
@@ -29,12 +29,12 @@
 ## Headlines
 
 - [commodity] Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue (Energy)
+- [macro] China vows measures against US laws to restrict AI chip exports (BBC News)
+- [macro] China vows measures against US laws to restrict AI chip exports (BBC News)
 - [macro] Thousands without power in northwest US as winter storm snarls travel before Christmas (BBC News)
 - [macro] Lawsuit challenges Trump renaming of Lake Ontario to Lake America (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
-- [macro] China vows measures against US laws to restrict AI chip exports (BBC News)
-- [macro] China vows measures against US laws to restrict AI chip exports (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin developers propose new ways to protect BTC without retiring existing security (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Aptos community approves post-quantum signatures with 100% support (Cointelegraph.com News)
