@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T03:22:32.980753+00:00`
-- Market context score: `37.09`
-- News risk score: `48.17`
-- Macro risk score: `26.78`
-- Risk-on score: `11.0`
-- Articles: `9`
+- Generated: `2026-12-21T03:37:35.944748+00:00`
+- Market context score: `35.43`
+- News risk score: `49.88`
+- Macro risk score: `30.12`
+- Risk-on score: `10.0`
+- Articles: `8`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T03:15:00+00:00`
+- Day/swing latest: `2026-12-21T03:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `4`, risk hits `4`, risk headline rate `0.5`, policy hits `1`
-- macro: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
@@ -35,4 +35,3 @@
 - [crypto] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (Cointelegraph.com News)
 - [macro] First Lady Melania Trump calls Republican's Epstein allegations 'lies' (BBC News)
 - [macro] Hezbollah supporters protest in Beirut amid stand-off with Lebanese government (BBC News)
-- [macro] Vance calls out hecklers as he's booed at conservative conference (BBC News)
