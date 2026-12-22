@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T05:07:34.126481+00:00`
-- Market context score: `35.45`
-- News risk score: `51.55`
-- Macro risk score: `30.48`
-- Risk-on score: `11.6`
-- Articles: `30`
+- Generated: `2026-12-22T05:23:00.154579+00:00`
+- Market context score: `36.64`
+- News risk score: `49.81`
+- Macro risk score: `30.45`
+- Risk-on score: `12.75`
+- Articles: `31`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T05:00:00+00:00`
+- Day/swing latest: `2026-12-22T05:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `13`, risk hits `9`, risk headline rate `0.5385`, policy hits `0`
+- crypto: articles `14`, risk hits `9`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `14`, risk hits `4`, risk headline rate `0.2143`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote (Energy)
 - [crypto] BitGo wins $100M ruling against Galaxy Digital over failed merger (Cointelegraph.com News)
 - [macro] Hundreds of thousands lose power in US as winter storm threatens Christmas travel (BBC News)
@@ -38,4 +39,3 @@
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [crypto] Bitcoin wallet provider Casa warns of phishing after customer data breach (Cointelegraph.com News)
 - [macro] 'They could end up being your boss': The risks and rewards of workplace romances (BBC News)
-- [crypto] Bangladesh banks begin restoring online services after cyberattack fears (Cointelegraph.com News)
