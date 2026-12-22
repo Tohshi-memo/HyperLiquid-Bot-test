@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T19:52:29.938635+00:00`
-- Market context score: `54.21`
-- News risk score: `36.14`
-- Macro risk score: `19.16`
-- Risk-on score: `36.01`
-- Articles: `43`
+- Generated: `2026-12-22T20:08:01.245784+00:00`
+- Market context score: `52.16`
+- News risk score: `36.53`
+- Macro risk score: `19.19`
+- Risk-on score: `31.79`
+- Articles: `42`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T19:45:00+00:00`
+- Day/swing latest: `2026-12-22T20:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `23`, risk hits `7`, risk headline rate `0.3043`, policy hits `1`
+- crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `1`
 - macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `1`
 
 ## Headlines
 
 - [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
+- [crypto] Nomura’s crypto trading freeze sends staff to padel courts: Report (Cointelegraph.com News)
 - [crypto] CoinDesk sale talk surfaces 3 years after Bullish takeover (Cointelegraph.com News)
 - [crypto] VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (Cointelegraph.com News)
 - [macro] Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (Cointelegraph.com News)
 - [macro] Houthis and Yemen government trade blame after strike kills 17 (BBC News)
 - [macro] Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss (BBC News)
-- [crypto] CFTC sues California over Kalshi legal action, adding to slate of states it's fighting (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
