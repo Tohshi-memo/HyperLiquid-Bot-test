@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T22:37:36.054292+00:00`
+- Generated: `2026-12-22T22:52:35.971891+00:00`
 - Market context score: `54.32`
 - News risk score: `33.85`
 - Macro risk score: `16.44`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T22:30:00+00:00`
+- Day/swing latest: `2026-12-22T22:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda (BBC News)
 - [crypto] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (BBC News)
@@ -37,4 +38,3 @@
 - [macro] What we know about Ukraine's new ballistic missile (BBC News)
 - [crypto] Nomura’s crypto trading freeze sends staff to padel courts: Report (Cointelegraph.com News)
 - [crypto] CoinDesk sale talk surfaces 3 years after Bullish takeover (Cointelegraph.com News)
-- [crypto] VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (Cointelegraph.com News)
