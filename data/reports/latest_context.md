@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-21T23:52:29.247759+00:00`
-- Market context score: `44.59`
-- News risk score: `43.38`
-- Macro risk score: `24.13`
-- Risk-on score: `22.62`
-- Articles: `41`
+- Generated: `2026-12-22T00:07:31.220578+00:00`
+- Market context score: `41.08`
+- News risk score: `47.05`
+- Macro risk score: `26.23`
+- Risk-on score: `18.71`
+- Articles: `42`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-21T23:45:00+00:00`
+- Day/swing latest: `2026-12-22T00:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `19`, risk hits `10`, risk headline rate `0.4211`, policy hits `1`
-- macro: articles `19`, risk hits `1`, risk headline rate `0.0526`, policy hits `0`
+- crypto: articles `19`, risk hits `12`, risk headline rate `0.4737`, policy hits `1`
+- macro: articles `20`, risk hits `2`, risk headline rate `0.1`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] 'They could end up being your boss': The risks and rewards of workplace romances (BBC News)
+- [crypto] Bangladesh banks begin restoring online services after cyberattack fears (Cointelegraph.com News)
 - [crypto] Bank cyber incidents double in Europe as ECB flags AI, crypto risks (Cointelegraph.com News)
 - [macro] Why Canada is asking citizens to keep cash on hand (BBC News)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
@@ -37,5 +39,3 @@
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] US Congress passes bill to ban prediction market bets on war, death (Cointelegraph.com News)
-- [crypto] AI models cast doubt on agentic payments gaining traction in 2027 (Cointelegraph.com News)
