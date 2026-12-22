@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T17:37:42.056765+00:00`
+- Generated: `2026-12-22T17:53:07.104236+00:00`
 - Market context score: `50.2`
 - News risk score: `38.22`
 - Macro risk score: `20.59`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T17:30:00+00:00`
+- Day/swing latest: `2026-12-22T17:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,9 @@
 
 ## Headlines
 
+- [macro] Trump announces deal to sell Red Cross building to his library foundation (BBC News)
+- [macro] Nigeria shuts border crossings after influx of Arabs expelled from Niger (BBC News)
 - [macro] Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill (BBC News)
-- [macro] Democrats vow to block sale of American Red Cross HQ to Trump library foundation (BBC News)
 - [crypto] Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (Cointelegraph.com News)
 - [macro] Houthis and Yemen government trade blame after strike kills 17 (BBC News)
 - [macro] Six members of Maradona's medical team guilty of contributing to his death (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] CFTC sues California over Kalshi legal action, adding to slate of states it's fighting (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (BBC News)
-- [macro] Festive 1p supermarket veg sale causes farmer fury (BBC News)
