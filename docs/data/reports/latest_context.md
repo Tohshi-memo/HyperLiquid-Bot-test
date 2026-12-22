@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T23:07:46.954966+00:00`
-- Market context score: `53.82`
-- News risk score: `34.58`
-- Macro risk score: `16.47`
-- Risk-on score: `32.81`
-- Articles: `38`
+- Generated: `2026-12-22T23:22:41.078223+00:00`
+- Market context score: `54.32`
+- News risk score: `33.85`
+- Macro risk score: `16.44`
+- Risk-on score: `33.28`
+- Articles: `39`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T23:00:00+00:00`
+- Day/swing latest: `2026-12-22T23:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `19`, risk hits `6`, risk headline rate `0.3158`, policy hits `1`
+- crypto: articles `20`, risk hits `6`, risk headline rate `0.3`, policy hits `1`
 - macro: articles `18`, risk hits `1`, risk headline rate `0.0556`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Crypto exchange Paribu halts withdrawals after hot wallet incident (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda (BBC News)
 - [crypto] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] SpaceX makes historic double catch of Starship rocket (BBC News)
 - [macro] What we know about Ukraine's new ballistic missile (BBC News)
 - [crypto] Nomura’s crypto trading freeze sends staff to padel courts: Report (Cointelegraph.com News)
-- [crypto] CoinDesk sale talk surfaces 3 years after Bullish takeover (Cointelegraph.com News)
