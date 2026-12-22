@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T02:07:28.364030+00:00`
-- Market context score: `36.41`
-- News risk score: `51.26`
-- Macro risk score: `26.92`
-- Risk-on score: `12.15`
-- Articles: `31`
+- Generated: `2026-12-22T02:16:44.797038+00:00`
+- Market context score: `34.96`
+- News risk score: `52.52`
+- Macro risk score: `29.45`
+- Risk-on score: `10.94`
+- Articles: `32`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T02:00:00+00:00`
+- Day/swing latest: `2026-12-22T02:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `3`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `14`, risk hits `10`, risk headline rate `0.5714`, policy hits `0`
-- macro: articles `14`, risk hits `1`, risk headline rate `0.0714`, policy hits `0`
+- macro: articles `15`, risk hits `3`, risk headline rate `0.1333`, policy hits `0`
 - policy: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `2`
 
 ## Headlines
 
+- [macro] US passes bill to ban prediction market bets on death and war (BBC News)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [crypto] Bitcoin wallet provider Casa warns of phishing after customer data breach (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [macro] Why Canada is asking citizens to keep cash on hand (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
 - [macro] OpenAI shuts down AI model after it created virtual world for 'wedding' (BBC News)
-- [macro] Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC News)
