@@ -2,14 +2,14 @@
 
 Mechanical scan for conditional relationships. This is not a trading signal; it is a candidate generator for private AI review and out-of-sample strategy work.
 
-- Generated: `2026-12-22T20:52:53.593466+00:00`
+- Generated: `2026-12-22T21:08:21.224378+00:00`
 - Price records: `672`
 - Market context records: `8640`
 - Flow alert records: `8640`
 - Minimum samples: `30`
 - Pattern count: `96`
 
-- Symbol pattern count: `8690`
+- Symbol pattern count: `8669`
 
 ## Conditions
 
@@ -26,25 +26,25 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 ## Top Patterns
 
 - `market_context_high->fx_1h` score `-0.4021` n `115` status `ready` deltaP `1.9318` edge `-0.0028` maxDD `-0.4869`
-- `market_context_high->metal_24h` score `-0.4581` n `109` status `ready` deltaP `5.4441` edge `0.025` maxDD `-2.9576`
+- `market_context_high->metal_24h` score `-0.4641` n `109` status `ready` deltaP `5.4441` edge `0.0245` maxDD `-2.9576`
 - `market_context_high->commodity_1h` score `-0.6181` n `115` status `ready` deltaP `-3.2504` edge `-0.0073` maxDD `-0.6889`
 - `market_context_high->fx_4h` score `-1.0936` n `115` status `ready` deltaP `5.3022` edge `0.0008` maxDD `-0.516`
-- `market_context_high->metal_1h` score `-1.1279` n `115` status `ready` deltaP `-1.3043` edge `-0.006` maxDD `-1.0103`
-- `market_context_high->commodity_4h` score `-1.1408` n `115` status `ready` deltaP `3.5525` edge `-0.0178` maxDD `-0.4094`
-- `market_context_high->index_1h` score `-1.3441` n `115` status `ready` deltaP `-7.9615` edge `-0.0074` maxDD `-0.4556`
-- `market_context_high->metal_4h` score `-1.5188` n `115` status `ready` deltaP `0.3725` edge `-0.0033` maxDD `-1.7265`
-- `market_context_high->index_4h` score `-2.0698` n `115` status `ready` deltaP `-9.1411` edge `-0.0078` maxDD `-0.6326`
-- `market_context_high->crypto_alt_1h` score `-2.3489` n `115` status `ready` deltaP `-6.372` edge `-0.092` maxDD `-9.3332`
-- `market_context_high->equity_4h` score `-3.1221` n `115` status `ready` deltaP `-13.4438` edge `-0.1138` maxDD `-7.748`
-- `market_context_high->commodity_24h` score `-3.1473` n `109` status `ready` deltaP `-4.1571` edge `-0.1347` maxDD `-2.3222`
-- `market_context_high->fx_24h` score `-3.4844` n `109` status `ready` deltaP `2.6201` edge `-0.0053` maxDD `-5.5361`
-- `market_context_high->crypto_major_4h` score `-3.5046` n `115` status `ready` deltaP `2.496` edge `-0.1241` maxDD `-20.6814`
-- `market_context_high->equity_1h` score `-3.9347` n `115` status `ready` deltaP `-14.9115` edge `-0.0835` maxDD `-6.2655`
-- `market_context_high->crypto_major_1h` score `-4.4297` n `115` status `ready` deltaP `-9.1591` edge `-0.1037` maxDD `-10.0172`
-- `market_context_high->index_24h` score `-4.4939` n `109` status `ready` deltaP `-21.1917` edge `-0.0811` maxDD `-1.5022`
-- `market_context_high->crypto_alt_4h` score `-5.6242` n `115` status `ready` deltaP `-1.2593` edge `-0.1516` maxDD `-18.6948`
-- `market_context_high->equity_24h` score `-19.5327` n `109` status `ready` deltaP `-25.2087` edge `-0.9249` maxDD `-23.4483`
-- `market_context_high->crypto_major_24h` score `-22.5691` n `109` status `ready` deltaP `-22.7734` edge `-1.3332` maxDD `-92.0096`
+- `market_context_high->metal_1h` score `-1.1435` n `115` status `ready` deltaP `-1.454` edge `-0.0063` maxDD `-1.0103`
+- `market_context_high->commodity_4h` score `-1.153` n `115` status `ready` deltaP `3.4001` edge `-0.0178` maxDD `-0.4094`
+- `market_context_high->index_1h` score `-1.3596` n `115` status `ready` deltaP `-8.1112` edge `-0.0077` maxDD `-0.4556`
+- `market_context_high->metal_4h` score `-1.5382` n `115` status `ready` deltaP `0.2201` edge `-0.0039` maxDD `-1.7265`
+- `market_context_high->index_4h` score `-2.0892` n `115` status `ready` deltaP `-9.2935` edge `-0.0084` maxDD `-0.6326`
+- `market_context_high->crypto_alt_1h` score `-2.3832` n `115` status `ready` deltaP `-6.5217` edge `-0.0954` maxDD `-9.3332`
+- `market_context_high->commodity_24h` score `-3.1437` n `109` status `ready` deltaP `-4.1571` edge `-0.1344` maxDD `-2.3222`
+- `market_context_high->equity_4h` score `-3.1605` n `115` status `ready` deltaP `-13.5963` edge `-0.1177` maxDD `-7.748`
+- `market_context_high->fx_24h` score `-3.5019` n `109` status `ready` deltaP `2.4465` edge `-0.0056` maxDD `-5.5361`
+- `market_context_high->crypto_major_4h` score `-3.5905` n `115` status `ready` deltaP `2.3436` edge `-0.1341` maxDD `-20.6814`
+- `market_context_high->equity_1h` score `-3.9671` n `115` status `ready` deltaP `-15.0612` edge `-0.0852` maxDD `-6.2655`
+- `market_context_high->index_24h` score `-4.4716` n `109` status `ready` deltaP `-21.0181` edge `-0.0804` maxDD `-1.5022`
+- `market_context_high->crypto_major_1h` score `-4.5005` n `115` status `ready` deltaP `-9.3088` edge `-0.1086` maxDD `-10.0172`
+- `market_context_high->crypto_alt_4h` score `-5.7108` n `115` status `ready` deltaP `-1.4117` edge `-0.1578` maxDD `-18.6948`
+- `market_context_high->equity_24h` score `-19.4252` n `109` status `ready` deltaP `-25.035` edge `-0.9171` maxDD `-23.4483`
+- `market_context_high->crypto_major_24h` score `-22.6717` n `109` status `ready` deltaP `-22.947` edge `-1.3452` maxDD `-92.0096`
 
 ## Guardrails
 
