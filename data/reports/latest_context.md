@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T20:22:31.961386+00:00`
-- Market context score: `51.78`
-- News risk score: `36.98`
-- Macro risk score: `19.22`
-- Risk-on score: `31.33`
-- Articles: `41`
+- Generated: `2026-12-22T20:37:27.284274+00:00`
+- Market context score: `52.22`
+- News risk score: `36.62`
+- Macro risk score: `18.88`
+- Risk-on score: `31.88`
+- Articles: `43`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T20:15:00+00:00`
+- Day/swing latest: `2026-12-22T20:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `21`, risk hits `7`, risk headline rate `0.3333`, policy hits `1`
-- macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `1`
+- crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `1`
+- macro: articles `20`, risk hits `2`, risk headline rate `0.1`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Gemini expands prediction market business as crypto trading slows (Cointelegraph.com News)
+- [macro] What we know about Ukraine's new ballistic missile (BBC News)
 - [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
 - [crypto] Nomura’s crypto trading freeze sends staff to padel courts: Report (Cointelegraph.com News)
 - [crypto] CoinDesk sale talk surfaces 3 years after Bullish takeover (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Six members of Maradona's medical team guilty of contributing to his death (BBC News)
 - [macro] Nigeria shuts border crossings after influx of Arabs expelled from Niger (BBC News)
 - [crypto] Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (Cointelegraph.com News)
-- [macro] Houthis and Yemen government trade blame after strike kills 17 (BBC News)
-- [macro] Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss (BBC News)
