@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T21:08:21.224378+00:00`
-- Market context score: `52.22`
-- News risk score: `36.62`
-- Macro risk score: `18.88`
-- Risk-on score: `31.88`
-- Articles: `43`
+- Generated: `2026-12-22T21:22:32.139776+00:00`
+- Market context score: `52.16`
+- News risk score: `36.53`
+- Macro risk score: `19.19`
+- Risk-on score: `31.79`
+- Articles: `42`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T21:00:00+00:00`
+- Day/swing latest: `2026-12-22T21:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `1`
-- macro: articles `20`, risk hits `2`, risk headline rate `0.1`, policy hits `1`
+- macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `1`
 
 ## Headlines
 
+- [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
 - [crypto] Gemini expands prediction market business as crypto trading slows (Cointelegraph.com News)
 - [macro] What we know about Ukraine's new ballistic missile (BBC News)
-- [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
 - [crypto] Nomura’s crypto trading freeze sends staff to padel courts: Report (Cointelegraph.com News)
 - [crypto] CoinDesk sale talk surfaces 3 years after Bullish takeover (Cointelegraph.com News)
 - [crypto] VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (Cointelegraph.com News)
