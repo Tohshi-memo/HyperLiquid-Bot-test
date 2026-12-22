@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T15:07:37.635824+00:00`
-- Market context score: `57.08`
-- News risk score: `30.4`
-- Macro risk score: `19.19`
-- Risk-on score: `37.55`
-- Articles: `42`
+- Generated: `2026-12-22T15:22:31.645063+00:00`
+- Market context score: `57.14`
+- News risk score: `30.49`
+- Macro risk score: `18.88`
+- Risk-on score: `37.64`
+- Articles: `43`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T15:00:00+00:00`
+- Day/swing latest: `2026-12-22T15:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `22`, risk hits `4`, risk headline rate `0.1818`, policy hits `1`
-- macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `1`
+- macro: articles `20`, risk hits `2`, risk headline rate `0.1`, policy hits `1`
 
 ## Headlines
 
+- [macro] Festive 1p supermarket veg sale causes farmer fury (BBC News)
 - [macro] Major Xbox outage stops some gamers from logging in and playing games (BBC News)
 - [commodity] Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote (Energy)
 - [macro] China and EU criticise US move to restrict AI chip exports (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Stacks moves up post-quantum upgrade target to Q1 2027 (Cointelegraph.com News)
-- [crypto] Bitcoin’s quantum dilemma could split the network in two, Shaulov says (Cointelegraph.com News)
