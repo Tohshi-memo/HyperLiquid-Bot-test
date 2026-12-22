@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T04:52:37.082140+00:00`
+- Generated: `2026-12-22T05:07:34.126481+00:00`
 - Market context score: `35.45`
 - News risk score: `51.55`
 - Macro risk score: `30.48`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T04:45:00+00:00`
+- Day/swing latest: `2026-12-22T05:00:00+00:00`
 
 ## News Categories
 
@@ -31,7 +31,7 @@
 
 - [commodity] Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote (Energy)
 - [crypto] BitGo wins $100M ruling against Galaxy Digital over failed merger (Cointelegraph.com News)
-- [macro] Thousands without power in northwest US as winter storm threatens Christmas travel (BBC News)
+- [macro] Hundreds of thousands lose power in US as winter storm threatens Christmas travel (BBC News)
 - [macro] US passes bill to ban prediction market bets on death and war (BBC News)
 - [macro] China's record-low bond yields are stoking worries of a Japan-style stagnation (Economy)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
