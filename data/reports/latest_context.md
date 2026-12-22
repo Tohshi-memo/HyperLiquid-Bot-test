@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T15:52:34.924368+00:00`
+- Generated: `2026-12-22T16:07:27.633815+00:00`
 - Market context score: `55.51`
 - News risk score: `32.07`
 - Macro risk score: `21.76`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T15:45:00+00:00`
+- Day/swing latest: `2026-12-22T16:00:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Maradona's medical team found guilty of contributing to his death (BBC News)
+- [macro] Six members of Maradona's medical team guilty of contributing to his death (BBC News)
 - [macro] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (BBC News)
 - [macro] Festive 1p supermarket veg sale causes farmer fury (BBC News)
 - [commodity] Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote (Energy)
