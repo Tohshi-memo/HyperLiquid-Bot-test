@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T12:22:35.116141+00:00`
-- Market context score: `48.64`
-- News risk score: `39.09`
-- Macro risk score: `31.53`
-- Risk-on score: `30.8`
-- Articles: `32`
+- Generated: `2026-12-22T12:37:28.916420+00:00`
+- Market context score: `51.7`
+- News risk score: `35.13`
+- Macro risk score: `30.1`
+- Risk-on score: `33.7`
+- Articles: `35`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T12:15:00+00:00`
+- Day/swing latest: `2026-12-22T12:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `4`, risk headline rate `0.25`, policy hits `1`
-- macro: articles `15`, risk hits `7`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `1`
+- macro: articles `17`, risk hits `7`, risk headline rate `0.2941`, policy hits `1`
 
 ## Headlines
 
+- [macro] Hydropower project threatens one of India's richest biodiversity hotspots (BBC News)
+- [crypto] VanEck targets fintechs, stablecoin firms with new tokenized money market fund (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Russia passes bill with up to 5 years in prison for illegal crypto mining (Cointelegraph.com News)
+- [macro] New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda (BBC News)
 - [crypto] Banks vs crypto: Who is more resilient to AI and quantum threats? (Cointelegraph.com News)
 - [macro] FTC sues Roblox and its CEO for 'empty promises' over child safety claims (BBC News)
+- [macro] US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims (BBC News)
 - [crypto] BitGo wins $100 million in lawsuit against Galaxy Digital (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
-- [crypto] South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin (Cointelegraph.com News)
-- [macro] Nigeria shuts border crossings after influx of Arabs expelled from Niger (BBC News)
-- [crypto] Eclipse announces wind-down 2 years after mainnet launch (Cointelegraph.com News)
-- [macro] UK government borrows less than expected in November (BBC News)
-- [crypto] Bitcoin rebounds above $45K as Asian stocks slide on US chip bill (Cointelegraph.com News)
