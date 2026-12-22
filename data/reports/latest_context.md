@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T17:22:38.859323+00:00`
-- Market context score: `52.06`
-- News risk score: `37.76`
-- Macro risk score: `20.91`
-- Risk-on score: `33.26`
+- Generated: `2026-12-22T17:37:42.056765+00:00`
+- Market context score: `50.2`
+- News risk score: `38.22`
+- Macro risk score: `20.59`
+- Risk-on score: `29.38`
 - Articles: `46`
 - Polymarket markets: `392`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T17:15:00+00:00`
+- Day/swing latest: `2026-12-22T17:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `23`, risk hits `7`, risk headline rate `0.3043`, policy hits `1`
-- macro: articles `22`, risk hits `3`, risk headline rate `0.1364`, policy hits `1`
+- crypto: articles `22`, risk hits `7`, risk headline rate `0.3182`, policy hits `1`
+- macro: articles `23`, risk hits `3`, risk headline rate `0.1304`, policy hits `1`
 
 ## Headlines
 
+- [macro] Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill (BBC News)
 - [macro] Democrats vow to block sale of American Red Cross HQ to Trump library foundation (BBC News)
 - [crypto] Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (Cointelegraph.com News)
 - [macro] Houthis and Yemen government trade blame after strike kills 17 (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (BBC News)
 - [macro] Festive 1p supermarket veg sale causes farmer fury (BBC News)
-- [commodity] Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote (Energy)
