@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T19:37:32.293475+00:00`
-- Market context score: `51.85`
-- News risk score: `37.66`
-- Macro risk score: `21.71`
-- Risk-on score: `33.01`
-- Articles: `44`
-- Polymarket markets: `392`
+- Generated: `2026-12-22T19:52:29.938635+00:00`
+- Market context score: `54.21`
+- News risk score: `36.14`
+- Macro risk score: `19.16`
+- Risk-on score: `36.01`
+- Articles: `43`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T19:30:00+00:00`
+- Day/swing latest: `2026-12-22T19:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `23`, risk hits `7`, risk headline rate `0.3043`, policy hits `1`
-- macro: articles `20`, risk hits `3`, risk headline rate `0.15`, policy hits `1`
+- macro: articles `19`, risk hits `2`, risk headline rate `0.1053`, policy hits `1`
 
 ## Headlines
 
+- [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
 - [crypto] CoinDesk sale talk surfaces 3 years after Bullish takeover (Cointelegraph.com News)
 - [crypto] VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (Cointelegraph.com News)
-- [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
 - [macro] Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill (BBC News)
 - [macro] Six members of Maradona's medical team guilty of contributing to his death (BBC News)
 - [macro] Nigeria shuts border crossings after influx of Arabs expelled from Niger (BBC News)
