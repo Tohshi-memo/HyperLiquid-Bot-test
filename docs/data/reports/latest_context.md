@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T06:37:30.682722+00:00`
+- Generated: `2026-12-22T06:52:39.764829+00:00`
 - Market context score: `41.28`
 - News risk score: `45.8`
 - Macro risk score: `28.86`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T06:30:00+00:00`
+- Day/swing latest: `2026-12-22T06:45:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,8 @@
 
 ## Headlines
 
+- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
+- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [crypto] Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,5 +39,3 @@
 - [crypto] BitGo wins $100M ruling against Galaxy Digital over failed merger (Cointelegraph.com News)
 - [macro] Hundreds of thousands lose power in US as winter storm threatens Christmas travel (BBC News)
 - [macro] US passes bill to ban prediction market bets on death and war (BBC News)
-- [macro] China's record-low bond yields are stoking worries of a Japan-style stagnation (Economy)
-- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
