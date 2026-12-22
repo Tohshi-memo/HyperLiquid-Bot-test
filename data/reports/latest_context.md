@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T13:52:55.549561+00:00`
+- Generated: `2026-12-22T14:07:45.510986+00:00`
 - Market context score: `52.85`
 - News risk score: `34.77`
 - Macro risk score: `26.18`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T13:45:00+00:00`
+- Day/swing latest: `2026-12-22T14:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] China and EU criticise US move to restrict AI chip exports (BBC News)
+- [macro] China and EU criticise US move to restrict AI chip exports (BBC News)
 - [crypto] Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Stacks moves up post-quantum upgrade target to Q1 2027 (Cointelegraph.com News)
@@ -35,6 +37,4 @@
 - [crypto] Live updates: Bitcoin steady near $45,000 as tech sector stumbles (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Serbia blast death toll rises to 20 as Russia continues to deny involvement (BBC News)
 - [macro] Iran blames US for deadly drone strike in Iraq (BBC News)
-- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
-- [macro] US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC News)
 - [macro] Major Xbox outage stops some gamers from logging in and playing games (BBC News)
