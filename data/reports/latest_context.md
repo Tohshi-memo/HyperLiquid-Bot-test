@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-22T18:52:33.320794+00:00`
+- Generated: `2026-12-22T19:07:31.357574+00:00`
 - Market context score: `49.74`
 - News risk score: `38.59`
 - Macro risk score: `20.96`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-22T18:45:00+00:00`
+- Day/swing latest: `2026-12-22T19:00:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Trump announces deal to sell Red Cross building to his library foundation (BBC News)
+- [macro] Trump confirms deal to sell historic building near White House to his library foundation (BBC News)
 - [macro] Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill (BBC News)
 - [macro] Six members of Maradona's medical team guilty of contributing to his death (BBC News)
 - [macro] Nigeria shuts border crossings after influx of Arabs expelled from Niger (BBC News)
