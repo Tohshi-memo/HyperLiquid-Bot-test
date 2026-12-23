@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T23:22:37.832517+00:00`
+- Generated: `2026-12-23T23:37:31.290416+00:00`
 - Market context score: `48.23`
 - News risk score: `32.8`
 - Macro risk score: `23.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T23:15:00+00:00`
+- Day/swing latest: `2026-12-23T23:30:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Severe weather sweeps across US on busiest travel day before Christmas (BBC News)
 - [macro] Fried chicken, strawberry cake and a date: Christmas, Japanese style (BBC News)
 - [macro] Why Sheikh Hasina's vow to return is dividing Bangladesh (BBC News)
 - [macro] The doctor taking on India's healthcare giants to save children (BBC News)
-- [macro] Severe weather sweeps across US on busiest travel day before Christmas (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (Cointelegraph.com News)
 - [macro] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches (BBC News)
