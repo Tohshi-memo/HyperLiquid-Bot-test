@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T17:37:33.582102+00:00`
-- Market context score: `62.19`
-- News risk score: `25.71`
-- Macro risk score: `20.67`
-- Risk-on score: `45.5`
-- Articles: `31`
+- Generated: `2026-12-23T17:52:38.174343+00:00`
+- Market context score: `60.01`
+- News risk score: `28.94`
+- Macro risk score: `21.4`
+- Risk-on score: `43.65`
+- Articles: `32`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T17:30:00+00:00`
+- Day/swing latest: `2026-12-23T17:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `14`, risk hits `2`, risk headline rate `0.0714`, policy hits `1`
+- crypto: articles `15`, risk hits `4`, risk headline rate `0.1333`, policy hits `2`
 - macro: articles `16`, risk hits `2`, risk headline rate `0.125`, policy hits `2`
 
 ## Headlines
 
+- [crypto] Bitcoin trades near $47K as US inflation fuels rate hike expectations (Cointelegraph.com News)
 - [crypto] OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
 - [macro] Hezbollah supporters disrupt Beirut airport access as protests intensify (BBC News)
 - [macro] Finland says unmanned object shot down after crossing eastern border with Russia (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Pet owners given more information on vet costs as reforms kick in (BBC News)
 - [macro] Deadly Russian strike on Kyiv damages residential buildings and a school (BBC News)
 - [macro] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches (BBC News)
-- [commodity] States launch home energy rebates after hiatus — some consumers can get $14,000 or more (Energy)
