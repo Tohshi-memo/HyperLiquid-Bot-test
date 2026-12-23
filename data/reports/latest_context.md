@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T01:07:29.337171+00:00`
+- Generated: `2026-12-23T01:22:32.887725+00:00`
 - Market context score: `55.8`
 - News risk score: `34.86`
 - Macro risk score: `20.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T01:00:00+00:00`
+- Day/swing latest: `2026-12-23T01:15:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Trump confirms deal to sell historic property near White House to his library foundation (BBC News)
 - [crypto] US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’ (Cointelegraph.com News)
 - [macro] Why TV prices are beating inflation (BBC News)
-- [macro] Trump confirms deal to sell historic property near White House to his library foundation (BBC News)
 - [crypto] Crypto exchange Paribu halts withdrawals after hot wallet incident (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda (BBC News)
