@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T12:37:36.151358+00:00`
+- Generated: `2026-12-23T12:52:33.114970+00:00`
 - Market context score: `52.29`
 - News risk score: `30.86`
 - Macro risk score: `24.86`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T12:30:00+00:00`
+- Day/swing latest: `2026-12-23T12:45:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [crypto] Ethereum devs back PQ Orbit for post-quantum consensus upgrade (Cointelegraph.com News)
 - [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
+- [crypto] Ethereum devs back PQ Orbit for post-quantum consensus upgrade (Cointelegraph.com News)
 - [crypto] XRP falls 19% in a month as sellers keep the upper hand on Binance (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Paribu puts hot wallet theft at $13.6M as withdrawals resume (Cointelegraph.com News)
 - [macro] Kenya declares itself free of Ebola after 42 days with no new cases (BBC News)
