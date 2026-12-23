@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T04:07:41.843720+00:00`
-- Market context score: `52.79`
-- News risk score: `38.98`
+- Generated: `2026-12-23T04:22:29.496731+00:00`
+- Market context score: `48.16`
+- News risk score: `41.37`
 - Macro risk score: `21.23`
-- Risk-on score: `36.01`
-- Articles: `24`
+- Risk-on score: `27.76`
+- Articles: `25`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T04:00:00+00:00`
+- Day/swing latest: `2026-12-23T04:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `11`, risk hits `4`, risk headline rate `0.3636`, policy hits `0`
+- crypto: articles `12`, risk hits `5`, risk headline rate `0.4167`, policy hits `0`
 - macro: articles `12`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Governments take services offline as AI hackers threaten Christmas (Cointelegraph.com News)
 - [commodity] Trump says 'no immediate plan' for new military action against Iran (Energy)
 - [macro] 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic (BBC News)
 - [macro] Trump confirms deal to sell historic property near White House to his library foundation (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda (BBC News)
 - [crypto] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (BBC News)
