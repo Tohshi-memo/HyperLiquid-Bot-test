@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-23T02:25:30.426339+00:00`
+- Generated: `2026-12-23T02:30:36.969866+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `9542097.71`
-- Polymarket volume z-score: `2.88`
+- Polymarket 24h volume: `9435031.09`
+- Polymarket volume z-score: `2.79`
 
 ## Top Polymarket Markets
 
-- Toledo vs. Georgia Southern | 24h volume: `1984934.927193` | liquidity: `626740.08287`
-- Trump out as President before 2027? | 24h volume: `441323.195621` | liquidity: `626811.600046081`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `297889.467063` | liquidity: `1126915.85787058`
-- US x Iran effective ceasefire continues through December 25, 2026? | 24h volume: `264071.512723` | liquidity: `24394.55870018`
-- Will the Iranian regime fall before 2027? | 24h volume: `248798.693797` | liquidity: `518255.720717354`
-- Putin out as President of Russia by December 31, 2026? | 24h volume: `218212.253817` | liquidity: `229458.852732`
-- Will Bitcoin dip to $25,000 by December 31, 2026? | 24h volume: `217721.38347` | liquidity: `183787.30046`
-- Will China invade Taiwan by end of 2026? | 24h volume: `211096.696496` | liquidity: `327637.180577`
+- Toledo vs. Georgia Southern | 24h volume: `1986746.977194` | liquidity: `607919.97991`
+- Trump out as President before 2027? | 24h volume: `456323.195621` | liquidity: `721116.740056081`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `297851.467063` | liquidity: `1125167.50017058`
+- US x Iran effective ceasefire continues through December 25, 2026? | 24h volume: `263910.149087` | liquidity: `25264.98620018`
+- Will the Iranian regime fall before 2027? | 24h volume: `248713.793797` | liquidity: `518263.720557354`
+- Will Bitcoin dip to $25,000 by December 31, 2026? | 24h volume: `218299.69672` | liquidity: `183413.33429`
+- Putin out as President of Russia by December 31, 2026? | 24h volume: `218212.253817` | liquidity: `230378.664532`
+- Will China invade Taiwan by end of 2026? | 24h volume: `211259.124496` | liquidity: `328367.858087`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
