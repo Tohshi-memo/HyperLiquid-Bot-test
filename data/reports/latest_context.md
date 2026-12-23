@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T00:52:43.351679+00:00`
-- Market context score: `67.67`
-- News risk score: `30.75`
-- Macro risk score: `19.5`
-- Risk-on score: `61.5`
-- Articles: `31`
+- Generated: `2026-12-23T01:07:29.337171+00:00`
+- Market context score: `55.8`
+- News risk score: `34.86`
+- Macro risk score: `20.0`
+- Risk-on score: `38.76`
+- Articles: `29`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T00:45:00+00:00`
+- Day/swing latest: `2026-12-23T01:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
-- macro: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `0`
+- crypto: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `14`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [crypto] US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’ (Cointelegraph.com News)
 - [macro] Why TV prices are beating inflation (BBC News)
 - [macro] Trump confirms deal to sell historic property near White House to his library foundation (BBC News)
 - [crypto] Crypto exchange Paribu halts withdrawals after hot wallet incident (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (BBC News)
 - [crypto] Gemini expands prediction market business as crypto trading slows (Cointelegraph.com News)
 - [macro] SpaceX makes historic double catch of Starship rocket (BBC News)
-- [macro] What we know about Ukraine's new ballistic missile (BBC News)
