@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T07:37:37.084968+00:00`
-- Market context score: `48.85`
-- News risk score: `34.5`
+- Generated: `2026-12-23T07:52:36.544981+00:00`
+- Market context score: `48.17`
+- News risk score: `35.5`
 - Macro risk score: `27.0`
-- Risk-on score: `25.67`
-- Articles: `26`
+- Risk-on score: `25.0`
+- Articles: `25`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T07:30:00+00:00`
+- Day/swing latest: `2026-12-23T07:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
+- crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
 - macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
 
 ## Headlines
 
-- [macro] Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
+- [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
 - [crypto] Inside Claude's review of bitcoin's quantum defenses and the gaps it found (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (BBC News)
 - [crypto] Ethereum's plan to survive quantum computers favors its biggest ETH stakers (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
