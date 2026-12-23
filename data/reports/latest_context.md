@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T10:37:36.971246+00:00`
-- Market context score: `53.08`
-- News risk score: `33.62`
-- Macro risk score: `23.25`
-- Risk-on score: `32.92`
-- Articles: `25`
+- Generated: `2026-12-23T10:52:34.416547+00:00`
+- Market context score: `54.1`
+- News risk score: `32.29`
+- Macro risk score: `22.59`
+- Risk-on score: `33.8`
+- Articles: `27`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T10:30:00+00:00`
+- Day/swing latest: `2026-12-23T10:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
-- macro: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
+- crypto: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `16`, risk hits `3`, risk headline rate `0.1875`, policy hits `0`
 
 ## Headlines
 
+- [crypto] French working group wants Paris to become a tokenized stock hub by 2030 (Cointelegraph.com News)
+- [macro] Pet owners given more information on vet costs as reforms kick in (BBC News)
 - [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
 - [macro] Why new US chip controls will be all but impossible to enforce (BBC News)
 - [crypto] Bitcoin pares gains after rallying to $49K on Anthropic quantum review (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] UK renews calls for release of Jimmy Lai following reports of hospitalisation (BBC News)
 - [macro] Serbia's student movement finally agrees choice for PM two months after ousting Vučić (BBC News)
 - [crypto] Inside Claude's review of bitcoin's quantum defenses and the gaps it found (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (BBC News)
-- [crypto] Ethereum's plan to survive quantum computers favors its biggest ETH stakers (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
