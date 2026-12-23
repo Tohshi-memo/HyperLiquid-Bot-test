@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T18:07:41.483661+00:00`
-- Market context score: `59.32`
-- News risk score: `29.95`
-- Macro risk score: `21.56`
-- Risk-on score: `43.03`
-- Articles: `30`
+- Generated: `2026-12-23T18:22:32.719096+00:00`
+- Market context score: `59.69`
+- News risk score: `29.41`
+- Macro risk score: `21.48`
+- Risk-on score: `43.36`
+- Articles: `31`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T18:00:00+00:00`
+- Day/swing latest: `2026-12-23T18:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `13`, risk hits `4`, risk headline rate `0.1538`, policy hits `2`
+- crypto: articles `14`, risk hits `4`, risk headline rate `0.1429`, policy hits `2`
 - macro: articles `16`, risk hits `2`, risk headline rate `0.125`, policy hits `2`
 
 ## Headlines
 
+- [macro] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches (BBC News)
+- [crypto] Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits (Cointelegraph.com News)
 - [crypto] Bitcoin trades near $47K as US inflation fuels rate hike expectations (Cointelegraph.com News)
 - [crypto] OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
 - [macro] Hezbollah supporters disrupt Beirut airport access as protests intensify (BBC News)
@@ -36,5 +38,3 @@
 - [macro] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (BBC News)
 - [macro] Core inflation accelerated to a three-year high, Fed’s preferred measure shows (Economy)
 - [macro] Pet owners given more information on vet costs as reforms kick in (BBC News)
-- [macro] Deadly Russian strike on Kyiv damages residential buildings and a school (BBC News)
-- [macro] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches (BBC News)
