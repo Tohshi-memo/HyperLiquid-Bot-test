@@ -2,7 +2,7 @@
 
 Public macro indicators for rates, employment, inflation, dollar, and risk context. These are inputs for analysis, not trade signals.
 
-- Generated: `2026-12-22T23:18:39.766143+00:00`
+- Generated: `2026-12-23T14:18:44.945132+00:00`
 - Indicators: `11`
 
 ## Providers
@@ -13,8 +13,8 @@ Public macro indicators for rates, employment, inflation, dollar, and risk conte
 
 ## Upcoming Releases
 
-- `us_pce` US Personal Income and Outlays / PCE: `November 2026` scheduled `2026-12-23T08:30:00-05:00` / UTC `2026-12-23T13:30:00+00:00` (BEA, official)
-- `us_gdp` US Gross Domestic Product: `Q3 2026 third estimate` scheduled `2026-12-23T08:30:00-05:00` / UTC `2026-12-23T13:30:00+00:00` (BEA, official)
+- `us_pce` US Personal Income and Outlays / PCE: `December 2026` scheduled `2027-01-28T08:30:00-05:00` / UTC `2027-01-28T13:30:00+00:00` (BEA, official)
+- `us_gdp` US Gross Domestic Product: `next scheduled GDP release` scheduled `2027-01-28T08:30:00-05:00` / UTC `2027-01-28T13:30:00+00:00` (BEA, official)
 
 ## Indicators
 
