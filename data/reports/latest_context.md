@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T07:52:36.544981+00:00`
-- Market context score: `48.17`
-- News risk score: `35.5`
-- Macro risk score: `27.0`
-- Risk-on score: `25.0`
+- Generated: `2026-12-23T08:07:37.961223+00:00`
+- Market context score: `50.68`
+- News risk score: `33.62`
+- Macro risk score: `23.25`
+- Risk-on score: `27.58`
 - Articles: `25`
 - Polymarket markets: `393`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T07:45:00+00:00`
+- Day/swing latest: `2026-12-23T08:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
-- macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
+- macro: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [macro] UK renews calls for release of Jimmy Lai following reports of hospitalisation (BBC News)
+- [macro] Serbia's student movement finally agrees PM choice two months after Vučić ousted (BBC News)
 - [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
 - [crypto] Inside Claude's review of bitcoin's quantum defenses and the gaps it found (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Japan’s megabanks are betting billions on India’s credit boom (Economy)
 - [crypto] Governments take services offline as AI hackers threaten Christmas (Cointelegraph.com News)
-- [commodity] Trump says 'no immediate plan' for new military action against Iran (Energy)
-- [macro] 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic (BBC News)
