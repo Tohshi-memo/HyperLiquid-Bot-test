@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T17:07:55.244775+00:00`
+- Generated: `2026-12-23T17:23:00.413400+00:00`
 - Market context score: `62.19`
 - News risk score: `25.71`
 - Macro risk score: `20.67`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T17:00:00+00:00`
+- Day/swing latest: `2026-12-23T17:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
 - [macro] Hezbollah supporters disrupt Beirut airport access as protests intensify (BBC News)
 - [macro] Finland says unmanned object shot down after crossing eastern border with Russia (BBC News)
 - [macro] Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96 (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Deadly Russian strike on Kyiv damages residential buildings and a school (BBC News)
 - [macro] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches (BBC News)
 - [commodity] States launch home energy rebates after hiatus — some consumers can get $14,000 or more (Energy)
-- [crypto] Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
