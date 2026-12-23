@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T08:37:44.028345+00:00`
+- Generated: `2026-12-23T08:52:46.296347+00:00`
 - Market context score: `49.45`
 - News risk score: `35.25`
 - Macro risk score: `24.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T08:30:00+00:00`
+- Day/swing latest: `2026-12-23T08:45:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [macro] UK renews calls for release of Jimmy Lai following reports of hospitalisation (BBC News)
-- [macro] Serbia's student movement finally agrees PM choice two months after Vučić ousted (BBC News)
+- [macro] Serbia's student movement finally agrees choice for PM two months after ousting Vučić (BBC News)
 - [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
 - [crypto] Inside Claude's review of bitcoin's quantum defenses and the gaps it found (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (BBC News)
