@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T12:07:34.955673+00:00`
+- Generated: `2026-12-23T12:22:31.310086+00:00`
 - Market context score: `50.32`
 - News risk score: `32.56`
 - Macro risk score: `26.12`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T12:00:00+00:00`
+- Day/swing latest: `2026-12-23T12:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
 - [crypto] Paribu puts hot wallet theft at $13.6M as withdrawals resume (Cointelegraph.com News)
 - [macro] Kenya declares itself free of Ebola after 42 days with no new cases (BBC News)
 - [crypto] Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] French working group wants Paris to become a tokenized stock hub by 2030 (Cointelegraph.com News)
 - [macro] Pet owners given more information on vet costs as reforms kick in (BBC News)
 - [macro] Dozens killed in second deadly mudslide in Peru in a week (BBC News)
-- [macro] Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire (BBC News)
