@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T23:37:31.290416+00:00`
-- Market context score: `48.23`
-- News risk score: `32.8`
-- Macro risk score: `23.0`
-- Risk-on score: `21.33`
+- Generated: `2026-12-23T23:52:37.437079+00:00`
+- Market context score: `47.8`
+- News risk score: `33.55`
+- Macro risk score: `22.5`
+- Risk-on score: `20.83`
 - Articles: `25`
 - Polymarket markets: `391`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T23:30:00+00:00`
+- Day/swing latest: `2026-12-23T23:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `4`, risk headline rate `0.2`, policy hits `2`
-- macro: articles `14`, risk hits `2`, risk headline rate `0.1429`, policy hits `2`
+- crypto: articles `9`, risk hits `4`, risk headline rate `0.2222`, policy hits `2`
+- macro: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `2`
 
 ## Headlines
 
+- [macro] US-China trade truce extended by six months, Bessent says (BBC News)
 - [macro] Severe weather sweeps across US on busiest travel day before Christmas (BBC News)
 - [macro] Fried chicken, strawberry cake and a date: Christmas, Japanese style (BBC News)
 - [macro] Why Sheikh Hasina's vow to return is dividing Bangladesh (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches (BBC News)
 - [crypto] Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits (Cointelegraph.com News)
 - [crypto] Bitcoin trades near $47K as US inflation fuels rate hike expectations (Cointelegraph.com News)
-- [crypto] OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
