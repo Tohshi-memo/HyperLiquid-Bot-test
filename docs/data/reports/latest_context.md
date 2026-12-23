@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-23T05:07:31.911817+00:00`
-- Market context score: `51.34`
-- News risk score: `36.5`
-- Macro risk score: `22.0`
-- Risk-on score: `31.0`
+- Generated: `2026-12-23T05:22:47.734483+00:00`
+- Market context score: `50.35`
+- News risk score: `34.5`
+- Macro risk score: `27.0`
+- Risk-on score: `29.0`
 - Articles: `22`
-- Polymarket markets: `391`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-23T05:00:00+00:00`
+- Day/swing latest: `2026-12-23T05:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
-- macro: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `0`
+- crypto: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Japan’s megabanks are betting billions on India’s credit boom (Economy)
 - [crypto] Governments take services offline as AI hackers threaten Christmas (Cointelegraph.com News)
 - [commodity] Trump says 'no immediate plan' for new military action against Iran (Energy)
 - [macro] 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Why TV prices are beating inflation (BBC News)
 - [crypto] Crypto exchange Paribu halts withdrawals after hot wallet incident (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda (BBC News)
-- [crypto] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
