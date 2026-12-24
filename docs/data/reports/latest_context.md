@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T16:37:36.040162+00:00`
+- Generated: `2026-12-24T16:52:50.223657+00:00`
 - Market context score: `42.66`
 - News risk score: `42.01`
 - Macro risk score: `32.67`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T16:30:00+00:00`
+- Day/swing latest: `2026-12-24T16:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
+- [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
 - [crypto] Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (Cointelegraph.com News)
 - [macro] Why talk of US military action against Cuba is growing (BBC News)
 - [macro] At least 19 people killed in suicide bombing at Pakistan funeral (BBC News)
@@ -36,5 +38,3 @@
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] Nasa shares image of 'Christmas Tree' star cluster on holiday eve (BBC News)
 - [macro] Giant airship company goes into administration (BBC News)
-- [macro] Ukraine and European allies call for 48-hour truce to extend into January (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
