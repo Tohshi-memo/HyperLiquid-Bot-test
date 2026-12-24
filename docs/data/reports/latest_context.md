@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T17:07:37.295114+00:00`
-- Market context score: `42.66`
-- News risk score: `42.01`
-- Macro risk score: `32.67`
-- Risk-on score: `20.4`
-- Articles: `29`
+- Generated: `2026-12-24T17:22:35.473390+00:00`
+- Market context score: `41.64`
+- News risk score: `43.0`
+- Macro risk score: `34.67`
+- Risk-on score: `19.71`
+- Articles: `30`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T17:00:00+00:00`
+- Day/swing latest: `2026-12-24T17:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `2`
-- macro: articles `18`, risk hits `5`, risk headline rate `0.2778`, policy hits `0`
+- macro: articles `19`, risk hits `6`, risk headline rate `0.3158`, policy hits `0`
 
 ## Headlines
 
+- [macro] Zelensky and Putin say truce largely holding as Ukraine and allies call for extension (BBC News)
+- [macro] Belgium's king uses Christmas message to call for end to political crisis (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
 - [crypto] Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [macro] Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
-- [macro] Nasa shares image of 'Christmas Tree' star cluster on holiday eve (BBC News)
-- [macro] Giant airship company goes into administration (BBC News)
