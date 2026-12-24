@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T06:22:34.676152+00:00`
-- Market context score: `54.87`
-- News risk score: `30.62`
-- Macro risk score: `17.04`
-- Risk-on score: `32.0`
-- Articles: `24`
-- Polymarket markets: `389`
+- Generated: `2026-12-24T06:37:32.733004+00:00`
+- Market context score: `52.2`
+- News risk score: `32.35`
+- Macro risk score: `20.5`
+- Risk-on score: `28.83`
+- Articles: `25`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T06:15:00+00:00`
+- Day/swing latest: `2026-12-24T06:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `1`
 - macro: articles `14`, risk hits `1`, risk headline rate `0.0714`, policy hits `0`
 
@@ -30,6 +30,7 @@
 
 - [macro] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
 - [crypto] Experimental crypto projects are ditching decimals to let miners train AI (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [commodity] The controversial Rosebank oil field in Britain highlights a global energy tension (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] A proposed bitcoin quantum fix could take more than 1% of small balances in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [crypto] Over 70% of surveyed Korean banks, brokers eye stablecoin deals (Cointelegraph.com News)
-- [macro] Singapore bus driver shot dead by police after dramatic chase on expressways (BBC News)
