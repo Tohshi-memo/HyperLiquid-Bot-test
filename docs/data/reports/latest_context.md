@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T11:07:32.229737+00:00`
+- Generated: `2026-12-24T11:23:00.096549+00:00`
 - Market context score: `49.58`
 - News risk score: `38.17`
 - Macro risk score: `19.17`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T11:00:00+00:00`
+- Day/swing latest: `2026-12-24T11:15:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,9 @@
 
 ## Headlines
 
+- [macro] A stormy Christmas Eve and more travel disruption ahead for millions of Americans (BBC News)
 - [crypto] US Treasury finalizes rules for state oversight of stablecoins (Cointelegraph.com News)
-- [macro] Ukraine and European allies call for 48-hour truce to be extended (BBC News)
+- [macro] Ukraine and European allies call for 48-hour truce to extend into January (BBC News)
 - [crypto] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (Cointelegraph.com News)
 - [crypto] Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
@@ -37,4 +38,3 @@
 - [commodity] The controversial Rosebank oil field in Britain highlights a global energy tension (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] A proposed bitcoin quantum fix could take more than 1% of small balances in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
