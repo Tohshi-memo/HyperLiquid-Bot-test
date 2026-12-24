@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T13:52:28.361508+00:00`
-- Market context score: `39.78`
-- News risk score: `43.26`
-- Macro risk score: `29.46`
-- Risk-on score: `13.83`
-- Articles: `30`
-- Polymarket markets: `391`
+- Generated: `2026-12-24T14:07:33.160773+00:00`
+- Market context score: `40.2`
+- News risk score: `42.83`
+- Macro risk score: `28.61`
+- Risk-on score: `14.09`
+- Articles: `31`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T13:45:00+00:00`
+- Day/swing latest: `2026-12-24T14:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `11`, risk hits `4`, risk headline rate `0.3636`, policy hits `2`
-- macro: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `0`
+- macro: articles `19`, risk hits `4`, risk headline rate `0.2105`, policy hits `0`
 
 ## Headlines
 
+- [macro] Giant airship company goes into administration (BBC News)
 - [macro] Ukraine and European allies call for 48-hour truce to extend into January (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Kremlin dismisses calls to extend 48-hour Ukraine truce (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Why Sheikh Hasina's vow to return is dividing Bangladesh (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
-- [crypto] Russia’s largest bank Sberbank rolls out crypto trading (Cointelegraph.com News)
