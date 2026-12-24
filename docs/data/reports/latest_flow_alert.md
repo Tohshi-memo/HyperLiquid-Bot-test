@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-24T22:20:33.202806+00:00`
-- Flow alert score: `18.72`
+- Generated: `2026-12-24T22:25:50.532787+00:00`
+- Flow alert score: `18.6`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6665557.1`
-- Polymarket volume z-score: `0.43`
+- Polymarket 24h volume: `6628894.47`
+- Polymarket volume z-score: `0.4`
 
 ## Top Polymarket Markets
 
-- Will Variational launch a token by December 31, 2026? | 24h volume: `480530.169648` | liquidity: `35477.67537516`
-- Trump out as President before 2027? | 24h volume: `460113.257341` | liquidity: `530000.268587023`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `333579.516282` | liquidity: `1372706.64230362`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `318589.317067` | liquidity: `89933.411682054`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `277660.792634` | liquidity: `255489.012087024`
-- Will Bitcoin dip to $30,000 by December 31, 2026? | 24h volume: `238455.793628` | liquidity: `150522.60406024`
-- Will Bitcoin reach $50,000 in December? | 24h volume: `216251.357803` | liquidity: `35914.34459238`
-- Will the U.S. invade Iran before 2027? | 24h volume: `211860.460897` | liquidity: `655783.968542413`
+- Will Variational launch a token by December 31, 2026? | 24h volume: `480542.598481` | liquidity: `35534.55656507`
+- Trump out as President before 2027? | 24h volume: `460183.397341` | liquidity: `530007.384307023`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `333578.379918` | liquidity: `1370687.76620362`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `318619.997067` | liquidity: `110211.865922054`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `277660.792634` | liquidity: `260405.062087024`
+- Will Bitcoin dip to $30,000 by December 31, 2026? | 24h volume: `238455.793628` | liquidity: `166269.72330024`
+- Will Bitcoin reach $50,000 in December? | 24h volume: `216275.232416` | liquidity: `56589.57682238`
+- Will the U.S. invade Iran before 2027? | 24h volume: `211860.460897` | liquidity: `655627.906262413`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
