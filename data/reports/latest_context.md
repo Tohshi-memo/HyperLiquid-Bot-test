@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T23:37:35.665143+00:00`
-- Market context score: `37.19`
-- News risk score: `51.41`
-- Macro risk score: `33.82`
-- Risk-on score: `16.62`
-- Articles: `28`
+- Generated: `2026-12-24T23:52:30.640535+00:00`
+- Market context score: `37.68`
+- News risk score: `50.93`
+- Macro risk score: `32.87`
+- Risk-on score: `16.93`
+- Articles: `29`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T23:30:00+00:00`
+- Day/swing latest: `2026-12-24T23:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `6`, risk hits `4`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `22`, risk hits `10`, risk headline rate `0.3636`, policy hits `0`
+- macro: articles `23`, risk hits `10`, risk headline rate `0.3478`, policy hits `0`
 
 ## Headlines
 
+- [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Christmas Eve storm bring flight chaos and flood warnings to US (BBC News)
 - [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Demand for cash jumps in Canada after cyber-attack warning (BBC News)
 - [macro] Demand for cash jumps in Canada after cyber-attack warning (BBC News)
 - [crypto] AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan (Cointelegraph.com News)
-- [macro] 'Absolutely dumping': Australians revel in rare Christmas snowfall (BBC News)
