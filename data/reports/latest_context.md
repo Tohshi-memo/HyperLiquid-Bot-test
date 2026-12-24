@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T23:07:30.558735+00:00`
+- Generated: `2026-12-24T23:22:35.351928+00:00`
 - Market context score: `36.95`
 - News risk score: `50.93`
 - Macro risk score: `32.87`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T23:00:00+00:00`
+- Day/swing latest: `2026-12-24T23:15:00+00:00`
 
 ## News Categories
 
@@ -27,8 +27,8 @@
 
 ## Headlines
 
-- [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] Christmas Eve storms bring flight chaos and flood warnings to US (BBC News)
+- [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
 - [macro] Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (BBC News)
 - [macro] 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians (BBC News)
