@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T00:52:35.453183+00:00`
-- Market context score: `46.9`
-- News risk score: `34.88`
-- Macro risk score: `22.62`
-- Risk-on score: `20.0`
+- Generated: `2026-12-24T01:07:42.025436+00:00`
+- Market context score: `49.88`
+- News risk score: `30.71`
+- Macro risk score: `21.79`
+- Risk-on score: `22.78`
 - Articles: `24`
 - Polymarket markets: `391`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T00:45:00+00:00`
+- Day/swing latest: `2026-12-24T01:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `4`, risk headline rate `0.25`, policy hits `2`
-- macro: articles `14`, risk hits `2`, risk headline rate `0.1429`, policy hits `2`
+- crypto: articles `6`, risk hits `2`, risk headline rate `0.1667`, policy hits `1`
+- macro: articles `16`, risk hits `2`, risk headline rate `0.125`, policy hits `3`
 
 ## Headlines
 
+- [macro] US-China trade truce extended by six months (BBC News)
 - [macro] US-China trade truce extended by six months (BBC News)
 - [crypto] 5 unsettling ways AI could change privacy forever (Cointelegraph.com News)
 - [commodity] Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children (Energy)
@@ -37,4 +38,3 @@
 - [macro] Why Sheikh Hasina's vow to return is dividing Bangladesh (BBC News)
 - [macro] The doctor taking on India's healthcare giants to save children (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (Cointelegraph.com News)
