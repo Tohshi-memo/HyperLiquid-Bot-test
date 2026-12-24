@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T07:08:16.251630+00:00`
+- Generated: `2026-12-24T07:22:27.486937+00:00`
 - Market context score: `51.33`
 - News risk score: `33.62`
 - Macro risk score: `20.54`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T07:00:00+00:00`
+- Day/swing latest: `2026-12-24T07:15:00+00:00`
 
 ## News Categories
 
@@ -28,13 +28,13 @@
 
 ## Headlines
 
+- [macro] Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment (BBC News)
 - [macro] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
 - [crypto] Experimental crypto projects are ditching decimals to let miners train AI (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] The controversial Rosebank oil field in Britain highlights a global energy tension (Energy)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] A proposed bitcoin quantum fix could take more than 1% of small balances in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [crypto] Over 70% of surveyed Korean banks, brokers eye stablecoin deals (Cointelegraph.com News)
