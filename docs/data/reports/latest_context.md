@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T09:07:44.126679+00:00`
-- Market context score: `48.8`
-- News risk score: `37.35`
-- Macro risk score: `20.5`
-- Risk-on score: `25.5`
-- Articles: `25`
+- Generated: `2026-12-24T09:22:34.507328+00:00`
+- Market context score: `49.83`
+- News risk score: `35.83`
+- Macro risk score: `20.46`
+- Risk-on score: `26.5`
+- Articles: `26`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T09:00:00+00:00`
+- Day/swing latest: `2026-12-24T09:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `9`, risk hits `4`, risk headline rate `0.3333`, policy hits `1`
+- crypto: articles `10`, risk hits `4`, risk headline rate `0.3`, policy hits `1`
 - macro: articles `14`, risk hits `1`, risk headline rate `0.0714`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (Cointelegraph.com News)
 - [macro] Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment (BBC News)
 - [crypto] Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
@@ -36,5 +37,4 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] A proposed bitcoin quantum fix could take more than 1% of small balances in fees (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
