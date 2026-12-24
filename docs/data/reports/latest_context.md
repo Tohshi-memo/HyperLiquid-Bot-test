@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T04:22:29.745969+00:00`
-- Market context score: `55.5`
-- News risk score: `31.9`
-- Macro risk score: `17.09`
-- Risk-on score: `34.5`
-- Articles: `23`
+- Generated: `2026-12-24T04:37:33.203673+00:00`
+- Market context score: `51.47`
+- News risk score: `35.62`
+- Macro risk score: `17.04`
+- Risk-on score: `28.67`
+- Articles: `24`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T04:15:00+00:00`
+- Day/swing latest: `2026-12-24T04:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `4`, risk headline rate `0.25`, policy hits `1`
+- crypto: articles `9`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
 - macro: articles `14`, risk hits `1`, risk headline rate `0.0714`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Over 70% of surveyed Korean banks, brokers eye stablecoin deals (Cointelegraph.com News)
 - [macro] Peru landslide death toll jumps as rescue efforts continue (BBC News)
 - [macro] South Korea's 'divorce of the century' closes as court confirms $700m settlement (BBC News)
 - [macro] South Korea's 'divorce of the century' closes as court confirms $700m settlement (BBC News)
@@ -37,4 +38,3 @@
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [crypto] 5 unsettling ways AI could change privacy forever (Cointelegraph.com News)
-- [commodity] Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children (Energy)
