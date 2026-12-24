@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T15:22:37.327254+00:00`
-- Market context score: `37.03`
-- News risk score: `46.51`
-- Macro risk score: `32.67`
-- Risk-on score: `11.68`
-- Articles: `29`
+- Generated: `2026-12-24T15:37:53.503307+00:00`
+- Market context score: `37.54`
+- News risk score: `46.0`
+- Macro risk score: `31.67`
+- Risk-on score: `12.0`
+- Articles: `30`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T15:15:00+00:00`
+- Day/swing latest: `2026-12-24T15:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `2`
-- macro: articles `18`, risk hits `5`, risk headline rate `0.2778`, policy hits `0`
+- macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `0`
 
 ## Headlines
 
+- [macro] At least 19 people killed in suicide bombing at Pakistan funeral (BBC News)
+- [macro] Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover (BBC News)
 - [macro] A stormy Christmas Eve and more travel disruption ahead for millions of Americans (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
 - [macro] US and China agree to extend trade truce by six months (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Ukraine and European allies call for 48-hour truce to extend into January (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Kremlin dismisses calls to extend 48-hour Ukraine truce (BBC News)
-- [crypto] Live updates: Bitcoin makes Christmas push for $50,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Peru landslide death toll jumps as rescue efforts continue (BBC News)
