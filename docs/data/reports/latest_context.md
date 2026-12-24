@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T01:22:30.839265+00:00`
-- Market context score: `49.62`
-- News risk score: `30.99`
-- Macro risk score: `22.32`
-- Risk-on score: `22.65`
-- Articles: `23`
+- Generated: `2026-12-24T01:37:33.787568+00:00`
+- Market context score: `52.03`
+- News risk score: `36.26`
+- Macro risk score: `22.18`
+- Risk-on score: `32.41`
+- Articles: `24`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T01:15:00+00:00`
+- Day/swing latest: `2026-12-24T01:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `6`, risk hits `2`, risk headline rate `0.1667`, policy hits `1`
+- crypto: articles `7`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
 - macro: articles `16`, risk hits `2`, risk headline rate `0.125`, policy hits `3`
 
 ## Headlines
 
-- [macro] US-China trade truce extended by six months (BBC News)
-- [macro] US-China trade truce extended by six months (BBC News)
+- [crypto] Evernode to shut down and relaunch after hack, warns against buying EVR (Cointelegraph.com News)
+- [macro] US and China agree to extend trade truce by six months (BBC News)
+- [macro] US and China agree to extend trade truce by six months (BBC News)
 - [crypto] 5 unsettling ways AI could change privacy forever (Cointelegraph.com News)
 - [commodity] Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children (Energy)
 - [macro] Musk's SpaceX says it restricted Starlink in Ukraine over drone use (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Fried chicken, strawberry cake and a date: Christmas, Japanese style (BBC News)
 - [macro] Why Sheikh Hasina's vow to return is dividing Bangladesh (BBC News)
 - [macro] The doctor taking on India's healthcare giants to save children (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
