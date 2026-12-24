@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T14:22:33.014526+00:00`
-- Market context score: `40.2`
-- News risk score: `42.83`
-- Macro risk score: `28.61`
-- Risk-on score: `14.09`
-- Articles: `31`
-- Polymarket markets: `391`
+- Generated: `2026-12-24T14:37:32.229664+00:00`
+- Market context score: `40.59`
+- News risk score: `42.44`
+- Macro risk score: `27.85`
+- Risk-on score: `14.33`
+- Articles: `32`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T14:15:00+00:00`
+- Day/swing latest: `2026-12-24T14:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `11`, risk hits `4`, risk headline rate `0.3636`, policy hits `2`
-- macro: articles `19`, risk hits `4`, risk headline rate `0.2105`, policy hits `0`
+- macro: articles `20`, risk hits `4`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [macro] US and China agree to extend trade truce by six months (BBC News)
+- [macro] US and China agree to extend trade truce by six months (BBC News)
+- [macro] Nasa shares image of 'Christmas Tree' star cluster on holiday eve (BBC News)
 - [macro] Giant airship company goes into administration (BBC News)
 - [macro] Ukraine and European allies call for 48-hour truce to extend into January (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -35,6 +38,3 @@
 - [crypto] Live updates: Bitcoin makes Christmas push for $50,000 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Peru landslide death toll jumps as rescue efforts continue (BBC News)
 - [macro] Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare (BBC News)
-- [macro] Why Sheikh Hasina's vow to return is dividing Bangladesh (BBC News)
-- [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
-- [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
