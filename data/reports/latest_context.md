@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T19:22:54.978507+00:00`
+- Generated: `2026-12-24T19:37:28.741017+00:00`
 - Market context score: `35.17`
 - News risk score: `54.02`
 - Macro risk score: `33.86`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T19:15:00+00:00`
+- Day/swing latest: `2026-12-24T19:30:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Why talk of US military action against Cuba is growing (BBC News)
 - [macro] Canadian banks seek to ease cash shortage concerns after cyber-attack warning (BBC News)
 - [macro] Where's Santa? Follow his sleigh with US military's annual tracker (BBC News)
 - [crypto] AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] Belgium's king uses Christmas message to call for end to political crisis (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
-- [crypto] Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (Cointelegraph.com News)
