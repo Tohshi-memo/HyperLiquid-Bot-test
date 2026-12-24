@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T22:52:30.866584+00:00`
-- Market context score: `34.43`
-- News risk score: `54.65`
-- Macro risk score: `33.7`
-- Risk-on score: `13.17`
-- Articles: `30`
+- Generated: `2026-12-24T23:07:30.558735+00:00`
+- Market context score: `36.95`
+- News risk score: `50.93`
+- Macro risk score: `32.87`
+- Risk-on score: `15.32`
+- Articles: `29`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T22:45:00+00:00`
+- Day/swing latest: `2026-12-24T23:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `7`, risk hits `5`, risk headline rate `0.5714`, policy hits `1`
+- crypto: articles `6`, risk hits `4`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `23`, risk hits `12`, risk headline rate `0.3478`, policy hits `0`
 
 ## Headlines
 
+- [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] Christmas Eve storms bring flight chaos and flood warnings to US (BBC News)
 - [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
 - [macro] Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (BBC News)
@@ -34,6 +35,5 @@
 - [macro] Why talk of US military action against Cuba is growing (BBC News)
 - [macro] Canadian banks seek to ease cash shortage concerns after cyber-attack warning (BBC News)
 - [macro] Canadian banks seek to ease cash shortage concerns after cyber-attack warning (BBC News)
-- [macro] Where's Santa? Follow his sleigh with US military's annual tracker (BBC News)
 - [crypto] AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan (Cointelegraph.com News)
 - [macro] 'Absolutely dumping': Australians revel in rare Christmas snowfall (BBC News)
