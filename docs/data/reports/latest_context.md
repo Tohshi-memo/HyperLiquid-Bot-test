@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-24T17:37:40.282114+00:00`
-- Market context score: `40.94`
-- News risk score: `44.02`
-- Macro risk score: `33.86`
-- Risk-on score: `18.71`
-- Articles: `29`
-- Polymarket markets: `389`
+- Generated: `2026-12-24T17:52:31.983101+00:00`
+- Market context score: `40.34`
+- News risk score: `47.0`
+- Macro risk score: `33.83`
+- Risk-on score: `19.89`
+- Articles: `30`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-24T17:30:00+00:00`
+- Day/swing latest: `2026-12-24T17:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `9`, risk hits `3`, risk headline rate `0.3333`, policy hits `1`
+- crypto: articles `10`, risk hits `4`, risk headline rate `0.4`, policy hits `1`
 - macro: articles `19`, risk hits `6`, risk headline rate `0.3158`, policy hits `0`
 
 ## Headlines
 
 - [macro] 'Absolutely dumping': Australians revel in rare Christmas snowfall (BBC News)
+- [crypto] Butter Network urges users to revoke token approvals as exploit losses top $3 million (Cointelegraph.com News)
 - [macro] Zelensky and Putin say truce largely holding as Ukraine and allies call for extension (BBC News)
 - [macro] Belgium's king uses Christmas message to call for end to political crisis (BBC News)
 - [macro] Sale of Meta smart glasses banned in Netherlands (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Why talk of US military action against Cuba is growing (BBC News)
 - [macro] At least 19 people killed in suicide bombing at Pakistan funeral (BBC News)
 - [macro] Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover (BBC News)
-- [macro] US and China agree to extend trade truce by six months (BBC News)
