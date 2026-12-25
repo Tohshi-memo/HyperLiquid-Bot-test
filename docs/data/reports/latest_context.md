@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T23:07:33.237712+00:00`
-- Market context score: `28.62`
-- News risk score: `59.3`
-- Macro risk score: `29.14`
-- Risk-on score: `2.47`
+- Generated: `2026-12-25T23:22:32.677184+00:00`
+- Market context score: `24.43`
+- News risk score: `63.58`
+- Macro risk score: `37.71`
+- Risk-on score: `0`
 - Articles: `18`
 - Polymarket markets: `393`
 
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T23:00:00+00:00`
+- Day/swing latest: `2026-12-25T23:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `11`, risk hits `11`, risk headline rate `0.7273`, policy hits `0`
-- macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `7`, risk hits `3`, risk headline rate `0.4286`, policy hits `0`
 
 ## Headlines
 
-- [macro] Christmas truce between Russia and Ukraine ends with no reports of major strikes (BBC News)
+- [macro] Russia launches missile attack on Kyiv after Christmas ceasefire expires (BBC News)
 - [crypto] Lido operator Launchnodes to exit Ethereum validators following security breach (Cointelegraph.com News)
 - [macro] US storms leave thousands without power and travel disrupted on Christmas Day (BBC News)
 - [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
