@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T01:52:28.132839+00:00`
-- Market context score: `34.7`
-- News risk score: `57.47`
+- Generated: `2026-12-25T02:07:58.927472+00:00`
+- Market context score: `32.15`
+- News risk score: `61.22`
 - Macro risk score: `30.95`
-- Risk-on score: `15.11`
-- Articles: `22`
+- Risk-on score: `12.61`
+- Articles: `23`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T01:45:00+00:00`
+- Day/swing latest: `2026-12-25T02:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `3`, risk hits `3`, risk headline rate `0.6667`, policy hits `0`
+- crypto: articles `4`, risk hits `4`, risk headline rate `0.75`, policy hits `0`
 - macro: articles `19`, risk hits `8`, risk headline rate `0.3158`, policy hits `0`
 
 ## Headlines
 
+- [crypto] 6 of the biggest crypto security questions this year (Cointelegraph.com News)
 - [macro] Christmas Eve storm bring flight chaos and flood warnings to US (BBC News)
 - [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Why talk of US military action against Cuba is growing (BBC News)
 - [macro] Demand for cash jumps in Canada after cyber-attack warning (BBC News)
 - [macro] Demand for cash jumps in Canada after cyber-attack warning (BBC News)
-- [crypto] AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan (Cointelegraph.com News)
