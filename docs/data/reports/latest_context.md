@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T06:37:31.974716+00:00`
-- Market context score: `28.09`
-- News risk score: `58.91`
+- Generated: `2026-12-25T06:52:50.991507+00:00`
+- Market context score: `25.54`
+- News risk score: `62.66`
 - Macro risk score: `33.82`
-- Risk-on score: `2.73`
-- Articles: `14`
+- Risk-on score: `0.23`
+- Articles: `15`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T06:30:00+00:00`
+- Day/swing latest: `2026-12-25T06:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `3`, risk hits `3`, risk headline rate `0.6667`, policy hits `0`
+- crypto: articles `4`, risk hits `4`, risk headline rate `0.75`, policy hits `0`
 - macro: articles `11`, risk hits `6`, risk headline rate `0.3636`, policy hits `0`
 
 ## Headlines
 
+- [crypto] China moves to ban building, selling and even storing bitcoin mining machines (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
-- [macro] Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (BBC News)
