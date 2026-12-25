@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T16:52:33.516003+00:00`
-- Market context score: `36.92`
-- News risk score: `51.69`
-- Macro risk score: `24.0`
-- Risk-on score: `12.54`
-- Articles: `18`
-- Polymarket markets: `391`
+- Generated: `2026-12-25T17:07:33.677311+00:00`
+- Market context score: `39.28`
+- News risk score: `48.71`
+- Macro risk score: `22.0`
+- Risk-on score: `14.52`
+- Articles: `20`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T16:45:00+00:00`
+- Day/swing latest: `2026-12-25T17:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `13`, risk hits `11`, risk headline rate `0.6154`, policy hits `0`
-- macro: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `0`
+- crypto: articles `14`, risk hits `11`, risk headline rate `0.5714`, policy hits `0`
+- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
+- [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] US storms leave over 200,000 without power and travel disrupted on Christmas Day (BBC News)
 - [macro] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing (BBC News)
 - [crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (Cointelegraph.com News)
@@ -35,5 +37,3 @@
 - [crypto] Coinbase exploited for more than $80 million through deposit-processing bug (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] China warns of global economic chaos over US chip law (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Coinbase confirms exploit on Christmas, says user funds safe (Cointelegraph.com News)
-- [macro] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it (BBC News)
