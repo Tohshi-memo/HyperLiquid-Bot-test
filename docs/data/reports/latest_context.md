@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T08:37:31.256056+00:00`
-- Market context score: `27.93`
-- News risk score: `60.32`
+- Generated: `2026-12-25T08:52:43.378828+00:00`
+- Market context score: `32.52`
+- News risk score: `53.57`
 - Macro risk score: `29.14`
-- Risk-on score: `1.79`
-- Articles: `11`
+- Risk-on score: `6.29`
+- Articles: `12`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T08:30:00+00:00`
+- Day/swing latest: `2026-12-25T08:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `4`, risk hits `3`, risk headline rate `0.75`, policy hits `0`
+- crypto: articles `5`, risk hits `3`, risk headline rate `0.6`, policy hits `0`
 - macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (Cointelegraph.com News)
 - [crypto] China moves to ban building, selling and even storing bitcoin mining machines (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin jumps above $50,000 as oil slides and tech stocks bounce (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] As Bangladesh's ousted leader says she'll return any minute, people fear violence (BBC News)
 - [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
-- [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
