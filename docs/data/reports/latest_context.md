@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T12:52:29.837868+00:00`
-- Market context score: `34.32`
-- News risk score: `53.0`
+- Generated: `2026-12-25T13:07:38.280311+00:00`
+- Market context score: `32.62`
+- News risk score: `55.5`
 - Macro risk score: `42.0`
-- Risk-on score: `14.67`
-- Articles: `11`
+- Risk-on score: `13.0`
+- Articles: `12`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T12:45:00+00:00`
+- Day/swing latest: `2026-12-25T13:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `9`, risk hits `7`, risk headline rate `0.4444`, policy hits `0`
+- crypto: articles `10`, risk hits `8`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
 
 ## Headlines
 
-- [crypto] Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it (BBC News)
+- [crypto] The SEC is breaking down the barriers between Wall Street and crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (Cointelegraph.com News)
 - [crypto] Cardano asks ADA voters to update its constitution ahead of a major upgrade (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [crypto] China moves to ban building, selling and even storing bitcoin mining machines (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] 6 of the biggest crypto security questions this year (Cointelegraph.com News)
