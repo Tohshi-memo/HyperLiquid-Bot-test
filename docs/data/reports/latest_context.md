@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T12:07:26.559378+00:00`
-- Market context score: `31.35`
-- News risk score: `54.88`
-- Macro risk score: `52.0`
-- Risk-on score: `13.42`
-- Articles: `11`
+- Generated: `2026-12-25T12:22:30.723297+00:00`
+- Market context score: `37.34`
+- News risk score: `49.88`
+- Macro risk score: `42.0`
+- Risk-on score: `18.75`
+- Articles: `10`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T12:00:00+00:00`
+- Day/swing latest: `2026-12-25T12:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
-- macro: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
+- macro: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
 
 ## Headlines
 
+- [macro] Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it (BBC News)
 - [crypto] Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds (BBC News)
 - [crypto] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (Cointelegraph.com News)
 - [crypto] Cardano asks ADA voters to update its constitution ahead of a major upgrade (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (Cointelegraph.com News)
