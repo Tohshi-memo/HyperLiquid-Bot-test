@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T03:52:50.518816+00:00`
-- Market context score: `28.7`
-- News risk score: `64.61`
-- Macro risk score: `37.71`
-- Risk-on score: `10.36`
-- Articles: `18`
+- Generated: `2026-12-25T04:07:33.484014+00:00`
+- Market context score: `26.89`
+- News risk score: `65.75`
+- Macro risk score: `40.0`
+- Risk-on score: `8.17`
+- Articles: `19`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,22 +18,22 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T03:45:00+00:00`
+- Day/swing latest: `2026-12-25T04:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `4`, risk hits `4`, risk headline rate `0.75`, policy hits `0`
-- macro: articles `14`, risk hits `8`, risk headline rate `0.4286`, policy hits `0`
+- macro: articles `15`, risk hits `9`, risk headline rate `0.4667`, policy hits `0`
 
 ## Headlines
 
+- [macro] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds (BBC News)
 - [crypto] 6 of the biggest crypto security questions this year (Cointelegraph.com News)
-- [macro] Christmas Eve storm bring flight chaos and flood warnings to US (BBC News)
+- [macro] Christmas Eve storms bring flight chaos and flood warnings to US (BBC News)
+- [macro] As Bangladesh's ousted leader says she'll return any minute, people fear violence (BBC News)
 - [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
 - [macro] Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (BBC News)
 - [macro] 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians (BBC News)
 - [macro] Why talk of US military action against Cuba is growing (BBC News)
-- [macro] Demand for cash jumps in Canada after cyber-attack warning (BBC News)
-- [macro] Demand for cash jumps in Canada after cyber-attack warning (BBC News)
