@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T11:22:50.718085+00:00`
-- Market context score: `39.18`
-- News risk score: `45.86`
+- Generated: `2026-12-25T11:37:27.535550+00:00`
+- Market context score: `36.45`
+- News risk score: `49.88`
 - Macro risk score: `42.0`
-- Risk-on score: `19.43`
-- Articles: `11`
+- Risk-on score: `16.75`
+- Articles: `12`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T11:15:00+00:00`
+- Day/swing latest: `2026-12-25T11:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
+- crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
 - macro: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds (BBC News)
 - [crypto] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (Cointelegraph.com News)
 - [crypto] Cardano asks ADA voters to update its constitution ahead of a major upgrade (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] 6 of the biggest crypto security questions this year (Cointelegraph.com News)
 - [macro] Christmas Eve storms bring flight chaos and flood warnings to US (BBC News)
-- [macro] As Bangladesh's ousted leader says she'll return any minute, people fear violence (BBC News)
