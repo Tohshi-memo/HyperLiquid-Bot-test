@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T19:22:26.956066+00:00`
+- Generated: `2026-12-25T19:37:33.298831+00:00`
 - Market context score: `41.04`
 - News risk score: `47.23`
 - Macro risk score: `22.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T19:15:00+00:00`
+- Day/swing latest: `2026-12-25T19:30:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
 - [crypto] Bitcoin went mainstream, but can it stay revolutionary? (Cointelegraph.com News)
 - [macro] US storms leave over 200,000 without power and travel disrupted on Christmas Day (BBC News)
-- [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
 - [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing (BBC News)
 - [crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (Cointelegraph.com News)
