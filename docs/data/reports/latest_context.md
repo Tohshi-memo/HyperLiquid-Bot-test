@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T17:22:42.746379+00:00`
+- Generated: `2026-12-25T17:37:29.755962+00:00`
 - Market context score: `39.28`
 - News risk score: `48.71`
 - Macro risk score: `22.0`
 - Risk-on score: `14.52`
 - Articles: `20`
-- Polymarket markets: `391`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T17:15:00+00:00`
+- Day/swing latest: `2026-12-25T17:30:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] US storms leave over 200,000 without power and travel disrupted on Christmas Day (BBC News)
 - [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
 - [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] US storms leave over 200,000 without power and travel disrupted on Christmas Day (BBC News)
 - [macro] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing (BBC News)
 - [crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (Cointelegraph.com News)
 - [crypto] It’s time to update the store-of-value definition in the age of AI and hacking (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
