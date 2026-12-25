@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T01:15:18.570444+00:00`
-- Market context score: `43.34`
-- News risk score: `45.0`
+- Generated: `2026-12-25T01:22:27.773503+00:00`
+- Market context score: `40.28`
+- News risk score: `49.5`
 - Macro risk score: `30.0`
-- Risk-on score: `23.43`
-- Articles: `25`
-- Polymarket markets: `391`
+- Risk-on score: `20.43`
+- Articles: `24`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -22,13 +22,13 @@
 
 ## News Categories
 
-- crypto: articles `5`, risk hits `3`, risk headline rate `0.4`, policy hits `0`
+- crypto: articles `4`, risk hits `3`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `20`, risk hits `8`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
-- [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Christmas Eve storm bring flight chaos and flood warnings to US (BBC News)
+- [macro] Australian mainland set for first white Christmas in 20 years (BBC News)
 - [macro] Where's Santa? Trump answers kids' calls to Norad tracker (BBC News)
 - [macro] 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News)
 - [macro] Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (BBC News)
