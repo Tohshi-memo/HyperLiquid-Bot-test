@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-25T23:50:51.932368+00:00`
+- Generated: `2026-12-25T23:54:38.822178+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6122588.99`
+- Polymarket 24h volume: `6125589.98`
 - Polymarket volume z-score: `-0.07`
 
 ## Top Polymarket Markets
 
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `420857.041228` | liquidity: `202641.575347008`
-- Will the Iranian regime fall before 2027? | 24h volume: `371669.51179` | liquidity: `606883.863891065`
-- Will Éric Zemmour win the 2027 French presidential election? | 24h volume: `298280.0` | liquidity: `826132.86701`
-- Will Variational launch a token by December 31, 2026? | 24h volume: `245215.707369` | liquidity: `118299.09889879`
-- Will the U.S. invade Iran before 2027? | 24h volume: `242224.371097` | liquidity: `589472.816916026`
-- Will China invade Taiwan by end of 2026? | 24h volume: `236839.940335` | liquidity: `381039.070201005`
-- Will the U.S. invade Cuba in 2026? | 24h volume: `233793.52938` | liquidity: `86599.05933815`
-- US strike on Cuba by December 31? | 24h volume: `232067.872504` | liquidity: `58580.816949549`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `420857.041228` | liquidity: `202628.548347008`
+- Will the Iranian regime fall before 2027? | 24h volume: `371669.51179` | liquidity: `606887.363891065`
+- Will Éric Zemmour win the 2027 French presidential election? | 24h volume: `298280.0` | liquidity: `826631.96701`
+- Will Variational launch a token by December 31, 2026? | 24h volume: `245215.707369` | liquidity: `118300.99409879`
+- Will the U.S. invade Iran before 2027? | 24h volume: `242224.371097` | liquidity: `589473.188216026`
+- Will China invade Taiwan by end of 2026? | 24h volume: `236839.940335` | liquidity: `380843.819201005`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `234150.088091` | liquidity: `92014.424217369`
+- US strike on Cuba by December 31? | 24h volume: `232067.872504` | liquidity: `56208.162769549`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
