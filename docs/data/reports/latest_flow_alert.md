@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-25T17:30:31.180021+00:00`
-- Flow alert score: `17.48`
+- Generated: `2026-12-25T17:35:35.498531+00:00`
+- Flow alert score: `17.28`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6351868.05`
-- Polymarket volume z-score: `0.12`
+- Polymarket 24h volume: `6287056.16`
+- Polymarket volume z-score: `0.07`
 
 ## Top Polymarket Markets
 
-- Will Variational launch a token by December 31, 2026? | 24h volume: `1033719.164584` | liquidity: `100174.99903679`
-- Trump out as President before 2027? | 24h volume: `367500.835881` | liquidity: `539184.91016695`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `364594.503055` | liquidity: `223707.010111238`
-- Will the Iranian regime fall before 2027? | 24h volume: `334660.532836` | liquidity: `622662.342611754`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `241735.674781` | liquidity: `108076.021580058`
-- Will the U.S. invade Iran before 2027? | 24h volume: `239740.146078` | liquidity: `587196.893862354`
-- Will the US confirm that aliens exist before 2027? | 24h volume: `219240.697` | liquidity: `1509687.71774`
-- Russia military action against an EU country by December 31, 2026? | 24h volume: `194564.779227` | liquidity: `220223.76935`
+- Will Variational launch a token by December 31, 2026? | 24h volume: `1033711.004584` | liquidity: `100174.79903679`
+- Trump out as President before 2027? | 24h volume: `367500.835881` | liquidity: `539185.83016695`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `364594.503055` | liquidity: `225675.010111238`
+- Will the Iranian regime fall before 2027? | 24h volume: `334660.532836` | liquidity: `621813.874601754`
+- Will the U.S. invade Iran before 2027? | 24h volume: `239740.146078` | liquidity: `586695.764864158`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `220725.683034` | liquidity: `116251.846030058`
+- Will the US confirm that aliens exist before 2027? | 24h volume: `219240.697` | liquidity: `1509685.71774`
+- Russia military action against an EU country by December 31, 2026? | 24h volume: `194567.495047` | liquidity: `219217.60752302`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
