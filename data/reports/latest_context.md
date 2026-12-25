@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T14:22:49.676563+00:00`
-- Market context score: `37.12`
-- News risk score: `50.5`
+- Generated: `2026-12-25T14:37:34.924447+00:00`
+- Market context score: `35.3`
+- News risk score: `52.55`
 - Macro risk score: `32.0`
-- Risk-on score: `15.0`
-- Articles: `13`
+- Risk-on score: `12.68`
+- Articles: `14`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T14:15:00+00:00`
+- Day/swing latest: `2026-12-25T14:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `10`, risk hits `8`, risk headline rate `0.5`, policy hits `0`
+- crypto: articles `11`, risk hits `9`, risk headline rate `0.5455`, policy hits `0`
 - macro: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Coinbase exploited for more than $80 million through deposit-processing bug (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] China warns of global economic chaos over US chip law (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Coinbase confirms exploit on Christmas, says user funds safe (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [crypto] Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (Cointelegraph.com News)
-- [crypto] Cardano asks ADA voters to update its constitution ahead of a major upgrade (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
