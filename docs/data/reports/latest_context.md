@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T22:22:32.660376+00:00`
+- Generated: `2026-12-25T22:37:28.877310+00:00`
 - Market context score: `28.62`
 - News risk score: `59.3`
 - Macro risk score: `29.14`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T22:15:00+00:00`
+- Day/swing latest: `2026-12-25T22:30:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] Christmas truce between Russia and Ukraine ends with no reports of major strikes (BBC News)
 - [crypto] Lido operator Launchnodes to exit Ethereum validators following security breach (Cointelegraph.com News)
 - [macro] US storms leave thousands without power and travel disrupted on Christmas Day (BBC News)
-- [macro] Christmas truce between Russia and Ukraine ends with no reports of major strikes (BBC News)
 - [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
 - [crypto] Bitcoin went mainstream, but can it stay revolutionary? (Cointelegraph.com News)
 - [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
