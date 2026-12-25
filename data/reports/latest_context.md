@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T19:37:33.298831+00:00`
+- Generated: `2026-12-25T19:52:31.503776+00:00`
 - Market context score: `41.04`
 - News risk score: `47.23`
 - Macro risk score: `22.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T19:30:00+00:00`
+- Day/swing latest: `2026-12-25T19:45:00+00:00`
 
 ## News Categories
 
