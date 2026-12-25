@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-25T08:07:33.861185+00:00`
+- Generated: `2026-12-25T08:22:33.978975+00:00`
 - Market context score: `27.93`
 - News risk score: `60.32`
 - Macro risk score: `29.14`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-25T08:00:00+00:00`
+- Day/swing latest: `2026-12-25T08:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `4`, risk hits `4`, risk headline rate `0.75`, policy hits `0`
+- crypto: articles `4`, risk hits `3`, risk headline rate `0.75`, policy hits `0`
 - macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
 - [crypto] China moves to ban building, selling and even storing bitcoin mining machines (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bitcoin jumps above $50,000 as oil slides and tech stocks bounce (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds (BBC News)
 - [crypto] 6 of the biggest crypto security questions this year (Cointelegraph.com News)
