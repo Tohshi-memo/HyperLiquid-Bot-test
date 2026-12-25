@@ -2,14 +2,14 @@
 
 Mechanical scan for conditional relationships. This is not a trading signal; it is a candidate generator for private AI review and out-of-sample strategy work.
 
-- Generated: `2026-12-25T07:46:14.075119+00:00`
+- Generated: `2026-12-25T07:52:32.033883+00:00`
 - Price records: `672`
 - Market context records: `8640`
 - Flow alert records: `8640`
 - Minimum samples: `30`
 - Pattern count: `96`
 
-- Symbol pattern count: `11170`
+- Symbol pattern count: `11148`
 
 ## Conditions
 
@@ -26,7 +26,7 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 ## Top Patterns
 
 - `market_context_high->metal_24h` score `-0.0029` n `140` status `ready` deltaP `9.2622` edge `0.0458` maxDD `-3.6233`
-- `market_context_high->metal_1h` score `-0.3349` n `140` status `ready` deltaP `4.598` edge `0.0051` maxDD `-0.9622`
+- `market_context_high->metal_1h` score `-0.3357` n `140` status `ready` deltaP `4.598` edge `0.005` maxDD `-0.9622`
 - `market_context_high->index_1h` score `-0.4865` n `140` status `ready` deltaP `1.6467` edge `-0.001` maxDD `-0.7879`
 - `market_context_high->commodity_4h` score `-0.5841` n `140` status `ready` deltaP `8.7052` edge `-0.002` maxDD `-2.8067`
 - `market_context_high->fx_1h` score `-0.6497` n `140` status `ready` deltaP `-0.1497` edge `-0.002` maxDD `-0.4246`
@@ -35,16 +35,16 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 - `market_context_high->index_4h` score `-1.1313` n `140` status `ready` deltaP `-5.872` edge `0.0018` maxDD `-0.9491`
 - `market_context_high->index_24h` score `-1.2057` n `140` status `ready` deltaP `-1.389` edge `0.0068` maxDD `-1.5022`
 - `market_context_high->fx_4h` score `-1.6573` n `140` status `ready` deltaP `-0.1816` edge `-0.0026` maxDD `-1.0771`
-- `market_context_high->equity_4h` score `-2.652` n `140` status `ready` deltaP `-9.2912` edge `-0.0208` maxDD `-12.5811`
-- `market_context_high->equity_1h` score `-2.9342` n `140` status `ready` deltaP `-5.1369` edge `-0.0289` maxDD `-9.1761`
-- `market_context_high->crypto_major_4h` score `-3.6735` n `140` status `ready` deltaP `1.9037` edge `-0.1763` maxDD `-17.9215`
-- `market_context_high->equity_24h` score `-3.688` n `140` status `ready` deltaP `-1.7146` edge `0.0683` maxDD `-23.0422`
-- `market_context_high->crypto_alt_4h` score `-3.7892` n `140` status `ready` deltaP `0.3925` edge `-0.137` maxDD `-22.1134`
+- `market_context_high->equity_4h` score `-2.6528` n `140` status `ready` deltaP `-9.2912` edge `-0.0209` maxDD `-12.5811`
+- `market_context_high->equity_1h` score `-2.9354` n `140` status `ready` deltaP `-5.1369` edge `-0.029` maxDD `-9.1761`
+- `market_context_high->crypto_major_4h` score `-3.6797` n `140` status `ready` deltaP `1.9037` edge `-0.1771` maxDD `-17.9215`
+- `market_context_high->equity_24h` score `-3.6888` n `140` status `ready` deltaP `-1.7146` edge `0.0682` maxDD `-23.0422`
+- `market_context_high->crypto_alt_4h` score `-3.7939` n `140` status `ready` deltaP `0.3925` edge `-0.1376` maxDD `-22.1134`
 - `market_context_high->fx_24h` score `-3.8702` n `140` status `ready` deltaP `-0.9272` edge `-0.0145` maxDD `-5.4803`
-- `market_context_high->crypto_alt_1h` score `-4.8483` n `140` status `ready` deltaP `-7.0274` edge `-0.0904` maxDD `-14.6755`
+- `market_context_high->crypto_alt_1h` score `-4.8543` n `140` status `ready` deltaP `-7.0274` edge `-0.0909` maxDD `-14.6755`
 - `market_context_high->commodity_24h` score `-5.0084` n `140` status `ready` deltaP `-5.1498` edge `-0.1004` maxDD `-26.2565`
-- `market_context_high->crypto_major_1h` score `-5.6688` n `140` status `ready` deltaP `-6.4157` edge `-0.1147` maxDD `-15.5275`
-- `market_context_high->crypto_major_24h` score `-18.5816` n `140` status `ready` deltaP `-16.3469` edge `-0.9168` maxDD `-87.8516`
+- `market_context_high->crypto_major_1h` score `-5.6904` n `140` status `ready` deltaP `-6.5654` edge `-0.1155` maxDD `-15.5275`
+- `market_context_high->crypto_major_24h` score `-18.5894` n `140` status `ready` deltaP `-16.3469` edge `-0.9178` maxDD `-87.8516`
 
 ## Guardrails
 
