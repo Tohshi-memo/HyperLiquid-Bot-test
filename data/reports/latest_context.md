@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T04:52:38.331486+00:00`
-- Market context score: `53.32`
-- News risk score: `40.5`
+- Generated: `2026-12-26T05:07:31.942580+00:00`
+- Market context score: `48.22`
+- News risk score: `48.0`
 - Macro risk score: `12.0`
-- Risk-on score: `35.0`
-- Articles: `9`
+- Risk-on score: `30.0`
+- Articles: `8`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T04:45:00+00:00`
+- Day/swing latest: `2026-12-26T05:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
+- crypto: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
 - macro: articles `5`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
@@ -35,4 +35,3 @@
 - [macro] US storms leave thousands without power and travel disrupted on Christmas Day (BBC News)
 - [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
 - [crypto] Bitcoin went mainstream, but can it stay revolutionary? (Cointelegraph.com News)
-- [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
