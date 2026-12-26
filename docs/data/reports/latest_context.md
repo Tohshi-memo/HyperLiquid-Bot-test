@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T18:22:30.182779+00:00`
-- Market context score: `54.94`
-- News risk score: `27.0`
-- Macro risk score: `30.0`
-- Risk-on score: `34.0`
-- Articles: `14`
+- Generated: `2026-12-26T18:36:30.604971+00:00`
+- Market context score: `56.47`
+- News risk score: `25.5`
+- Macro risk score: `27.0`
+- Risk-on score: `35.0`
+- Articles: `16`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T18:15:00+00:00`
+- Day/swing latest: `2026-12-26T18:30:00+00:00`
 
 ## News Categories
 
 - crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
+- macro: articles `12`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
+- [macro] Hezbollah protests hit airport again after Christmas pause in Beirut (BBC News)
+- [macro] Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC News)
 - [macro] Boxing Day sales footfall down 11% year on year (BBC News)
 - [crypto] US crypto regulation: The year in review and what’s at stake in 2027 (Cointelegraph.com News)
 - [crypto] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -35,5 +37,3 @@
 - [macro] Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return (BBC News)
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] US storm continues to disrupt holiday travel (BBC News)
-- [macro] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire (BBC News)
-- [crypto] AI models built to catch bitcoin criminals look far better on paper than they are (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
