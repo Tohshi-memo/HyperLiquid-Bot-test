@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T07:07:39.253054+00:00`
-- Market context score: `38.02`
-- News risk score: `63.0`
-- Macro risk score: `12.0`
-- Risk-on score: `20.0`
-- Articles: `9`
+- Generated: `2026-12-26T07:22:27.677582+00:00`
+- Market context score: `26.32`
+- News risk score: `66.75`
+- Macro risk score: `19.5`
+- Risk-on score: `0`
+- Articles: `10`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T07:00:00+00:00`
+- Day/swing latest: `2026-12-26T07:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `7`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
 - [macro] At least 14 elderly killed in retirement home fire in southern Brazil (BBC News)
 - [macro] Japan's defence minister admits communication failures in soldier's death (BBC News)
 - [macro] Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor (BBC News)
