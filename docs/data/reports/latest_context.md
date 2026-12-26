@@ -1,9 +1,9 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T09:37:26.932215+00:00`
-- Market context score: `25.93`
-- News risk score: `67.29`
-- Macro risk score: `20.57`
+- Generated: `2026-12-26T09:52:34.409449+00:00`
+- Market context score: `26.32`
+- News risk score: `66.75`
+- Macro risk score: `19.5`
 - Risk-on score: `0`
 - Articles: `9`
 - Polymarket markets: `394`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T09:30:00+00:00`
+- Day/swing latest: `2026-12-26T09:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [macro] Keep the labels and sell it straight away - how to make money from unwanted Christmas presents (BBC News)
 - [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
@@ -35,4 +36,3 @@
 - [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
 - [crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Lido operator Launchnodes to exit Ethereum validators following security breach (Cointelegraph.com News)
