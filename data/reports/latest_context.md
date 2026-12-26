@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T05:37:29.430710+00:00`
+- Generated: `2026-12-26T05:52:32.976694+00:00`
 - Market context score: `48.22`
 - News risk score: `48.0`
 - Macro risk score: `12.0`
 - Risk-on score: `30.0`
-- Articles: `8`
+- Articles: `10`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T05:30:00+00:00`
+- Day/swing latest: `2026-12-26T05:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- macro: articles `5`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `7`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] At least 14 elderly killed in retirement home fire in southern Brazil (BBC News)
+- [macro] Japan's defence minister admits communication failures in soldier's death (BBC News)
 - [macro] Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor (BBC News)
 - [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
