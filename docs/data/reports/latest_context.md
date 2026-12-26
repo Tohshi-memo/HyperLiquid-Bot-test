@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T03:37:33.247381+00:00`
-- Market context score: `44.14`
-- News risk score: `51.0`
-- Macro risk score: `24.0`
-- Risk-on score: `28.0`
-- Articles: `10`
+- Generated: `2026-12-26T03:52:27.937077+00:00`
+- Market context score: `45.16`
+- News risk score: `50.0`
+- Macro risk score: `22.0`
+- Risk-on score: `28.67`
+- Articles: `11`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T03:30:00+00:00`
+- Day/swing latest: `2026-12-26T03:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `5`, risk hits `3`, risk headline rate `0.6`, policy hits `0`
-- macro: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
 - [macro] Russia launches missile attack on Kyiv after Christmas ceasefire expires (BBC News)
 - [crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -36,4 +37,3 @@
 - [crypto] Bitcoin went mainstream, but can it stay revolutionary? (Cointelegraph.com News)
 - [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing (BBC News)
-- [crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (Cointelegraph.com News)
