@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T08:37:32.134820+00:00`
-- Market context score: `25.93`
-- News risk score: `67.29`
-- Macro risk score: `20.57`
+- Generated: `2026-12-26T08:52:32.513356+00:00`
+- Market context score: `26.32`
+- News risk score: `66.75`
+- Macro risk score: `19.5`
 - Risk-on score: `0`
-- Articles: `9`
+- Articles: `10`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T08:30:00+00:00`
+- Day/swing latest: `2026-12-26T08:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor (BBC News)
 - [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
 - [macro] At least 14 elderly killed in retirement home fire in southern Brazil (BBC News)
