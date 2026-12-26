@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T17:37:29.337413+00:00`
-- Market context score: `59.5`
-- News risk score: `24.0`
-- Macro risk score: `24.0`
-- Risk-on score: `39.33`
+- Generated: `2026-12-26T17:52:32.550951+00:00`
+- Market context score: `56.44`
+- News risk score: `27.0`
+- Macro risk score: `30.0`
+- Risk-on score: `37.33`
 - Articles: `13`
 - Polymarket markets: `394`
 
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T17:30:00+00:00`
+- Day/swing latest: `2026-12-26T17:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
@@ -34,6 +34,6 @@
 - [macro] Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return (BBC News)
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] US storm continues to disrupt holiday travel (BBC News)
-- [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
+- [macro] Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire (BBC News)
 - [crypto] AI models built to catch bitcoin criminals look far better on paper than they are (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] At least 14 elderly people killed in retirement home fire in Brazil (BBC News)
