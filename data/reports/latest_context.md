@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T10:37:34.745925+00:00`
+- Generated: `2026-12-26T10:52:28.020225+00:00`
 - Market context score: `26.32`
 - News risk score: `66.75`
 - Macro risk score: `19.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T10:30:00+00:00`
+- Day/swing latest: `2026-12-26T10:45:00+00:00`
 
 ## News Categories
 
@@ -32,7 +32,7 @@
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
 - [macro] At least 14 elderly killed in retirement home fire in southern Brazil (BBC News)
-- [macro] Japan's defence minister admits communication failures over soldier's death (BBC News)
+- [macro] Japan's defence minister admits failures over soldier's death (BBC News)
 - [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
 - [crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
