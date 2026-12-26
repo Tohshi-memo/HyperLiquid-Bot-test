@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T11:52:29.031119+00:00`
-- Market context score: `26.32`
-- News risk score: `66.75`
+- Generated: `2026-12-26T12:07:45.584528+00:00`
+- Market context score: `40.49`
+- News risk score: `44.25`
 - Macro risk score: `19.5`
-- Risk-on score: `0`
-- Articles: `9`
+- Risk-on score: `12.5`
+- Articles: `10`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T11:45:00+00:00`
+- Day/swing latest: `2026-12-26T12:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- crypto: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
 - macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [crypto] EU’s MiCA crypto register shows cracks 2 years after rollout (Cointelegraph.com News)
 - [macro] Keep the labels and sell it straight away - how to make money from unwanted Christmas presents (BBC News)
 - [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
