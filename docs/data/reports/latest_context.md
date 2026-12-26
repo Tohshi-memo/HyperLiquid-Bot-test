@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T15:07:31.966070+00:00`
-- Market context score: `56.22`
-- News risk score: `21.33`
-- Macro risk score: `18.67`
-- Risk-on score: `27.78`
-- Articles: `11`
+- Generated: `2026-12-26T15:22:32.726404+00:00`
+- Market context score: `56.56`
+- News risk score: `21.0`
+- Macro risk score: `18.0`
+- Risk-on score: `28.0`
+- Articles: `12`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T15:00:00+00:00`
+- Day/swing latest: `2026-12-26T15:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `9`, risk hits `1`, risk headline rate `0.1111`, policy hits `0`
+- macro: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `0`
 
 ## Headlines
 
+- [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
+- [macro] US storm continues to disrupt holiday travel (BBC News)
 - [macro] Finland accuses Russia of new airspace violation, days after shooting down suspected missile (BBC News)
 - [macro] Boxing Day sales off to steady start, early data suggests (BBC News)
 - [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
@@ -34,6 +36,4 @@
 - [macro] At least 14 elderly people killed in retirement home fire in Brazil (BBC News)
 - [crypto] EU’s MiCA crypto register shows cracks 2 years after rollout (Cointelegraph.com News)
 - [macro] Keep the labels and sell it straight away - how to make money from unwanted Christmas presents (BBC News)
-- [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
-- [macro] Japan's defence minister admits failures over soldier's death (BBC News)
