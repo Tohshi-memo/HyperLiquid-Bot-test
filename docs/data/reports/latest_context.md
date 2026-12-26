@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T04:07:34.619639+00:00`
-- Market context score: `48.22`
-- News risk score: `45.5`
-- Macro risk score: `22.0`
-- Risk-on score: `31.67`
-- Articles: `10`
-- Polymarket markets: `393`
+- Generated: `2026-12-26T04:22:29.626403+00:00`
+- Market context score: `53.32`
+- News risk score: `40.5`
+- Macro risk score: `12.0`
+- Risk-on score: `35.0`
+- Articles: `9`
+- Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,22 +18,21 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T04:00:00+00:00`
+- Day/swing latest: `2026-12-26T04:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
+- macro: articles `5`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor (BBC News)
 - [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
-- [macro] Russia launches missile attack on Kyiv after Christmas ceasefire expires (BBC News)
 - [crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Lido operator Launchnodes to exit Ethereum validators following security breach (Cointelegraph.com News)
 - [macro] US storms leave thousands without power and travel disrupted on Christmas Day (BBC News)
 - [macro] South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News)
 - [crypto] Bitcoin went mainstream, but can it stay revolutionary? (Cointelegraph.com News)
 - [crypto] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing (BBC News)
