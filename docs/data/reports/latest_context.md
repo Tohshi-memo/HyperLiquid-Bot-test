@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T12:22:32.937465+00:00`
-- Market context score: `40.49`
-- News risk score: `44.25`
+- Generated: `2026-12-26T12:37:28.744336+00:00`
+- Market context score: `45.59`
+- News risk score: `36.75`
 - Macro risk score: `19.5`
-- Risk-on score: `12.5`
-- Articles: `10`
+- Risk-on score: `17.5`
+- Articles: `11`
 - Polymarket markets: `395`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T12:15:00+00:00`
+- Day/swing latest: `2026-12-26T12:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
+- crypto: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
 - macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 
 ## Headlines
 
+- [crypto] AI models built to catch bitcoin criminals look far better on paper than they are (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] At least 14 elderly people killed in retirement home fire in Brazil (BBC News)
 - [crypto] EU’s MiCA crypto register shows cracks 2 years after rollout (Cointelegraph.com News)
 - [macro] Keep the labels and sell it straight away - how to make money from unwanted Christmas presents (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Japan's defence minister admits failures over soldier's death (BBC News)
 - [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
-- [crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
