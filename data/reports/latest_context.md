@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T18:07:31.175663+00:00`
+- Generated: `2026-12-26T18:22:30.182779+00:00`
 - Market context score: `54.94`
 - News risk score: `27.0`
 - Macro risk score: `30.0`
 - Risk-on score: `34.0`
 - Articles: `14`
-- Polymarket markets: `393`
+- Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T18:00:00+00:00`
+- Day/swing latest: `2026-12-26T18:15:00+00:00`
 
 ## News Categories
 
@@ -27,10 +27,10 @@
 
 ## Headlines
 
+- [macro] Boxing Day sales footfall down 11% year on year (BBC News)
 - [crypto] US crypto regulation: The year in review and what’s at stake in 2027 (Cointelegraph.com News)
 - [crypto] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why are tensions high between the US and Cuba right now? (BBC News)
-- [macro] Boxing Day sales off to steady start, early data suggests (BBC News)
 - [macro] Finland accuses Russia of new airspace violation, days after shooting down suspected missile (BBC News)
 - [macro] Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return (BBC News)
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
