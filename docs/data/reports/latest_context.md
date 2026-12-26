@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T20:37:34.094331+00:00`
+- Generated: `2026-12-26T20:52:30.590087+00:00`
 - Market context score: `60.52`
 - News risk score: `23.0`
 - Macro risk score: `22.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T20:30:00+00:00`
+- Day/swing latest: `2026-12-26T20:45:00+00:00`
 
 ## News Categories
 
@@ -27,9 +27,9 @@
 
 ## Headlines
 
+- [macro] Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC News)
 - [macro] Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC (BBC News)
 - [macro] Hezbollah protests hit airport again after Christmas pause in Beirut (BBC News)
-- [macro] Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC News)
 - [macro] Boxing Day sales footfall down 11% year on year (BBC News)
 - [crypto] US crypto regulation: The year in review and what’s at stake in 2027 (Cointelegraph.com News)
 - [crypto] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
