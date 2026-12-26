@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T13:51:22.148490+00:00`
-- Market context score: `45.59`
-- News risk score: `36.75`
-- Macro risk score: `19.5`
-- Risk-on score: `17.5`
-- Articles: `11`
+- Generated: `2026-12-26T14:07:33.025051+00:00`
+- Market context score: `56.56`
+- News risk score: `21.0`
+- Macro risk score: `18.0`
+- Risk-on score: `28.0`
+- Articles: `12`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T13:45:00+00:00`
+- Day/swing latest: `2026-12-26T14:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
-- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
+- crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `10`, risk hits `1`, risk headline rate `0.1`, policy hits `0`
 
 ## Headlines
 
+- [macro] Finland accuses Russia of new airspace violation, days after shooting down suspected missile (BBC News)
+- [macro] Boxing Day sales off to steady start, early data suggests (BBC News)
 - [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
 - [crypto] AI models built to catch bitcoin criminals look far better on paper than they are (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] At least 14 elderly people killed in retirement home fire in Brazil (BBC News)
@@ -35,5 +37,3 @@
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
 - [macro] Japan's defence minister admits failures over soldier's death (BBC News)
-- [macro] Rescuers search for survivors after deadly Ecuador landslides (BBC News)
-- [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
