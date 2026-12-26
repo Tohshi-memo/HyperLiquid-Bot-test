@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T09:07:33.219577+00:00`
-- Market context score: `26.32`
-- News risk score: `66.75`
-- Macro risk score: `19.5`
+- Generated: `2026-12-26T09:22:26.880734+00:00`
+- Market context score: `25.93`
+- News risk score: `67.29`
+- Macro risk score: `20.57`
 - Risk-on score: `0`
-- Articles: `10`
+- Articles: `9`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T09:00:00+00:00`
+- Day/swing latest: `2026-12-26T09:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
+- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
@@ -36,4 +36,3 @@
 - [macro] Cockroaches, memes and cricket: What got India talking in 2026 (BBC News)
 - [crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life. (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Lido operator Launchnodes to exit Ethereum validators following security breach (Cointelegraph.com News)
-- [macro] US storms leave thousands without power and travel disrupted on Christmas Day (BBC News)
