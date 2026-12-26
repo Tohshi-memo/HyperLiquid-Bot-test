@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-26T12:52:31.836116+00:00`
+- Generated: `2026-12-26T13:07:28.676970+00:00`
 - Market context score: `45.59`
 - News risk score: `36.75`
 - Macro risk score: `19.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-26T12:45:00+00:00`
+- Day/swing latest: `2026-12-26T13:00:00+00:00`
 
 ## News Categories
 
@@ -27,11 +27,11 @@
 
 ## Headlines
 
+- [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
 - [crypto] AI models built to catch bitcoin criminals look far better on paper than they are (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] At least 14 elderly people killed in retirement home fire in Brazil (BBC News)
 - [crypto] EU’s MiCA crypto register shows cracks 2 years after rollout (Cointelegraph.com News)
 - [macro] Keep the labels and sell it straight away - how to make money from unwanted Christmas presents (BBC News)
-- [macro] Russia resumes strikes across Ukraine after ceasefire ends (BBC News)
 - [macro] Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News)
 - [macro] Al Jazeera network banned from operating in Pakistan (BBC News)
 - [macro] Japan's defence minister admits failures over soldier's death (BBC News)
