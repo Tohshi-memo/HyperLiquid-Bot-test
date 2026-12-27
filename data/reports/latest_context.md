@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T06:37:35.068125+00:00`
+- Generated: `2026-12-27T06:52:32.502436+00:00`
 - Market context score: `68.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T06:30:00+00:00`
+- Day/swing latest: `2026-12-27T06:45:00+00:00`
 
 ## News Categories
 
@@ -26,8 +26,8 @@
 
 ## Headlines
 
-- [macro] People killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Hezbollah's top military commander killed in Israeli air strike (BBC News)
+- [macro] People killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Scores injured as Pro-Netanyahu protesters clash with Israeli police (BBC News)
 - [macro] Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC News)
 - [macro] Watch: Korean food is disappearing across the country - the BBC cooks some to find out why (BBC News)
