@@ -2,7 +2,7 @@
 
 Mechanical scan for conditional relationships. This is not a trading signal; it is a candidate generator for private AI review and out-of-sample strategy work.
 
-- Generated: `2026-12-27T20:07:33.262692+00:00`
+- Generated: `2026-12-27T20:13:42.422019+00:00`
 - Price records: `672`
 - Market context records: `8640`
 - Flow alert records: `8640`
@@ -27,14 +27,14 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 
 - `news_risk_high->unknown_24h` score `866.8628` n `74` status `ready` deltaP `3.8194` edge `72.2131` maxDD `0.0`
 - `market_context_high->unknown_4h` score `122.4386` n `149` status `ready` deltaP `5.3926` edge `10.1762` maxDD `-0.3812`
-- `market_context_high->equity_24h` score `6.8539` n `69` status `ready` deltaP `33.6051` edge `0.5889` maxDD `-17.009`
-- `market_context_high->crypto_alt_24h` score `6.2263` n `69` status `ready` deltaP `24.2754` edge `0.5951` maxDD `-16.0462`
-- `market_context_high->crypto_major_24h` score `4.9073` n `69` status `ready` deltaP `16.9762` edge `0.4553` maxDD `-9.7624`
+- `market_context_high->equity_24h` score `6.8503` n `69` status `ready` deltaP `33.6051` edge `0.5886` maxDD `-17.009`
+- `market_context_high->crypto_alt_24h` score `6.2167` n `69` status `ready` deltaP `24.2754` edge `0.5943` maxDD `-16.0462`
+- `market_context_high->crypto_major_24h` score `4.8977` n `69` status `ready` deltaP `16.9762` edge `0.4545` maxDD `-9.7624`
 - `market_context_high->index_24h` score `3.0327` n `69` status `ready` deltaP `37.2962` edge `0.0446` maxDD `-1.2412`
 - `market_context_high->metal_24h` score `1.6251` n `69` status `ready` deltaP `17.6177` edge `0.112` maxDD `-3.1889`
-- `risk_on_high->metal_1h` score `1.4635` n `32` status `ready` deltaP `18.8623` edge `0.0104` maxDD `-0.1355`
-- `risk_on_and_context->metal_1h` score `1.4635` n `32` status `ready` deltaP `18.8623` edge `0.0104` maxDD `-0.1355`
-- `market_context_high->equity_4h` score `1.4054` n `149` status `ready` deltaP `16.1125` edge `0.118` maxDD `-5.9976`
+- `risk_on_high->metal_1h` score `1.4623` n `32` status `ready` deltaP `18.8623` edge `0.0103` maxDD `-0.1355`
+- `risk_on_and_context->metal_1h` score `1.4623` n `32` status `ready` deltaP `18.8623` edge `0.0103` maxDD `-0.1355`
+- `market_context_high->equity_4h` score `1.4042` n `149` status `ready` deltaP `16.1125` edge `0.1179` maxDD `-5.9976`
 - `news_risk_high->metal_24h` score `1.1133` n `74` status `ready` deltaP `24.2961` edge `-0.0281` maxDD `-0.2877`
 - `news_risk_high->fx_4h` score `0.8756` n `74` status `ready` deltaP `18.9601` edge `0.0045` maxDD `-0.3012`
 - `news_risk_high->metal_4h` score `0.866` n `74` status `ready` deltaP `17.7282` edge `-0.0028` maxDD `-0.4576`
@@ -42,9 +42,9 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 - `news_risk_high->fx_1h` score `0.7359` n `74` status `ready` deltaP `12.7569` edge `0.0021` maxDD `-0.0655`
 - `market_context_high->metal_1h` score `0.6366` n `161` status `ready` deltaP `15.912` edge `0.009` maxDD `-0.9622`
 - `market_context_high->index_4h` score `0.5089` n `149` status `ready` deltaP `11.3807` edge `0.0132` maxDD `-0.7333`
-- `risk_on_high->commodity_1h` score `0.3164` n `32` status `ready` deltaP `7.616` edge `-0.0043` maxDD `-0.275`
-- `risk_on_and_context->commodity_1h` score `0.3164` n `32` status `ready` deltaP `7.616` edge `-0.0043` maxDD `-0.275`
-- `market_context_high->index_1h` score `0.1369` n `161` status `ready` deltaP `12.1341` edge `0.0021` maxDD `-0.7271`
+- `risk_on_high->commodity_1h` score `0.3152` n `32` status `ready` deltaP `7.616` edge `-0.0044` maxDD `-0.275`
+- `risk_on_and_context->commodity_1h` score `0.3152` n `32` status `ready` deltaP `7.616` edge `-0.0044` maxDD `-0.275`
+- `market_context_high->index_1h` score `0.1357` n `161` status `ready` deltaP `12.1341` edge `0.002` maxDD `-0.7271`
 
 ## Guardrails
 
