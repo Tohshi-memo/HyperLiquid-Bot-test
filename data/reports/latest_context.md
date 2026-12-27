@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T15:22:31.013313+00:00`
+- Generated: `2026-12-27T15:37:50.296607+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T15:15:00+00:00`
+- Day/swing latest: `2026-12-27T15:30:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [crypto] The West is building walls. Build your plan B first (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Two women killed by intercepted Houthi missile debris in Riyadh, officials say (BBC News)
 - [crypto] Bitcoin’s government adoption came with a hefty price tag in 2026 (Cointelegraph.com News)
 - [macro] Beirut flights to resume after street protests stopped air travel (BBC News)
-- [macro] Scores injured as pro-Netanyahu protesters clash with Israeli police (BBC News)
