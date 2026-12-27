@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T01:07:30.552855+00:00`
+- Generated: `2026-12-27T01:22:34.061926+00:00`
 - Market context score: `63.58`
 - News risk score: `20.0`
 - Macro risk score: `16.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T01:00:00+00:00`
+- Day/swing latest: `2026-12-27T01:15:00+00:00`
 
 ## News Categories
 
@@ -27,7 +27,7 @@
 
 ## Headlines
 
-- [macro] Scores reported injured as Pro-Netanyahu protesters clash with Israeli police (BBC News)
+- [macro] Scores injured as Pro-Netanyahu protesters clash with Israeli police (BBC News)
 - [macro] Hezbollah's top military commander targeted in air strike, Israel says (BBC News)
 - [macro] Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC News)
 - [macro] Watch: Korean food is disappearing across the country - the BBC cooks some to find out why (BBC News)
