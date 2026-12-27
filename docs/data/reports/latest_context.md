@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T08:42:59.630809+00:00`
+- Generated: `2026-12-27T08:52:33.108417+00:00`
 - Market context score: `68.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `50.0`
-- Articles: `9`
+- Articles: `8`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,11 +18,11 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T08:30:00+00:00`
+- Day/swing latest: `2026-12-27T08:45:00+00:00`
 
 ## News Categories
 
-- macro: articles `9`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `8`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
@@ -34,4 +34,3 @@
 - [macro] Watch: Korean food is disappearing across the country - the BBC cooks some to find out why (BBC News)
 - [macro] Korean food is having a global moment - but is struggling at home (BBC News)
 - [macro] Beirut suspends all flights as protests block roads after Christmas pause (BBC News)
-- [macro] Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC News)
