@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-27T17:40:30.722976+00:00`
+- Generated: `2026-12-27T17:45:33.048814+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `6479988.04`
-- Polymarket volume z-score: `-0.11`
+- Polymarket 24h volume: `6526447.08`
+- Polymarket volume z-score: `-0.07`
 
 ## Top Polymarket Markets
 
-- US strike on Cuba by December 31? | 24h volume: `803855.65934` | liquidity: `205477.018168296`
-- Will the U.S. invade Cuba in 2026? | 24h volume: `534980.15571` | liquidity: `216086.553366682`
-- Will Andrew Yang win the 2028 Democratic presidential nomination? | 24h volume: `447215.891` | liquidity: `1722358.078309`
-- Will Satoshi move any Bitcoin in 2026? | 24h volume: `326407.472705` | liquidity: `149144.911874012`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `263159.394566` | liquidity: `1375300.53359334`
-- Trump out as President before 2027? | 24h volume: `240976.043169` | liquidity: `399084.77137301`
-- Will the Iranian regime fall before 2027? | 24h volume: `228399.04924` | liquidity: `738978.106946004`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `197409.36388` | liquidity: `295563.135403013`
+- US strike on Cuba by December 31? | 24h volume: `804648.988535` | liquidity: `183918.732945863`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `533315.71635` | liquidity: `221338.211161727`
+- Will Andrew Yang win the 2028 Democratic presidential nomination? | 24h volume: `447215.891` | liquidity: `1720109.896309`
+- Will Satoshi move any Bitcoin in 2026? | 24h volume: `326407.472705` | liquidity: `150639.147574012`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `263159.394566` | liquidity: `1345985.38299334`
+- Putin out as President of Russia by December 31, 2026? | 24h volume: `254902.086162` | liquidity: `197470.177693556`
+- Trump out as President before 2027? | 24h volume: `240976.043169` | liquidity: `397988.88297301`
+- Will the Iranian regime fall before 2027? | 24h volume: `228399.04924` | liquidity: `737882.108546004`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
