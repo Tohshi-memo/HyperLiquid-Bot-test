@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T22:07:32.803308+00:00`
+- Generated: `2026-12-27T22:22:39.661931+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `70.0`
-- Articles: `16`
+- Articles: `17`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T22:00:00+00:00`
+- Day/swing latest: `2026-12-27T22:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `11`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `12`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Serbia's student-led movement declares victory in presidential election (BBC News)
 - [crypto] How to talk to journalists: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [crypto] The $10B question: Where is crypto safe after 2026? (Cointelegraph.com News)
 - [macro] Funeral held for Hezbollah commander killed in Israeli strike (BBC News)
 - [macro] 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession (BBC News)
-- [macro] Historic Paris BHV department store closes after 170 years (BBC News)
