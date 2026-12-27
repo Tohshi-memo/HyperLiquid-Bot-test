@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T11:52:46.637241+00:00`
-- Market context score: `68.62`
+- Generated: `2026-12-27T12:07:47.138246+00:00`
+- Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
-- Risk-on score: `50.0`
+- Risk-on score: `70.0`
 - Articles: `6`
 - Polymarket markets: `393`
 
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T11:45:00+00:00`
+- Day/swing latest: `2026-12-27T12:00:00+00:00`
 
 ## News Categories
 
-- macro: articles `6`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `5`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin’s government adoption came with a hefty price tag in 2026 (Cointelegraph.com News)
 - [macro] Beirut flights to resume after street protests stopped air travel (BBC News)
 - [macro] Scores injured as pro-Netanyahu protesters clash with Israeli police (BBC News)
 - [macro] US ambassador says Cuba's regime is 'shaky' as military activity draws attention (BBC News)
 - [macro] Nine people killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Hezbollah's top military commander killed in Israeli air strike (BBC News)
-- [macro] Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC News)
