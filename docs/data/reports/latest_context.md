@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T20:13:42.422019+00:00`
+- Generated: `2026-12-27T20:22:27.253254+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `70.0`
-- Articles: `18`
+- Articles: `19`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T20:00:00+00:00`
+- Day/swing latest: `2026-12-27T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `13`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `14`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Polls close in Serbia's election for new president weeks after Vučić ousted (BBC News)
 - [crypto] How to talk to journalists: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [macro] Astronauts complete six-hour spacewalk to fix faulty pump on ISS (BBC News)
@@ -37,4 +38,3 @@
 - [macro] 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession (BBC News)
 - [macro] Historic Paris BHV department store closes after 170 years (BBC News)
 - [macro] Historic Paris BHV department store closes after 170 years (BBC News)
-- [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
