@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T00:07:30.385939+00:00`
+- Generated: `2026-12-27T00:22:30.188000+00:00`
 - Market context score: `61.8`
 - News risk score: `21.75`
 - Macro risk score: `19.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T00:00:00+00:00`
+- Day/swing latest: `2026-12-27T00:15:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC News)
 - [macro] Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured (BBC News)
 - [macro] Watch: Korean food is disappearing across the country - the BBC cooks some to find out why (BBC News)
 - [macro] Korean food is having a global moment - but is struggling at home (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Watch: Landslide captured on CCTV in Indonesia (BBC News)
 - [macro] Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC (BBC News)
 - [macro] Boxing Day sales footfall down 11% year on year (BBC News)
-- [crypto] US crypto regulation: The year in review and what’s at stake in 2027 (Cointelegraph.com News)
