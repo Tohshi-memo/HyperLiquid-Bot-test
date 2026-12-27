@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T12:52:35.750379+00:00`
+- Generated: `2026-12-27T13:07:35.261315+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `70.0`
 - Articles: `7`
-- Polymarket markets: `393`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -17,8 +17,8 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:206, fx:6, index:27, metal:21, unknown:1391`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `None`
-- Day/swing latest: `None`
+- Day/swing records: `12000`
+- Day/swing latest: `2026-12-27T13:00:00+00:00`
 
 ## News Categories
 
@@ -27,7 +27,7 @@
 
 ## Headlines
 
-- [macro] Hezbollah's top military commander killed in Israeli air strike (BBC News)
+- [macro] Funeral procession taking place for Hezbollah commander killed in Israeli strike (BBC News)
 - [macro] Two women killed by intercepted Houthi missile debris in Riyadh, officials say (BBC News)
 - [crypto] Bitcoin’s government adoption came with a hefty price tag in 2026 (Cointelegraph.com News)
 - [macro] Beirut flights to resume after street protests stopped air travel (BBC News)
