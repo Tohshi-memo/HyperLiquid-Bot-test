@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T18:07:49.569282+00:00`
+- Generated: `2026-12-27T18:22:30.315044+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T18:00:00+00:00`
+- Day/swing latest: `2026-12-27T18:15:00+00:00`
 
 ## News Categories
 
@@ -28,12 +28,12 @@
 
 ## Headlines
 
+- [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
 - [crypto] The $10B question: Where is crypto safe after 2026? (Cointelegraph.com News)
 - [macro] Funeral held for Hezbollah commander killed in Israeli strike (BBC News)
 - [macro] 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession (BBC News)
 - [macro] Historic Paris BHV department store closes after 170 years (BBC News)
 - [macro] Historic Paris BHV department store closes after 170 years (BBC News)
-- [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
 - [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [crypto] The West is building walls. Build your plan B first (Cointelegraph.com News)
