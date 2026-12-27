@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T15:52:30.340737+00:00`
+- Generated: `2026-12-27T16:07:31.743999+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T15:45:00+00:00`
+- Day/swing latest: `2026-12-27T16:00:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
+- [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [crypto] The West is building walls. Build your plan B first (Cointelegraph.com News)
 - [commodity] Iran's nuclear activities are 'stronger than before,' atomic energy chief says (Energy)
