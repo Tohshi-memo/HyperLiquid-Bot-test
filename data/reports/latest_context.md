@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T20:37:29.643346+00:00`
+- Generated: `2026-12-27T20:52:54.896262+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T20:30:00+00:00`
+- Day/swing latest: `2026-12-27T20:45:00+00:00`
 
 ## News Categories
 
@@ -28,7 +28,7 @@
 
 ## Headlines
 
-- [macro] Polls close in Serbia's election for new president weeks after Vučić ousted (BBC News)
+- [macro] Serbia's student-led movement declares victory in presidential election (BBC News)
 - [crypto] How to talk to journalists: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [macro] Astronauts complete six-hour spacewalk to fix faulty pump on ISS (BBC News)
