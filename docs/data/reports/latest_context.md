@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T12:22:34.561458+00:00`
+- Generated: `2026-12-27T12:37:35.079080+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T12:15:00+00:00`
+- Day/swing latest: `2026-12-27T12:30:00+00:00`
 
 ## News Categories
 
@@ -27,10 +27,10 @@
 
 ## Headlines
 
+- [macro] Hezbollah's top military commander killed in Israeli air strike (BBC News)
 - [macro] Two women killed by intercepted Houthi missile debris in Riyadh, officials say (BBC News)
 - [crypto] Bitcoin’s government adoption came with a hefty price tag in 2026 (Cointelegraph.com News)
 - [macro] Beirut flights to resume after street protests stopped air travel (BBC News)
 - [macro] Scores injured as pro-Netanyahu protesters clash with Israeli police (BBC News)
 - [macro] US ambassador says Cuba's regime is 'shaky' as military activity draws attention (BBC News)
 - [macro] Nine people killed in crush at Cameroon stadium before Tiakola concert (BBC News)
-- [macro] Hezbollah's top military commander killed in Israeli air strike (BBC News)
