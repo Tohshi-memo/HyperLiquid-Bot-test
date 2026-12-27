@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T19:22:28.169151+00:00`
+- Generated: `2026-12-27T19:37:34.573243+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `70.0`
-- Articles: `19`
-- Polymarket markets: `391`
+- Articles: `20`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T19:15:00+00:00`
+- Day/swing latest: `2026-12-27T19:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `15`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] How to talk to journalists: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [macro] Astronauts complete six-hour spacewalk to fix faulty pump on ISS (BBC News)
 - [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Historic Paris BHV department store closes after 170 years (BBC News)
 - [macro] Historic Paris BHV department store closes after 170 years (BBC News)
 - [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
-- [crypto] The West is building walls. Build your plan B first (Cointelegraph.com News)
