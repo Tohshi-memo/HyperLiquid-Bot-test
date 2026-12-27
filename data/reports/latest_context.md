@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T04:07:41.214236+00:00`
-- Market context score: `63.27`
-- News risk score: `20.31`
-- Macro risk score: `16.62`
-- Risk-on score: `41.79`
+- Generated: `2026-12-27T04:22:27.813465+00:00`
+- Market context score: `68.62`
+- News risk score: `18.0`
+- Macro risk score: `12.0`
+- Risk-on score: `50.0`
 - Articles: `15`
 - Polymarket markets: `394`
 
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T04:00:00+00:00`
+- Day/swing latest: `2026-12-27T04:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `13`, risk hits `1`, risk headline rate `0.0769`, policy hits `0`
+- macro: articles `13`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] People killed in crush at Cameroon stadium before Tiakola concert (BBC News)
 - [macro] Scores injured as Pro-Netanyahu protesters clash with Israeli police (BBC News)
 - [macro] Hezbollah's top military commander targeted in air strike, Israel says (BBC News)
 - [macro] Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC News)
 - [macro] Watch: Landslide captured on CCTV in Indonesia (BBC News)
 - [macro] Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC (BBC News)
-- [macro] Boxing Day sales footfall down 11% year on year (BBC News)
