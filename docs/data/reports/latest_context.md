@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T05:07:34.277330+00:00`
+- Generated: `2026-12-27T05:22:34.610090+00:00`
 - Market context score: `68.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `50.0`
-- Articles: `14`
+- Articles: `13`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T05:00:00+00:00`
+- Day/swing latest: `2026-12-27T05:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `12`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `11`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
 - [macro] People killed in crush at Cameroon stadium before Tiakola concert (BBC News)
+- [macro] Hezbollah's top military commander killed in Israeli air strike (BBC News)
 - [macro] Scores injured as Pro-Netanyahu protesters clash with Israeli police (BBC News)
-- [macro] Hezbollah's top military commander targeted in air strike, Israel says (BBC News)
 - [macro] Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes (BBC News)
 - [macro] Watch: Korean food is disappearing across the country - the BBC cooks some to find out why (BBC News)
 - [macro] Korean food is having a global moment - but is struggling at home (BBC News)
