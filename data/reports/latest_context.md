@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-27T21:07:32.852329+00:00`
+- Generated: `2026-12-27T21:22:30.594001+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `70.0`
-- Articles: `18`
-- Polymarket markets: `392`
+- Articles: `16`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-27T21:00:00+00:00`
+- Day/swing latest: `2026-12-27T21:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `4`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `13`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `11`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
