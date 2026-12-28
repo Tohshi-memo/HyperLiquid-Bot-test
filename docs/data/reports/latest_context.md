@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T03:52:32.881358+00:00`
-- Market context score: `60.97`
-- News risk score: `31.01`
+- Generated: `2026-12-28T04:07:49.594639+00:00`
+- Market context score: `62.5`
+- News risk score: `28.76`
 - Macro risk score: `15.53`
-- Risk-on score: `45.32`
-- Articles: `21`
+- Risk-on score: `46.82`
+- Articles: `22`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T03:45:00+00:00`
+- Day/swing latest: `2026-12-28T04:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `0`
 - macro: articles `17`, risk hits `1`, risk headline rate `0.0588`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin slips under $48,500 as Trump clears way for China chip curbs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest (Cointelegraph.com News)
 - [macro] Organisers detained after 21 die at Tiakola concert crush in Cameroon (BBC News)
 - [macro] You don't need a receipt - your rights to return Christmas presents (BBC News)
-- [macro] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles (BBC News)
