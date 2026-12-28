@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T06:52:31.323903+00:00`
-- Market context score: `60.07`
-- News risk score: `31.39`
-- Macro risk score: `16.29`
-- Risk-on score: `43.93`
-- Articles: `22`
+- Generated: `2026-12-28T07:07:29.199506+00:00`
+- Market context score: `59.9`
+- News risk score: `31.56`
+- Macro risk score: `16.62`
+- Risk-on score: `43.82`
+- Articles: `21`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,20 +18,20 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T06:45:00+00:00`
+- Day/swing latest: `2026-12-28T07:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `14`, risk hits `1`, risk headline rate `0.0714`, policy hits `0`
+- macro: articles `13`, risk hits `1`, risk headline rate `0.0769`, policy hits `0`
 
 ## Headlines
 
+- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
+- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] It's almost 2027, and XRP bulls still haven't solved the 2017 problem (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin mining difficulty heads for its first annual decline since its 2009 launch (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
-- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [crypto] No ‘Merry Christmas’ for crypto as holiday hacks hit record high (Cointelegraph.com News)
 - [crypto] Bitcoin slips under $48,500 as Trump clears way for China chip curbs (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
