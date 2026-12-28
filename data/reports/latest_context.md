@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T16:22:32.525883+00:00`
+- Generated: `2026-12-28T16:37:30.965346+00:00`
 - Market context score: `51.83`
 - News risk score: `34.2`
 - Macro risk score: `29.23`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T16:15:00+00:00`
+- Day/swing latest: `2026-12-28T16:30:00+00:00`
 
 ## News Categories
 
@@ -27,8 +27,8 @@
 
 ## Headlines
 
-- [macro] Cuban drone pictures shared by US 'underwhelming' - analyst (BBC News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
+- [macro] Cuban drone pictures shared by US 'underwhelming' - analyst (BBC News)
 - [macro] Why has the US launched an attack on Cuba? (BBC News)
 - [crypto] Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (Cointelegraph.com News)
 - [crypto] Vietnam grants first crypto exchange license to SCEX (Cointelegraph.com News)
