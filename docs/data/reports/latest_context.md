@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T21:07:39.077974+00:00`
-- Market context score: `45.18`
-- News risk score: `38.94`
-- Macro risk score: `36.58`
-- Risk-on score: `24.88`
-- Articles: `24`
+- Generated: `2026-12-28T21:22:27.277318+00:00`
+- Market context score: `45.55`
+- News risk score: `38.39`
+- Macro risk score: `36.5`
+- Risk-on score: `25.21`
+- Articles: `25`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -17,16 +17,17 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:206, fx:6, index:27, metal:21, unknown:1398`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T21:00:00+00:00`
+- Day/swing records: `None`
+- Day/swing latest: `None`
 
 ## News Categories
 
-- crypto: articles `16`, risk hits `3`, risk headline rate `0.1875`, policy hits `2`
+- crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `2`
 - macro: articles `8`, risk hits `3`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitget Wallet denies breach after discovery of fake AI agent tools (Cointelegraph.com News)
 - [crypto] Aave approves up to $63M to settle Kelp exploit debt on Ethereum (Cointelegraph.com News)
 - [crypto] Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Cuban drone pictures shared by US 'underwhelming' - analyst (BBC News)
 - [macro] Why has the US launched an attack on Cuba? (BBC News)
 - [crypto] Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (Cointelegraph.com News)
-- [crypto] Vietnam grants first crypto exchange license to SCEX (Cointelegraph.com News)
