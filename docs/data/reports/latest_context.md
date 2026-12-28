@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T10:37:33.891585+00:00`
-- Market context score: `60.8`
-- News risk score: `30.38`
-- Macro risk score: `16.0`
-- Risk-on score: `44.6`
+- Generated: `2026-12-28T10:52:30.812587+00:00`
+- Market context score: `59.88`
+- News risk score: `29.79`
+- Macro risk score: `16.29`
+- Risk-on score: `42.14`
 - Articles: `28`
 - Polymarket markets: `394`
 
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T10:30:00+00:00`
+- Day/swing latest: `2026-12-28T10:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
-- macro: articles `15`, risk hits `1`, risk headline rate `0.0667`, policy hits `0`
+- crypto: articles `14`, risk hits `3`, risk headline rate `0.2143`, policy hits `0`
+- macro: articles `14`, risk hits `1`, risk headline rate `0.0714`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] Lido moves $400 million in ether after contractor breach cuts staking returns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (Cointelegraph.com News)
@@ -35,5 +36,4 @@
 - [macro] 'I'm not a size 10!' - Your rights to return Christmas presents (BBC News)
 - [crypto] Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] China warns of crypto mining malware targeting AI developers (Cointelegraph.com News)
-- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
