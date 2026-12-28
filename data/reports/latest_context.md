@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T03:22:28.845178+00:00`
-- Market context score: `56.51`
-- News risk score: `34.88`
+- Generated: `2026-12-28T03:37:41.756310+00:00`
+- Market context score: `60.86`
+- News risk score: `31.12`
 - Macro risk score: `15.75`
-- Risk-on score: `38.75`
-- Articles: `19`
+- Risk-on score: `45.25`
+- Articles: `20`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T03:15:00+00:00`
+- Day/swing latest: `2026-12-28T03:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `3`, risk hits `1`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - macro: articles `16`, risk hits `1`, risk headline rate `0.0625`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin slips to $48.5K as Christmas rally loses steam again (Cointelegraph.com News)
 - [macro] Serbia's student-led movement declares victory in presidential election (BBC News)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
@@ -35,5 +36,4 @@
 - [macro] Organisers detained after 21 die at Tiakola concert crush in Cameroon (BBC News)
 - [macro] You don't need a receipt - your rights to return Christmas presents (BBC News)
 - [macro] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles (BBC News)
-- [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
