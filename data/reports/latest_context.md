@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T19:37:38.656408+00:00`
-- Market context score: `50.73`
-- News risk score: `33.2`
-- Macro risk score: `30.96`
-- Risk-on score: `30.25`
-- Articles: `26`
+- Generated: `2026-12-28T19:52:42.764981+00:00`
+- Market context score: `50.6`
+- News risk score: `33.41`
+- Macro risk score: `31.85`
+- Risk-on score: `30.47`
+- Articles: `27`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T19:30:00+00:00`
+- Day/swing latest: `2026-12-28T19:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `16`, risk hits `2`, risk headline rate `0.125`, policy hits `1`
+- crypto: articles `17`, risk hits `2`, risk headline rate `0.1176`, policy hits `2`
 - macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Ethereum L2 HPP to shut down mainnet, migrate to Base (Cointelegraph.com News)
 - [crypto] Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (Cointelegraph.com News)
 - [crypto] Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Vietnam grants first crypto exchange license to SCEX (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] South Korea plans quantum-risk checks for crypto listings in H2 2027 (Cointelegraph.com News)
-- [crypto] eCash warns Cashtab breach may have exposed users’ seed phrases (Cointelegraph.com News)
