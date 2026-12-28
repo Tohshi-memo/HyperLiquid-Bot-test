@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T00:37:28.329104+00:00`
+- Generated: `2026-12-28T00:52:32.715367+00:00`
 - Market context score: `77.62`
 - News risk score: `18.0`
 - Macro risk score: `12.0`
 - Risk-on score: `70.0`
-- Articles: `15`
+- Articles: `16`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T00:30:00+00:00`
+- Day/swing latest: `2026-12-28T00:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- macro: articles `11`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- macro: articles `12`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] You don't need a receipt - your rights to return Christmas presents (BBC News)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
 - [macro] More than 20 killed in crush at Cameroon stadium before Tiakola concert (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Astronauts complete six-hour spacewalk to fix faulty pump on ISS (BBC News)
 - [crypto] The $10B question: Where is crypto safe after 2026? (Cointelegraph.com News)
 - [macro] Funeral held for Hezbollah commander killed in Israeli strike (BBC News)
-- [macro] 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession (BBC News)
