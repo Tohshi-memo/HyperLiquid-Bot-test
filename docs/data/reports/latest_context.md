@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T12:07:34.273864+00:00`
-- Market context score: `57.56`
-- News risk score: `30.23`
-- Macro risk score: `20.57`
-- Risk-on score: `38.99`
-- Articles: `31`
+- Generated: `2026-12-28T12:22:30.535837+00:00`
+- Market context score: `57.85`
+- News risk score: `29.94`
+- Macro risk score: `20.0`
+- Risk-on score: `39.18`
+- Articles: `32`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T12:00:00+00:00`
+- Day/swing latest: `2026-12-28T12:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `0`
-- macro: articles `14`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `15`, risk hits `2`, risk headline rate `0.1333`, policy hits `0`
 
 ## Headlines
 
+- [macro] 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions (BBC News)
 - [crypto] Can crypto self-custody survive the next decade? (Cointelegraph.com News)
 - [crypto] UK clarifies when 0.5% transfer tax applies to tokenized funds (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Lido moves $400 million in ether after contractor breach cuts staking returns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (Cointelegraph.com News)
 - [macro] Frank Gardner: Cuba strike 'hasn't come out of nowhere' (BBC News)
-- [macro] 'I'm not a size 10!' - Your rights to return Christmas presents (BBC News)
