@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T05:52:34.220527+00:00`
+- Generated: `2026-12-28T06:07:35.588419+00:00`
 - Market context score: `59.9`
 - News risk score: `31.56`
 - Macro risk score: `16.62`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T05:45:00+00:00`
+- Day/swing latest: `2026-12-28T06:00:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] It's almost 2027, and XRP bulls still haven't solved the 2017 problem (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin mining difficulty heads for its first annual decline since its 2009 launch (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
@@ -36,4 +37,3 @@
 - [macro] From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 (Economy)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
-- [crypto] Bitcoin slips to $48.5K as Christmas rally loses steam again (Cointelegraph.com News)
