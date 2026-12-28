@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T13:22:35.378137+00:00`
+- Generated: `2026-12-28T13:37:40.265176+00:00`
 - Market context score: `55.56`
 - News risk score: `31.76`
 - Macro risk score: `20.57`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T13:15:00+00:00`
+- Day/swing latest: `2026-12-28T13:30:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] South Korea plans quantum-risk checks for crypto listings in H2 2027 (Cointelegraph.com News)
 - [crypto] eCash warns Cashtab breach may have exposed users’ seed phrases (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [crypto] Nomura agrees to sell crypto subsidiary Laser Digital to Marex (Cointelegraph.com News)
 - [macro] Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh (BBC News)
 - [crypto] Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (Cointelegraph.com News)
-- [crypto] Lido moves $400 million in ether after contractor breach cuts staking returns (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
