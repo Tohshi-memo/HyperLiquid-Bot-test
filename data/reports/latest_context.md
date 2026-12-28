@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T01:37:27.461742+00:00`
-- Market context score: `66.27`
-- News risk score: `20.31`
-- Macro risk score: `16.62`
-- Risk-on score: `48.46`
+- Generated: `2026-12-28T01:52:28.728721+00:00`
+- Market context score: `58.42`
+- News risk score: `31.75`
+- Macro risk score: `17.0`
+- Risk-on score: `40.83`
 - Articles: `16`
 - Polymarket markets: `392`
 
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T01:30:00+00:00`
+- Day/swing latest: `2026-12-28T01:45:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `3`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- crypto: articles `4`, risk hits `1`, risk headline rate `0.25`, policy hits `0`
 - macro: articles `12`, risk hits `1`, risk headline rate `0.0833`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest (Cointelegraph.com News)
 - [macro] Japan’s megabanks are betting billions on India’s credit boom (Economy)
 - [macro] You don't need a receipt - your rights to return Christmas presents (BBC News)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
@@ -37,4 +37,3 @@
 - [crypto] How to talk to journalists: State of Crypto (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services (BBC News)
 - [macro] Astronauts complete six-hour spacewalk to fix faulty pump on ISS (BBC News)
-- [crypto] The $10B question: Where is crypto safe after 2026? (Cointelegraph.com News)
