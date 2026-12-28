@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-28T15:40:30.465478+00:00`
+- Generated: `2026-12-28T15:45:35.398887+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `13858357.83`
-- Polymarket volume z-score: `4.18`
+- Polymarket 24h volume: `13925012.06`
+- Polymarket volume z-score: `4.2`
 
 ## Top Polymarket Markets
 
-- Will the U.S. invade Cuba in 2026? | 24h volume: `2037508.130478` | liquidity: `219975.108658387`
-- Will Karim Bouamrane win the 2027 French presidential election? | 24h volume: `1391400.23` | liquidity: `116872.35601`
-- Israel military action against Lebanon on December 29? | 24h volume: `692615.243767` | liquidity: `2281.807`
-- Cuban regime falls by December 31, 2026? | 24h volume: `601366.51872` | liquidity: `229030.915707437`
-- Will 10 Fed rate cuts happen in 2026? | 24h volume: `442370.953` | liquidity: `86355.306367`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `409861.537661` | liquidity: `667699.071305092`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `390283.159668` | liquidity: `677023.69566631`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `389481.22448` | liquidity: `865158.99205741`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `2043348.945951` | liquidity: `237893.8789164`
+- Will Karim Bouamrane win the 2027 French presidential election? | 24h volume: `1391400.23` | liquidity: `116837.78658`
+- Israel military action against Lebanon on December 29? | 24h volume: `692722.463767` | liquidity: `1936.6491`
+- Cuban regime falls by December 31, 2026? | 24h volume: `614833.552232` | liquidity: `217144.673816598`
+- Will 10 Fed rate cuts happen in 2026? | 24h volume: `442370.953` | liquidity: `86116.635797`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `437501.437661` | liquidity: `666755.040055092`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `395995.975124` | liquidity: `638709.97460513`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `391317.24807` | liquidity: `893439.34948061`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
