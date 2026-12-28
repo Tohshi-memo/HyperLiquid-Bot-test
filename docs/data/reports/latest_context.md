@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T03:07:53.273416+00:00`
+- Generated: `2026-12-28T03:22:28.845178+00:00`
 - Market context score: `56.51`
 - News risk score: `34.88`
 - Macro risk score: `15.75`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T03:00:00+00:00`
+- Day/swing latest: `2026-12-28T03:15:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [macro] Serbia's student-led movement declares victory in presidential election (BBC News)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
 - [macro] Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC News)
 - [macro] Japan’s megabanks are betting billions on India’s credit boom (Economy)
@@ -36,4 +37,3 @@
 - [macro] Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles (BBC News)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
 - [macro] Trump says he will not sign bill that puts tight limits on AI chip exports (BBC News)
-- [macro] Record Himalayan snow and rain raises threat of avalanches and landslides (BBC News)
