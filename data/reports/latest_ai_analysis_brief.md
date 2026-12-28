@@ -2,7 +2,7 @@
 
 Read this file before loading the full dataset to save AI tokens/quota.
 
-- Updated: `2026-12-28T06:07:35.588419+00:00`
+- Updated: `2026-12-28T06:22:33.198304+00:00`
 - Records: `12000`
 - Symbols: `BTC, ETH, HYPE, SOL`
 - Intervals: `15m, 1h, 4h`
@@ -16,17 +16,17 @@ Read this file before loading the full dataset to save AI tokens/quota.
 
 ## Latest Prices
 
-- BTC: `48441.5`
-- ETH: `1558.05`
-- HYPE: `68.3645`
-- SOL: `59.1575`
+- BTC: `48412.5`
+- ETH: `1555.95`
+- HYPE: `68.219`
+- SOL: `59.1305`
 
 ## Horizon Stats
 
-- 1h: count `47952`, avg `-0.0098`, long win `49.5`, short win `50.21`
-- 4h: count `47872`, avg `-0.0404`, long win `49.23`, short win `50.6`
-- 24h: count `47432`, avg `-0.2177`, long win `47.14`, short win `52.82`
-- 72h: count `46676`, avg `-0.7331`, long win `42.35`, short win `57.61`
+- 1h: count `47952`, avg `-0.0098`, long win `49.49`, short win `50.21`
+- 4h: count `47872`, avg `-0.0405`, long win `49.23`, short win `50.61`
+- 24h: count `47432`, avg `-0.2179`, long win `47.13`, short win `52.83`
+- 72h: count `46676`, avg `-0.7337`, long win `42.34`, short win `57.62`
 
 ## Reading Order
 
