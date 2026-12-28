@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T16:37:30.965346+00:00`
-- Market context score: `51.83`
-- News risk score: `34.2`
+- Generated: `2026-12-28T16:52:50.773269+00:00`
+- Market context score: `52.03`
+- News risk score: `31.7`
 - Macro risk score: `29.23`
-- Risk-on score: `32.88`
+- Risk-on score: `31.21`
 - Articles: `29`
 - Polymarket markets: `394`
 
@@ -17,16 +17,17 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:206, fx:6, index:27, metal:21, unknown:1398`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T16:30:00+00:00`
+- Day/swing records: `None`
+- Day/swing latest: `None`
 
 ## News Categories
 
-- crypto: articles `18`, risk hits `3`, risk headline rate `0.1667`, policy hits `1`
+- crypto: articles `18`, risk hits `2`, risk headline rate `0.1111`, policy hits `1`
 - macro: articles `11`, risk hits `3`, risk headline rate `0.2727`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [macro] Cuban drone pictures shared by US 'underwhelming' - analyst (BBC News)
 - [macro] Why has the US launched an attack on Cuba? (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] South Korea plans quantum-risk checks for crypto listings in H2 2027 (Cointelegraph.com News)
 - [crypto] eCash warns Cashtab breach may have exposed users’ seed phrases (Cointelegraph.com News)
 - [macro] 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions (BBC News)
-- [crypto] Can crypto self-custody survive the next decade? (Cointelegraph.com News)
