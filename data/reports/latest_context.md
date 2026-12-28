@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T13:52:31.808122+00:00`
-- Market context score: `56.42`
-- News risk score: `29.39`
-- Macro risk score: `20.57`
-- Risk-on score: `35.74`
-- Articles: `33`
+- Generated: `2026-12-28T14:07:36.032788+00:00`
+- Market context score: `59.63`
+- News risk score: `27.41`
+- Macro risk score: `16.62`
+- Risk-on score: `39.72`
+- Articles: `32`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,18 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T13:45:00+00:00`
+- Day/swing latest: `2026-12-28T14:00:00+00:00`
 
 ## News Categories
 
 - crypto: articles `19`, risk hits `3`, risk headline rate `0.1579`, policy hits `0`
-- macro: articles `14`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `13`, risk hits `1`, risk headline rate `0.0769`, policy hits `0`
 
 ## Headlines
 
+- [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] Vietnam grants first crypto exchange license to SCEX (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] South Korea plans quantum-risk checks for crypto listings in H2 2027 (Cointelegraph.com News)
 - [crypto] eCash warns Cashtab breach may have exposed users’ seed phrases (Cointelegraph.com News)
 - [macro] 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions (BBC News)
