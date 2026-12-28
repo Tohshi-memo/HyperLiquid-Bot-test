@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-28T11:52:29.964620+00:00`
-- Market context score: `56.84`
-- News risk score: `31.29`
+- Generated: `2026-12-28T12:07:34.273864+00:00`
+- Market context score: `57.56`
+- News risk score: `30.23`
 - Macro risk score: `20.57`
-- Risk-on score: `38.29`
-- Articles: `29`
+- Risk-on score: `38.99`
+- Articles: `31`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-28T11:45:00+00:00`
+- Day/swing latest: `2026-12-28T12:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `15`, risk hits `3`, risk headline rate `0.2`, policy hits `0`
+- crypto: articles `17`, risk hits `3`, risk headline rate `0.1765`, policy hits `0`
 - macro: articles `14`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Can crypto self-custody survive the next decade? (Cointelegraph.com News)
+- [crypto] UK clarifies when 0.5% transfer tax applies to tokenized funds (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] Nomura agrees to sell crypto subsidiary Laser Digital to Marex (Cointelegraph.com News)
 - [macro] Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh (BBC News)
@@ -35,5 +37,3 @@
 - [crypto] GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (Cointelegraph.com News)
 - [macro] Frank Gardner: Cuba strike 'hasn't come out of nowhere' (BBC News)
 - [macro] 'I'm not a size 10!' - Your rights to return Christmas presents (BBC News)
-- [macro] 'I'm not a size 10!' - Your rights to return Christmas presents (BBC News)
-- [crypto] Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
