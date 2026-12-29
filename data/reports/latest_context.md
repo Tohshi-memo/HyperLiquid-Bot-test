@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T17:37:35.195974+00:00`
-- Market context score: `59.44`
-- News risk score: `30.01`
-- Macro risk score: `18.96`
-- Risk-on score: `42.38`
-- Articles: `26`
+- Generated: `2026-12-29T17:52:32.311142+00:00`
+- Market context score: `58.28`
+- News risk score: `31.85`
+- Macro risk score: `18.35`
+- Risk-on score: `41.12`
+- Articles: `28`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T17:30:00+00:00`
+- Day/swing latest: `2026-12-29T17:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `4`, risk headline rate `0.1875`, policy hits `1`
-- macro: articles `9`, risk hits `2`, risk headline rate `0.1111`, policy hits `0`
+- crypto: articles `17`, risk hits `5`, risk headline rate `0.2353`, policy hits `1`
+- macro: articles `10`, risk hits `2`, risk headline rate `0.1`, policy hits `0`
 
 ## Headlines
 
+- [macro] Hawaii volcano breaks record with 59th eruption since 2024 (BBC News)
+- [crypto] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack (Cointelegraph.com News)
 - [macro] Three dead after storms in US northeast as West Coast braces for more severe weather (BBC News)
 - [crypto] Bitcoin faces $45K downside risk as US Treasury yields climb (Cointelegraph.com News)
 - [macro] Finland's president tells BBC how Putin apologised for downed Russian missile (BBC News)
@@ -36,5 +38,3 @@
 - [macro] How the rivalry between the US and Cuba began (BBC News)
 - [crypto] Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO (Cointelegraph.com News)
 - [macro] One dead and five injured after California Sikh temple shooting (BBC News)
-- [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
-- [crypto] Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (Cointelegraph.com News)
