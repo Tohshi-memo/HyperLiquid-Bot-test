@@ -2,14 +2,14 @@
 
 Mechanical scan for conditional relationships. This is not a trading signal; it is a candidate generator for private AI review and out-of-sample strategy work.
 
-- Generated: `2026-12-29T22:22:35.722621+00:00`
+- Generated: `2026-12-29T22:29:33.030113+00:00`
 - Price records: `672`
 - Market context records: `8640`
 - Flow alert records: `8640`
 - Minimum samples: `30`
 - Pattern count: `120`
 
-- Symbol pattern count: `12940`
+- Symbol pattern count: `12876`
 
 ## Conditions
 
@@ -29,13 +29,13 @@ Mechanical scan for conditional relationships. This is not a trading signal; it 
 - `market_context_high->unknown_24h` score `332.3169` n `227` status `ready` deltaP `0.8666` edge `27.6873` maxDD `0.0`
 - `risk_on_high->unknown_24h` score `293.7309` n `58` status `ready` deltaP `0.8666` edge `24.4718` maxDD `0.0`
 - `risk_on_and_context->unknown_24h` score `293.7309` n `58` status `ready` deltaP `0.8666` edge `24.4718` maxDD `0.0`
-- `market_context_high->unknown_4h` score `100.568` n `252` status `ready` deltaP `3.99` edge `8.363` maxDD `-0.3812`
-- `risk_on_high->unknown_4h` score `96.3692` n `58` status `ready` deltaP `7.1646` edge `7.983` maxDD `0.0`
-- `risk_on_and_context->unknown_4h` score `96.3692` n `58` status `ready` deltaP `7.1646` edge `7.983` maxDD `0.0`
-- `news_risk_high->unknown_1h` score `19.5163` n `74` status `ready` deltaP `-7.1006` edge `1.7013` maxDD `-1.2083`
+- `market_context_high->unknown_4h` score `100.5692` n `252` status `ready` deltaP `3.99` edge `8.3631` maxDD `-0.3812`
+- `risk_on_high->unknown_4h` score `96.368` n `58` status `ready` deltaP `7.1646` edge `7.9829` maxDD `0.0`
+- `risk_on_and_context->unknown_4h` score `96.368` n `58` status `ready` deltaP `7.1646` edge `7.9829` maxDD `0.0`
+- `news_risk_high->unknown_1h` score `19.5175` n `74` status `ready` deltaP `-7.1006` edge `1.7014` maxDD `-1.2083`
 - `risk_on_high->fx_24h` score `3.251` n `58` status `ready` deltaP `35.5913` edge `0.0548` maxDD `-0.3591`
 - `risk_on_and_context->fx_24h` score `3.251` n `58` status `ready` deltaP `35.5913` edge `0.0548` maxDD `-0.3591`
-- `news_risk_high->commodity_24h` score `1.7016` n `74` status `ready` deltaP `25.1159` edge `0.279` maxDD `-3.596`
+- `news_risk_high->commodity_24h` score `1.7008` n `74` status `ready` deltaP `25.1159` edge `0.2789` maxDD `-3.596`
 - `news_risk_high->fx_4h` score `0.9838` n `74` status `ready` deltaP `20.0272` edge `0.0064` maxDD `-0.3012`
 - `news_risk_high->metal_4h` score `0.8924` n `74` status `ready` deltaP `16.8136` edge `0.0055` maxDD `-0.4576`
 - `news_risk_high->fx_1h` score `0.7407` n `74` status `ready` deltaP `12.7569` edge `0.0025` maxDD `-0.0655`

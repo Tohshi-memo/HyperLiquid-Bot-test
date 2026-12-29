@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T22:22:35.722621+00:00`
+- Generated: `2026-12-29T22:29:33.030113+00:00`
 - Market context score: `48.62`
 - News risk score: `40.21`
 - Macro risk score: `24.64`
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% (Cointelegraph.com News)
 - [crypto] Polygon’s $1T stablecoin year follows shift toward payments (Cointelegraph.com News)
 - [macro] Four dead after storms in US northeast as West Coast braces for more severe weather (BBC News)
@@ -38,4 +39,3 @@
 - [macro] US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting (BBC News)
 - [crypto] Ethereum to pause attester slashing amid AI security concerns (Cointelegraph.com News)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
-- [crypto] Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
