@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T10:52:33.336251+00:00`
-- Market context score: `46.01`
-- News risk score: `39.67`
-- Macro risk score: `34.78`
-- Risk-on score: `26.67`
-- Articles: `18`
+- Generated: `2026-12-29T11:07:43.709237+00:00`
+- Market context score: `48.86`
+- News risk score: `37.68`
+- Macro risk score: `34.5`
+- Risk-on score: `31.21`
+- Articles: `20`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T10:45:00+00:00`
+- Day/swing latest: `2026-12-29T11:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `2`
+- crypto: articles `11`, risk hits `3`, risk headline rate `0.1818`, policy hits `2`
 - macro: articles `8`, risk hits `5`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6% (Cointelegraph.com News)
+- [crypto] Crypto’s biggest market winners and losers of 2026 (Cointelegraph.com News)
 - [crypto] Putin signs law requiring crypto exchanges to withhold investor taxes (Cointelegraph.com News)
 - [crypto] Lido plans January governance vote for post-quantum staking transition (Cointelegraph.com News)
 - [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] U.S. 10-year yield could log its first year-end above 5% since 2001 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
-- [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
-- [crypto] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
