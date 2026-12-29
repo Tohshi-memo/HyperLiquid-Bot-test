@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T14:22:35.815950+00:00`
-- Market context score: `58.08`
-- News risk score: `31.38`
-- Macro risk score: `21.66`
-- Risk-on score: `41.52`
-- Articles: `23`
+- Generated: `2026-12-29T14:37:42.949711+00:00`
+- Market context score: `58.64`
+- News risk score: `30.81`
+- Macro risk score: `20.54`
+- Risk-on score: `41.88`
+- Articles: `24`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T14:15:00+00:00`
+- Day/swing latest: `2026-12-29T14:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `16`, risk hits `4`, risk headline rate `0.1875`, policy hits `1`
-- macro: articles `6`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
+- macro: articles `7`, risk hits `2`, risk headline rate `0.1429`, policy hits `0`
 
 ## Headlines
 
+- [macro] One dead and five injured after California Sikh temple shooting (BBC News)
 - [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
 - [crypto] Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] South Korea’s FTC backs plan to let crypto exchanges hire market makers (Cointelegraph.com News)
 - [crypto] Kazakhstan adds mined Bitcoin to crypto reserve, minister says (Cointelegraph.com News)
 - [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
-- [macro] Pope welcomes Chow Chow puppy Max to Vatican (BBC News)
