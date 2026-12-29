@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T10:37:33.905467+00:00`
-- Market context score: `45.1`
-- News risk score: `41.01`
-- Macro risk score: `34.94`
-- Risk-on score: `25.83`
-- Articles: `17`
+- Generated: `2026-12-29T10:52:33.336251+00:00`
+- Market context score: `46.01`
+- News risk score: `39.67`
+- Macro risk score: `34.78`
+- Risk-on score: `26.67`
+- Articles: `18`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T10:30:00+00:00`
+- Day/swing latest: `2026-12-29T10:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `2`
+- crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `2`
 - macro: articles `8`, risk hits `5`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Putin signs law requiring crypto exchanges to withhold investor taxes (Cointelegraph.com News)
 - [crypto] Lido plans January governance vote for post-quantum staking transition (Cointelegraph.com News)
 - [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
 - [crypto] Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
 - [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
 - [crypto] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Coinbase hacker began prepping 19 months before attack: BitOK (Cointelegraph.com News)
