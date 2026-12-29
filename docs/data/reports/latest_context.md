@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T04:07:28.025966+00:00`
-- Market context score: `39.96`
-- News risk score: `41.98`
-- Macro risk score: `36.55`
-- Risk-on score: `15.83`
-- Articles: `11`
+- Generated: `2026-12-29T04:22:32.462544+00:00`
+- Market context score: `42.66`
+- News risk score: `39.25`
+- Macro risk score: `31.17`
+- Risk-on score: `17.5`
+- Articles: `12`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T04:00:00+00:00`
+- Day/swing latest: `2026-12-29T04:15:00+00:00`
 
 ## News Categories
 
+- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `2`
 - macro: articles `3`, risk hits `2`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] Aave proposal seeks to accelerate $477M leveraged ETH unwind (Cointelegraph.com News)
 - [macro] How Canada is turning its cultural hits into a soft power play (BBC News)
@@ -36,4 +38,3 @@
 - [crypto] Aave approves up to $63M to settle Kelp exploit debt on Ethereum (Cointelegraph.com News)
 - [crypto] Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Ethereum L2 HPP to shut down mainnet, migrate to Base (Cointelegraph.com News)
-- [crypto] Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (Cointelegraph.com News)
