@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T16:52:29.854086+00:00`
+- Generated: `2026-12-29T17:07:49.336885+00:00`
 - Market context score: `59.79`
 - News risk score: `29.5`
 - Macro risk score: `18.93`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T16:45:00+00:00`
+- Day/swing latest: `2026-12-29T17:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Bitcoin faces $45K downside risk as US Treasury yields climb (Cointelegraph.com News)
 - [macro] Finland's president tells BBC how Putin apologised for downed Russian missile (BBC News)
 - [macro] Discount retailer Poundstretcher on brink of administration (BBC News)
 - [crypto] Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
 - [crypto] Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (Cointelegraph.com News)
 - [macro] US strike on Havana in maps and images (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
