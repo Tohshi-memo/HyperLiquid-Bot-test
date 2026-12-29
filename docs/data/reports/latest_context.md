@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T14:52:35.147406+00:00`
-- Market context score: `58.08`
-- News risk score: `31.38`
-- Macro risk score: `21.66`
-- Risk-on score: `41.52`
-- Articles: `23`
+- Generated: `2026-12-29T15:07:43.234175+00:00`
+- Market context score: `58.43`
+- News risk score: `30.85`
+- Macro risk score: `21.61`
+- Risk-on score: `41.85`
+- Articles: `24`
 - Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T14:45:00+00:00`
+- Day/swing latest: `2026-12-29T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `16`, risk hits `4`, risk headline rate `0.1875`, policy hits `1`
+- crypto: articles `17`, risk hits `4`, risk headline rate `0.1765`, policy hits `1`
 - macro: articles `6`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO (Cointelegraph.com News)
 - [macro] One dead and five injured after California Sikh temple shooting (BBC News)
 - [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
 - [crypto] Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Kazakhstan starts adding locally mined bitcoin to state crypto reserve (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] South Korea’s FTC backs plan to let crypto exchanges hire market makers (Cointelegraph.com News)
 - [crypto] Kazakhstan adds mined Bitcoin to crypto reserve, minister says (Cointelegraph.com News)
-- [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
