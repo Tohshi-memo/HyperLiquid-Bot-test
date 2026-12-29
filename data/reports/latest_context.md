@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T04:37:28.854930+00:00`
+- Generated: `2026-12-29T04:52:30.793304+00:00`
 - Market context score: `42.66`
 - News risk score: `39.25`
 - Macro risk score: `31.17`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T04:30:00+00:00`
+- Day/swing latest: `2026-12-29T04:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [crypto] Bitcoin's quantum upgrade needs wallet rules, and now it has a draft (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] Aave proposal seeks to accelerate $477M leveraged ETH unwind (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Bitget Wallet denies breach after discovery of fake AI agent tools (Cointelegraph.com News)
 - [crypto] Aave approves up to $63M to settle Kelp exploit debt on Ethereum (Cointelegraph.com News)
 - [crypto] Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Ethereum L2 HPP to shut down mainnet, migrate to Base (Cointelegraph.com News)
