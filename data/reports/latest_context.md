@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T00:22:37.147759+00:00`
-- Market context score: `37.41`
-- News risk score: `47.0`
-- Macro risk score: `51.33`
-- Risk-on score: `20.0`
-- Articles: `15`
+- Generated: `2026-12-29T00:37:30.716223+00:00`
+- Market context score: `37.43`
+- News risk score: `46.99`
+- Macro risk score: `52.69`
+- Risk-on score: `20.55`
+- Articles: `16`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T00:15:00+00:00`
+- Day/swing latest: `2026-12-29T00:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `2`
+- crypto: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `3`
 - macro: articles `5`, risk hits `4`, risk headline rate `0.6`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Aave proposal seeks to accelerate $477M leveraged ETH unwind (Cointelegraph.com News)
 - [macro] How Canada is turning its cultural hits into a soft power play (BBC News)
 - [macro] Hasina's foiled homecoming tests India's gamble on Bangladesh (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [crypto] Ethereum L2 HPP to shut down mainnet, migrate to Base (Cointelegraph.com News)
 - [crypto] Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (Cointelegraph.com News)
-- [crypto] Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (Cointelegraph.com News)
