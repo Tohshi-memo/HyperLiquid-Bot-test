@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T06:52:35.278250+00:00`
-- Market context score: `40.27`
-- News risk score: `42.0`
-- Macro risk score: `32.5`
-- Risk-on score: `15.0`
-- Articles: `20`
+- Generated: `2026-12-29T07:07:31.966340+00:00`
+- Market context score: `37.8`
+- News risk score: `45.14`
+- Macro risk score: `35.57`
+- Risk-on score: `13.33`
+- Articles: `21`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,23 +18,23 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T06:45:00+00:00`
+- Day/swing latest: `2026-12-29T07:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `10`, risk hits `4`, risk headline rate `0.3`, policy hits `2`
-- macro: articles `9`, risk hits `5`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `12`, risk hits `5`, risk headline rate `0.3333`, policy hits `3`
+- macro: articles `8`, risk hits `5`, risk headline rate `0.375`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] U.S. 10-year yield could log its first year-end above 5% since 2001 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
 - [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
 - [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
 - [crypto] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Coinbase hacker probed crypto exchanges for 19 months before attack (Cointelegraph.com News)
+- [crypto] Coinbase hacker began prepping 19 months before attack: BitOK (Cointelegraph.com News)
 - [crypto] Bitcoin's quantum upgrade needs wallet rules, and now it has a draft (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump said Cuba's drones and weapons were a threat - what do analysts believe? (BBC News)
 - [macro] Democrats push war powers measure after Trump's strikes on Cuba (BBC News)
-- [macro] Bombs and severed ties: What's next after US strikes on Cuba? (BBC News)
-- [crypto] Aave proposal seeks to accelerate $477M leveraged ETH unwind (Cointelegraph.com News)
