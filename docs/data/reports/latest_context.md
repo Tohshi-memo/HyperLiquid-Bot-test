@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T23:37:39.561575+00:00`
+- Generated: `2026-12-29T23:52:31.497015+00:00`
 - Market context score: `46.01`
 - News risk score: `41.78`
 - Macro risk score: `22.18`
 - Risk-on score: `23.68`
 - Articles: `31`
-- Polymarket markets: `394`
+- Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T23:30:00+00:00`
+- Day/swing latest: `2026-12-29T23:45:00+00:00`
 
 ## News Categories
 
@@ -29,11 +29,11 @@
 
 ## Headlines
 
+- [macro] Four dead after storms in US northeast as West Coast braces for more severe weather (BBC News)
 - [crypto] 21Shares to shutter 9 US crypto ETFs in January (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% (Cointelegraph.com News)
 - [crypto] Polygon’s $1T stablecoin year follows shift toward payments (Cointelegraph.com News)
-- [macro] Four dead after storms in US northeast as West Coast braces for more severe weather (BBC News)
 - [crypto] Solana lender Save to shut down after exploit, citing AI security risks (Cointelegraph.com News)
 - [macro] Cubans tell of anxiety and fears over what could follow US strikes (BBC News)
 - [crypto] BitMart liquidators, founder clash over unauthorized crypto transfers (Cointelegraph.com News)
