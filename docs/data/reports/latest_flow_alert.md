@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-29T14:35:35.588779+00:00`
-- Flow alert score: `19.2`
+- Generated: `2026-12-29T14:40:52.491961+00:00`
+- Flow alert score: `19.12`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `9709469.99`
-- Polymarket volume z-score: `0.55`
+- Polymarket 24h volume: `9658397.74`
+- Polymarket volume z-score: `0.53`
 
 ## Top Polymarket Markets
 
-- Will the U.S. invade Cuba in 2026? | 24h volume: `1288665.786644` | liquidity: `404162.550764709`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `621233.42084` | liquidity: `834543.21436513`
-- Cuban regime falls by December 31, 2026? | 24h volume: `610905.411641` | liquidity: `139742.308018022`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `487354.843039` | liquidity: `823384.03637684`
-- Cuba leader Miguel Diaz-Canel in US custody by December 31? | 24h volume: `411027.450336` | liquidity: `181796.214143109`
-- Will China invade Taiwan by end of 2026? | 24h volume: `370990.960011` | liquidity: `349176.334180008`
-- Miguel Díaz-Canel out as leader of Cuba by December 31? | 24h volume: `284780.170862` | liquidity: `129356.71407004`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `231545.844507` | liquidity: `190527.034782054`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `1287806.29471` | liquidity: `424745.759076678`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `620892.52084` | liquidity: `831052.98456513`
+- Cuban regime falls by December 31, 2026? | 24h volume: `607036.027121` | liquidity: `139741.591728022`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `486937.073809` | liquidity: `826348.65620694`
+- Cuba leader Miguel Diaz-Canel in US custody by December 31? | 24h volume: `405627.797313` | liquidity: `183044.821535117`
+- Will China invade Taiwan by end of 2026? | 24h volume: `370657.626677` | liquidity: `349173.434180008`
+- Miguel Díaz-Canel out as leader of Cuba by December 31? | 24h volume: `283510.522561` | liquidity: `128069.535140029`
+- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `231849.67269` | liquidity: `191655.105789067`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
