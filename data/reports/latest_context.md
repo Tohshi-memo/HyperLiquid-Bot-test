@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T18:22:37.384896+00:00`
+- Generated: `2026-12-29T18:37:58.150351+00:00`
 - Market context score: `58.53`
 - News risk score: `31.61`
 - Macro risk score: `17.86`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T18:15:00+00:00`
+- Day/swing latest: `2026-12-29T18:30:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Three dead after storms in US northeast as West Coast braces for more severe weather (BBC News)
 - [macro] Eleven-year-old becomes Mongolia's top Buddhist leader (BBC News)
 - [macro] Hawaii volcano breaks record with 59th eruption since 2024 (BBC News)
 - [crypto] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack (Cointelegraph.com News)
-- [macro] Three dead after storms in US northeast as West Coast braces for more severe weather (BBC News)
 - [crypto] Bitcoin faces $45K downside risk as US Treasury yields climb (Cointelegraph.com News)
 - [macro] Finland's president tells BBC how Putin apologised for downed Russian missile (BBC News)
 - [macro] Discount retailer Poundstretcher on brink of administration (BBC News)
