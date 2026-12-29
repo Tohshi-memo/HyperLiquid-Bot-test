@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T13:07:33.800173+00:00`
+- Generated: `2026-12-29T13:22:34.898747+00:00`
 - Market context score: `56.15`
 - News risk score: `32.61`
 - Macro risk score: `28.14`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T13:00:00+00:00`
+- Day/swing latest: `2026-12-29T13:15:00+00:00`
 
 ## News Categories
 
@@ -28,11 +28,11 @@
 
 ## Headlines
 
+- [macro] Discount retailer Poundstretcher on brink of administration (BBC News)
 - [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
 - [crypto] Kazakhstan starts adding locally mined bitcoin to state crypto reserve (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] South Korea’s FTC backs plan to let crypto exchanges hire market makers (Cointelegraph.com News)
 - [crypto] Kazakhstan adds mined Bitcoin to crypto reserve, minister says (Cointelegraph.com News)
-- [macro] Discounter retailer Poundstretcher on brink of administration (BBC News)
 - [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
 - [macro] Pope welcomes Chow Chow puppy Max to Vatican (BBC News)
 - [crypto] USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
