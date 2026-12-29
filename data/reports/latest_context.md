@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T11:07:43.709237+00:00`
+- Generated: `2026-12-29T11:23:25.345234+00:00`
 - Market context score: `48.86`
 - News risk score: `37.68`
 - Macro risk score: `34.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T11:00:00+00:00`
+- Day/swing latest: `2026-12-29T11:15:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
 - [crypto] Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6% (Cointelegraph.com News)
 - [crypto] Crypto’s biggest market winners and losers of 2026 (Cointelegraph.com News)
 - [crypto] Putin signs law requiring crypto exchanges to withhold investor taxes (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [crypto] Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] U.S. 10-year yield could log its first year-end above 5% since 2001 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US struck Cuba and what do we know so far? (BBC News)
-- [commodity] Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks (Energy)
