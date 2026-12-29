@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-29T13:52:29.266029+00:00`
+- Generated: `2026-12-29T14:07:44.964715+00:00`
 - Market context score: `58.08`
 - News risk score: `31.38`
 - Macro risk score: `21.66`
 - Risk-on score: `41.52`
 - Articles: `23`
-- Polymarket markets: `393`
+- Polymarket markets: `392`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-29T13:45:00+00:00`
+- Day/swing latest: `2026-12-29T14:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News)
 - [crypto] Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Discount retailer Poundstretcher on brink of administration (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Kazakhstan adds mined Bitcoin to crypto reserve, minister says (Cointelegraph.com News)
 - [macro] UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News)
 - [macro] Pope welcomes Chow Chow puppy Max to Vatican (BBC News)
-- [crypto] USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
