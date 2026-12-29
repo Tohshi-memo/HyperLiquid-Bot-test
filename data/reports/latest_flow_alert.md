@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-29T11:05:30.956847+00:00`
-- Flow alert score: `21.52`
+- Generated: `2026-12-29T11:10:34.774758+00:00`
+- Flow alert score: `21.32`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `11076648.57`
-- Polymarket volume z-score: `1.13`
+- Polymarket 24h volume: `10944425.07`
+- Polymarket volume z-score: `1.08`
 
 ## Top Polymarket Markets
 
-- Will the U.S. invade Cuba in 2026? | 24h volume: `1612071.464268` | liquidity: `445686.393728086`
-- Cuban regime falls by December 31, 2026? | 24h volume: `679851.062265` | liquidity: `141006.036366266`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `625349.57915` | liquidity: `930818.29292834`
-- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `563036.198565` | liquidity: `954884.32282211`
-- Cuba leader Miguel Diaz-Canel in US custody by December 31? | 24h volume: `510578.860256` | liquidity: `175458.939823609`
-- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `422160.105997` | liquidity: `767429.450696098`
-- Will China invade Taiwan by end of 2026? | 24h volume: `370184.277348` | liquidity: `252871.048217004`
-- Will Phil Murphy win the 2028 Democratic presidential nomination? | 24h volume: `352999.446` | liquidity: `2535457.377995`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `1611490.266098` | liquidity: `423731.40644207`
+- Cuban regime falls by December 31, 2026? | 24h volume: `672963.336725` | liquidity: `155806.952006266`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `621119.129424` | liquidity: `900534.27916201`
+- Cuba leader Miguel Diaz-Canel in US custody by December 31? | 24h volume: `510066.600843` | liquidity: `176771.708073609`
+- Will there be no change in Fed interest rates after the January 2027 meeting? | 24h volume: `501836.322656` | liquidity: `927098.22723119`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `396080.896331` | liquidity: `766619.955666098`
+- Will China invade Taiwan by end of 2026? | 24h volume: `370221.050848` | liquidity: `252919.624170004`
+- Will Phil Murphy win the 2028 Democratic presidential nomination? | 24h volume: `352999.446` | liquidity: `2528771.846995`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
