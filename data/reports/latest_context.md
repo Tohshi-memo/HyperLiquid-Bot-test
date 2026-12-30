@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T05:37:33.511570+00:00`
-- Market context score: `35.46`
-- News risk score: `55.37`
-- Macro risk score: `30.99`
-- Risk-on score: `15.05`
-- Articles: `27`
+- Generated: `2026-12-30T05:52:33.143613+00:00`
+- Market context score: `36.24`
+- News risk score: `52.62`
+- Macro risk score: `32.38`
+- Risk-on score: `14.97`
+- Articles: `26`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T05:30:00+00:00`
+- Day/swing latest: `2026-12-30T05:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `13`, risk hits `9`, risk headline rate `0.6154`, policy hits `1`
-- macro: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
+- crypto: articles `13`, risk hits `8`, risk headline rate `0.5385`, policy hits `1`
+- macro: articles `12`, risk hits `4`, risk headline rate `0.3333`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Here's how bitcoin and XRP bear markets keep getting deeper (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN (BBC News)
 - [macro] Adoption rights campaigner Philomena Lee dies (BBC News)
 - [crypto] 21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -37,4 +38,3 @@
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] 'Rig and die': Nigeria's controversial campaign against voter fraud (BBC News)
 - [macro] Four dead after storms in US northeast as West Coast braces for severe weather (BBC News)
-- [macro] Eleven-year-old becomes Mongolia's top Buddhist leader (BBC News)
