@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T18:22:35.785742+00:00`
-- Market context score: `55.46`
-- News risk score: `34.92`
-- Macro risk score: `25.11`
-- Risk-on score: `40.0`
-- Articles: `45`
-- Polymarket markets: `391`
+- Generated: `2026-12-30T18:37:32.908124+00:00`
+- Market context score: `53.61`
+- News risk score: `36.87`
+- Macro risk score: `25.09`
+- Risk-on score: `37.52`
+- Articles: `46`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T18:15:00+00:00`
+- Day/swing latest: `2026-12-30T18:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `20`, risk hits `4`, risk headline rate `0.2`, policy hits `2`
+- crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `2`
 - macro: articles `23`, risk hits `4`, risk headline rate `0.1739`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bittensor co-founder pledges to repay users after $39M hack (Cointelegraph.com News)
 - [macro] Snapchat owner agrees to pay up to $500m in US child safety settlement (BBC News)
 - [macro] Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee (BBC News)
 - [macro] Russia and Ukraine carry out deadly strikes ahead of new year ceasefire (BBC News)
@@ -36,5 +37,4 @@
 - [crypto] New York says new stablecoin regime meets GENIUS Act standards (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [commodity] Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova (Energy)
 - [commodity] How Trump is wielding Venezuela's oil to push for regime change in Cuba (Energy)
-- [macro] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (BBC News)
 - [macro] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (BBC News)
