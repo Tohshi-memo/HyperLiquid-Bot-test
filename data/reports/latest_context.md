@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T04:37:30.986559+00:00`
-- Market context score: `33.38`
-- News risk score: `57.3`
-- Macro risk score: `34.68`
-- Risk-on score: `13.44`
-- Articles: `28`
+- Generated: `2026-12-30T04:52:31.431248+00:00`
+- Market context score: `33.28`
+- News risk score: `57.52`
+- Macro risk score: `35.28`
+- Risk-on score: `13.63`
+- Articles: `27`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T04:30:00+00:00`
+- Day/swing latest: `2026-12-30T04:45:00+00:00`
 
 ## News Categories
 
-- crypto: articles `13`, risk hits `10`, risk headline rate `0.6154`, policy hits `2`
-- macro: articles `14`, risk hits `5`, risk headline rate `0.3571`, policy hits `1`
+- crypto: articles `13`, risk hits `9`, risk headline rate `0.6154`, policy hits `1`
+- macro: articles `13`, risk hits `5`, risk headline rate `0.3846`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Coinbase confirms $87.5M loss from Christmas Day exploit (Cointelegraph.com News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents (Cointelegraph.com News)
 - [macro] India's biggest corporate feuds that went public in 2026 (BBC News)
 - [macro] Cuba backlash puts distance between US and European allies (BBC News)
-- [macro] US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting (BBC News)
