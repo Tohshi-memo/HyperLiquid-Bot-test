@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T03:22:35.157016+00:00`
-- Market context score: `38.42`
-- News risk score: `51.84`
-- Macro risk score: `30.68`
-- Risk-on score: `18.51`
+- Generated: `2026-12-30T03:37:33.086697+00:00`
+- Market context score: `35.3`
+- News risk score: `55.23`
+- Macro risk score: `33.43`
+- Risk-on score: `15.48`
 - Articles: `28`
 - Polymarket markets: `393`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T03:15:00+00:00`
+- Day/swing latest: `2026-12-30T03:30:00+00:00`
 
 ## News Categories
 
-- crypto: articles `13`, risk hits `9`, risk headline rate `0.5385`, policy hits `2`
-- macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
+- crypto: articles `12`, risk hits `9`, risk headline rate `0.5833`, policy hits `2`
+- macro: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] 'Rig and die': Nigeria's controversial campaign against voter fraud (BBC News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Four dead after storms in US northeast as West Coast braces for severe weather (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Cuba backlash puts distance between US and European allies (BBC News)
 - [macro] US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting (BBC News)
 - [macro] The end of the world? Why some experts are worried - and others aren't (BBC News)
-- [macro] Adoption rights campaigner Philomena Lee dies aged 93 (BBC News)
