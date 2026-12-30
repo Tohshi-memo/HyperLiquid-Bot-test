@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T19:37:33.976741+00:00`
+- Generated: `2026-12-30T19:52:35.931997+00:00`
 - Market context score: `52.62`
 - News risk score: `38.99`
 - Macro risk score: `25.11`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T19:30:00+00:00`
+- Day/swing latest: `2026-12-30T19:45:00+00:00`
 
 ## News Categories
 
@@ -29,6 +29,7 @@
 
 ## Headlines
 
+- [crypto] New York overhauls stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
 - [crypto] FOMC minutes show Fed going full hawk; Nasdaq sinks to session low (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Bonding at Bite Club: The shark attack survivor group you hope to never join (BBC News)
 - [crypto] Ethereum researcher claims AI advance that could weaken crypto wallet security (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Bittensor co-founder pledges to repay users after $39M hack (Cointelegraph.com News)
 - [macro] California reels from another winter storm as New Year's parade faces uncertainty (BBC News)
 - [macro] Snapchat owner agrees to pay up to $500m in US child safety settlement (BBC News)
-- [macro] Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee (BBC News)
