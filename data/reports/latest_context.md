@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T09:52:29.823752+00:00`
-- Market context score: `44.85`
-- News risk score: `42.1`
-- Macro risk score: `27.73`
-- Risk-on score: `23.47`
-- Articles: `31`
+- Generated: `2026-12-30T10:07:36.170214+00:00`
+- Market context score: `47.48`
+- News risk score: `39.9`
+- Macro risk score: `27.78`
+- Risk-on score: `27.49`
+- Articles: `30`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T09:45:00+00:00`
+- Day/swing latest: `2026-12-30T10:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `14`, risk hits `6`, risk headline rate `0.3571`, policy hits `1`
+- crypto: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
 - macro: articles `17`, risk hits `4`, risk headline rate `0.2353`, policy hits `1`
 
 ## Headlines
 
+- [macro] Adoption rights campaigner Philomena Lee dies (BBC News)
 - [crypto] GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] South Korea set to end year with no foreign adoptions, for first time in 70 years (BBC News)
 - [crypto] What EU crypto users need to know about the Jan. 1 tax deadline (Cointelegraph.com News)
@@ -36,4 +37,3 @@
 - [macro] Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC (BBC News)
 - [macro] 'The space mission that's kept me awake at night' (BBC News)
 - [crypto] India names CoinSwitch in $5 billion crypto foreign exchange investigation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
