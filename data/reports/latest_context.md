@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T18:52:51.773414+00:00`
-- Market context score: `53.76`
-- News risk score: `36.87`
-- Macro risk score: `24.6`
-- Risk-on score: `37.68`
-- Articles: `47`
+- Generated: `2026-12-30T19:07:30.980849+00:00`
+- Market context score: `53.69`
+- News risk score: `37.21`
+- Macro risk score: `24.67`
+- Risk-on score: `37.82`
+- Articles: `48`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T18:45:00+00:00`
+- Day/swing latest: `2026-12-30T19:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
 - crypto: articles `21`, risk hits `5`, risk headline rate `0.2381`, policy hits `2`
 - macro: articles `24`, risk hits `4`, risk headline rate `0.1667`, policy hits `0`
+- policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [policy] Minutes of the Federal Open Market Committee, December 8-9, 2026 (FRB: Press Release - All Releases)
 - [macro] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack (BBC News)
 - [macro] Ukrainians hope for respite ahead of new year ceasefire (BBC News)
 - [crypto] Bittensor co-founder pledges to repay users after $39M hack (Cointelegraph.com News)
@@ -37,4 +39,3 @@
 - [macro] Russia and Ukraine carry out deadly strikes ahead of new year ceasefire (BBC News)
 - [macro] Car leaves path of destruction in Colorado craft store crash (BBC News)
 - [crypto] New York says new stablecoin regime meets GENIUS Act standards (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [commodity] Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova (Energy)
