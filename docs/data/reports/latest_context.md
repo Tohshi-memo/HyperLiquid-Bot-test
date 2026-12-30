@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T21:07:41.955596+00:00`
-- Market context score: `51.8`
-- News risk score: `38.98`
-- Macro risk score: `25.58`
-- Risk-on score: `35.47`
-- Articles: `49`
+- Generated: `2026-12-30T21:22:35.231762+00:00`
+- Market context score: `50.34`
+- News risk score: `40.45`
+- Macro risk score: `27.93`
+- Risk-on score: `34.35`
+- Articles: `48`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T21:00:00+00:00`
+- Day/swing latest: `2026-12-30T21:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `23`, risk hits `6`, risk headline rate `0.2609`, policy hits `4`
-- macro: articles `23`, risk hits `4`, risk headline rate `0.1739`, policy hits `0`
+- crypto: articles `22`, risk hits `6`, risk headline rate `0.2727`, policy hits `4`
+- macro: articles `23`, risk hits `5`, risk headline rate `0.2174`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [macro] Second 48-hour ceasefire between Ukraine and Russia takes effect (BBC News)
 - [crypto] Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (Cointelegraph.com News)
 - [crypto] New York overhauls stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
 - [crypto] FOMC minutes show Fed going full hawk; Nasdaq sinks to session low (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
@@ -38,4 +39,3 @@
 - [macro] Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack (BBC News)
 - [macro] Ukrainians hope for respite ahead of new year ceasefire (BBC News)
 - [crypto] Bittensor co-founder pledges to repay users after $39M hack (Cointelegraph.com News)
-- [macro] California reels from another winter storm as New Year's parade faces uncertainty (BBC News)
