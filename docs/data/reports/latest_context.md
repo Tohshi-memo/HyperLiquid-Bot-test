@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T23:31:29.169653+00:00`
-- Market context score: `48.9`
-- News risk score: `41.46`
-- Macro risk score: `25.34`
-- Risk-on score: `31.02`
-- Articles: `43`
+- Generated: `2026-12-30T23:37:37.814291+00:00`
+- Market context score: `48.59`
+- News risk score: `40.92`
+- Macro risk score: `25.28`
+- Risk-on score: `29.86`
+- Articles: `44`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -23,12 +23,13 @@
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `20`, risk hits `9`, risk headline rate `0.35`, policy hits `6`
+- crypto: articles `21`, risk hits `9`, risk headline rate `0.3333`, policy hits `6`
 - macro: articles `20`, risk hits `3`, risk headline rate `0.15`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [crypto] US agencies name cryptographic algorithms at risk from AI advances (Cointelegraph.com News)
 - [macro] The 'quiet' Indian films that made a mark in 2026 (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Trump signs law banning war, death bets on US prediction markets: Report (Cointelegraph.com News)
@@ -38,4 +39,3 @@
 - [crypto] Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (Cointelegraph.com News)
 - [macro] Watch: On the ground in Cuba after US strikes (BBC News)
 - [crypto] New York overhauls stablecoin rules ahead of GENIUS Act rollout (Cointelegraph.com News)
-- [crypto] FOMC minutes show Fed going full hawk; Nasdaq sinks to session low (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
