@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-30T08:25:33.727907+00:00`
+- Generated: `2026-12-30T08:30:35.586117+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `7188553.5`
-- Polymarket volume z-score: `-0.52`
+- Polymarket 24h volume: `7374754.02`
+- Polymarket volume z-score: `-0.44`
 
 ## Top Polymarket Markets
 
-- Will Stephen Miller win the 2028 Republican presidential nomination? | 24h volume: `717777.3` | liquidity: `185200.89969`
-- Will the U.S. invade Cuba in 2026? | 24h volume: `671237.427876` | liquidity: `424372.508431276`
-- Will the U.S. invade Iran before 2027? | 24h volume: `409427.31109` | liquidity: `321243.856836162`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `347164.667642` | liquidity: `1095491.95868502`
-- Cuban regime falls by December 31, 2026? | 24h volume: `306342.372501` | liquidity: `88724.8195148`
-- Will China invade Taiwan by end of 2026? | 24h volume: `304684.143837` | liquidity: `261684.704833`
-- US x Cuba effective ceasefire continues through December 29, 2026? | 24h volume: `212025.1896` | liquidity: `10142.319856252`
-- Will Bitcoin dip to $40,000 by December 31, 2026? | 24h volume: `177619.18377` | liquidity: `179389.377292298`
+- Will Stephen Miller win the 2028 Republican presidential nomination? | 24h volume: `717777.3` | liquidity: `174032.42249`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `648505.275775` | liquidity: `437317.635231296`
+- Will the U.S. invade Iran before 2027? | 24h volume: `409495.447363` | liquidity: `310216.013353616`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `348461.206864` | liquidity: `1101678.89508502`
+- Cuban regime falls by December 31, 2026? | 24h volume: `306342.372501` | liquidity: `86304.9881448`
+- Will China invade Taiwan by end of 2026? | 24h volume: `304684.143837` | liquidity: `248699.082883`
+- Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | 24h volume: `230520.144657` | liquidity: `690906.636731`
+- US x Cuba effective ceasefire continues through December 29, 2026? | 24h volume: `211186.583613` | liquidity: `10631.931206252`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
