@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T06:37:41.423551+00:00`
-- Market context score: `38.41`
-- News risk score: `49.34`
-- Macro risk score: `32.36`
-- Risk-on score: `17.02`
-- Articles: `31`
+- Generated: `2026-12-30T06:52:32.639522+00:00`
+- Market context score: `39.51`
+- News risk score: `48.24`
+- Macro risk score: `30.18`
+- Risk-on score: `17.72`
+- Articles: `33`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T06:30:00+00:00`
+- Day/swing latest: `2026-12-30T06:45:00+00:00`
 
 ## News Categories
 
 - crypto: articles `15`, risk hits `8`, risk headline rate `0.4667`, policy hits `1`
-- macro: articles `15`, risk hits `5`, risk headline rate `0.3333`, policy hits `1`
+- macro: articles `17`, risk hits `5`, risk headline rate `0.2941`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
 - [macro] Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN (BBC News)
+- [macro] Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC (BBC News)
 - [macro] 'The space mission that's kept me awake at night' (BBC News)
 - [crypto] India names CoinSwitch in $5 billion crypto foreign exchange investigation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] Adoption rights campaigner Philomena Lee dies (BBC News)
 - [crypto] 21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Singapore charges man with assaulting elderly stall owner who patted his daughter's head (BBC News)
-- [crypto] Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
