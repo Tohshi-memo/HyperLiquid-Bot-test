@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T14:52:33.068946+00:00`
+- Generated: `2026-12-30T15:07:52.067418+00:00`
 - Market context score: `54.35`
 - News risk score: `35.21`
 - Macro risk score: `23.43`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T14:45:00+00:00`
+- Day/swing latest: `2026-12-30T15:00:00+00:00`
 
 ## News Categories
 
@@ -27,8 +27,8 @@
 
 ## Headlines
 
-- [macro] Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows' (BBC News)
-- [macro] Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows' (BBC News)
+- [macro] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (BBC News)
+- [macro] Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (BBC News)
 - [crypto] Zcash co-founder aims to make privacy proofs quantum-resistant within weeks (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Russia and Ukraine carry out deadly strikes ahead of new year ceasefire (BBC News)
