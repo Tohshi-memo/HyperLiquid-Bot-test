@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T03:37:33.086697+00:00`
+- Generated: `2026-12-30T03:52:34.977957+00:00`
 - Market context score: `35.3`
 - News risk score: `55.23`
 - Macro risk score: `33.43`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T03:30:00+00:00`
+- Day/swing latest: `2026-12-30T03:45:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
+- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] 'Rig and die': Nigeria's controversial campaign against voter fraud (BBC News)
-- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
-- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Four dead after storms in US northeast as West Coast braces for severe weather (BBC News)
 - [macro] Eleven-year-old becomes Mongolia's top Buddhist leader (BBC News)
 - [crypto] Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents (Cointelegraph.com News)
