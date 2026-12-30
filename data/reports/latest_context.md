@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T10:52:31.283409+00:00`
+- Generated: `2026-12-30T11:07:52.021769+00:00`
 - Market context score: `51.56`
 - News risk score: `37.58`
 - Macro risk score: `26.85`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T10:45:00+00:00`
+- Day/swing latest: `2026-12-30T11:00:00+00:00`
 
 ## News Categories
 
@@ -27,6 +27,7 @@
 
 ## Headlines
 
+- [crypto] Three ways crypto could deepen its ties with Wall Street in 2027 (Cointelegraph.com News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Co-pilot who survived Nigeria plane crash dies in hospital (BBC News)
@@ -36,4 +37,3 @@
 - [crypto] Bittensor stops producing blocks amid suspected crypto exploit (Cointelegraph.com News)
 - [macro] Adoption rights campaigner Philomena Lee dies (BBC News)
 - [crypto] GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] South Korea set to end year with no foreign adoptions, for first time in 70 years (BBC News)
