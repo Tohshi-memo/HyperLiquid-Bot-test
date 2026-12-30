@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T02:59:00.640408+00:00`
-- Market context score: `40.18`
-- News risk score: `49.5`
-- Macro risk score: `29.5`
-- Risk-on score: `20.0`
-- Articles: `30`
+- Generated: `2026-12-30T03:07:32.713849+00:00`
+- Market context score: `38.42`
+- News risk score: `51.84`
+- Macro risk score: `30.68`
+- Risk-on score: `18.51`
+- Articles: `28`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T02:45:00+00:00`
+- Day/swing latest: `2026-12-30T03:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `14`, risk hits `9`, risk headline rate `0.5`, policy hits `2`
-- macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `1`
+- crypto: articles `13`, risk hits `9`, risk headline rate `0.5385`, policy hits `2`
+- macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `1`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 
 ## Headlines
 
+- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
+- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Four dead after storms in US northeast as West Coast braces for severe weather (BBC News)
-- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
-- [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
 - [macro] Eleven-year-old becomes Mongolia's top Buddhist leader (BBC News)
 - [crypto] Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents (Cointelegraph.com News)
 - [macro] India's biggest corporate feuds that went public in 2026 (BBC News)
