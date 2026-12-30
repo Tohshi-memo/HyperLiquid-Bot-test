@@ -2,7 +2,7 @@
 
 Read this file before loading the full dataset to save AI tokens/quota.
 
-- Updated: `2026-12-30T18:02:47.357250+00:00`
+- Updated: `2026-12-30T18:07:34.845244+00:00`
 - Records: `12000`
 - Symbols: `BTC, ETH, HYPE, SOL`
 - Intervals: `15m, 1h, 4h`
@@ -16,10 +16,10 @@ Read this file before loading the full dataset to save AI tokens/quota.
 
 ## Latest Prices
 
-- BTC: `48379.5`
-- ETH: `1554.85`
-- HYPE: `64.859`
-- SOL: `58.7945`
+- BTC: `48393.5`
+- ETH: `1556.95`
+- HYPE: `65.0165`
+- SOL: `58.8315`
 
 ## Horizon Stats
 
