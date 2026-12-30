@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T04:52:31.431248+00:00`
+- Generated: `2026-12-30T05:07:34.696798+00:00`
 - Market context score: `33.28`
 - News risk score: `57.52`
 - Macro risk score: `35.28`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T04:45:00+00:00`
+- Day/swing latest: `2026-12-30T05:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,8 @@
 
 ## Headlines
 
+- [macro] Adoption rights campaigner Philomena Lee dies (BBC News)
+- [crypto] 21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Coinbase confirms $87.5M loss from Christmas Day exploit (Cointelegraph.com News)
 - [macro] Google says cutting-edge AI code stolen in Christmas hack (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Four dead after storms in US northeast as West Coast braces for severe weather (BBC News)
 - [macro] Eleven-year-old becomes Mongolia's top Buddhist leader (BBC News)
 - [crypto] Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents (Cointelegraph.com News)
-- [macro] India's biggest corporate feuds that went public in 2026 (BBC News)
-- [macro] Cuba backlash puts distance between US and European allies (BBC News)
