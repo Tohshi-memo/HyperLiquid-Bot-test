@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-30T10:07:36.170214+00:00`
-- Market context score: `47.48`
-- News risk score: `39.9`
-- Macro risk score: `27.78`
-- Risk-on score: `27.49`
-- Articles: `30`
+- Generated: `2026-12-30T10:22:37.358258+00:00`
+- Market context score: `49.36`
+- News risk score: `38.4`
+- Macro risk score: `26.92`
+- Risk-on score: `30.06`
+- Articles: `31`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-30T10:00:00+00:00`
+- Day/swing latest: `2026-12-30T10:15:00+00:00`
 
 ## News Categories
 
-- crypto: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `1`
+- crypto: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `0`
 - macro: articles `17`, risk hits `4`, risk headline rate `0.2353`, policy hits `1`
 
 ## Headlines
 
+- [crypto] South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Bittensor stops producing blocks amid suspected crypto exploit (Cointelegraph.com News)
 - [macro] Adoption rights campaigner Philomena Lee dies (BBC News)
 - [crypto] GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] South Korea set to end year with no foreign adoptions, for first time in 70 years (BBC News)
@@ -34,6 +37,3 @@
 - [crypto] South Korea blocks Naver Financial’s bid for Upbit operator Dunamu (Cointelegraph.com News)
 - [macro] Trump says US talking to Cuba 'on daily basis' after strikes (BBC News)
 - [macro] AI allegations against award-winning Australian writer prompt magazine to remove stories (BBC News)
-- [macro] Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC (BBC News)
-- [macro] 'The space mission that's kept me awake at night' (BBC News)
-- [crypto] India names CoinSwitch in $5 billion crypto foreign exchange investigation (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
