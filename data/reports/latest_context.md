@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T17:52:52.403920+00:00`
+- Generated: `2026-12-31T18:07:43.368134+00:00`
 - Market context score: `41.03`
 - News risk score: `42.27`
 - Macro risk score: `36.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T17:45:00+00:00`
+- Day/swing latest: `2026-12-31T18:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
 - [commodity] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (Energy)
 - [crypto] Bitcoin battles for $50K as US stocks fall in last 2026 trading session (Cointelegraph.com News)
 - [commodity] Energy investing outlook for 2027: Four themes to watch (Energy)
@@ -37,4 +38,3 @@
 - [crypto] Crypto for Advisors: Crypto is about to get boring, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US banned Chinese cars? (BBC News)
 - [macro] Why has the US banned Chinese cars? (BBC News)
-- [crypto] Crypto's center of gravity moves to New York (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
