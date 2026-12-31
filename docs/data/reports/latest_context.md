@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T10:52:33.055540+00:00`
+- Generated: `2026-12-31T11:07:31.663425+00:00`
 - Market context score: `49.73`
 - News risk score: `33.1`
 - Macro risk score: `30.95`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T10:45:00+00:00`
+- Day/swing latest: `2026-12-31T11:00:00+00:00`
 
 ## News Categories
 
@@ -28,11 +28,11 @@
 
 ## Headlines
 
+- [macro] At least 28 dead and dozens missing after avalanche buries Kashmir village (BBC News)
+- [macro] Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News)
 - [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
-- [macro] Dozens feared dead after avalanche buries Kashmir village (BBC News)
 - [macro] Nigerian singer surrenders to police after concert no-show sparks deadly rampage (BBC News)
 - [crypto] Bitcoin active addresses fall 11% in a week to lowest since 2019 (Cointelegraph.com News)
-- [macro] Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News)
 - [macro] UK woman trafficked to Epstein ranch, New Mexico investigation alleges (BBC News)
 - [macro] Household energy bills forecast to fall in spring - but by just 1% (BBC News)
 - [crypto] Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (Cointelegraph.com News)
