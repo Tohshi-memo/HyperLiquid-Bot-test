@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T10:07:28.657451+00:00`
-- Market context score: `44.77`
-- News risk score: `39.25`
-- Macro risk score: `32.0`
-- Risk-on score: `22.5`
+- Generated: `2026-12-31T10:22:32.051566+00:00`
+- Market context score: `49.19`
+- News risk score: `33.9`
+- Macro risk score: `30.95`
+- Risk-on score: `27.4`
 - Articles: `26`
 - Polymarket markets: `393`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T10:00:00+00:00`
+- Day/swing latest: `2026-12-31T10:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
-- macro: articles `17`, risk hits `5`, risk headline rate `0.2941`, policy hits `0`
+- crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `18`, risk hits `5`, risk headline rate `0.2778`, policy hits `0`
 
 ## Headlines
 
+- [macro] Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News)
+- [macro] UK woman trafficked to Epstein ranch, New Mexico investigation alleges (BBC News)
 - [macro] Dozens feared dead after avalanche buries Kashmir village (BBC News)
 - [macro] Household energy bills forecast to fall in spring - but by just 1% (BBC News)
 - [commodity] Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
@@ -36,5 +38,3 @@
 - [macro] Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage (BBC News)
 - [macro] Bet365 boss gets £276m payout but profits fall (BBC News)
 - [crypto] U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Trump signs legislation to ban Chinese cars from US market (BBC News)
-- [macro] Trump signs legislation to ban Chinese cars from US market (BBC News)
