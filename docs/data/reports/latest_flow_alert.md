@@ -1,25 +1,25 @@
 # Latest Flow Alert
 
-- Generated: `2026-12-31T09:35:35.177217+00:00`
-- Flow alert score: `24.28`
+- Generated: `2026-12-31T09:40:45.324317+00:00`
+- Flow alert score: `24.32`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
 - Large USDC tx count: `0`
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `13501515.94`
-- Polymarket volume z-score: `1.82`
+- Polymarket 24h volume: `13513700.35`
+- Polymarket volume z-score: `1.83`
 
 ## Top Polymarket Markets
 
-- Will the Iranian regime fall before 2027? | 24h volume: `1166541.639` | liquidity: `686011.290484002`
-- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `1124828.30635` | liquidity: `116310.875322304`
-- Will the U.S. invade Cuba in 2026? | 24h volume: `921345.756448` | liquidity: `150975.972352112`
-- Xi Jinping out before 2027? | 24h volume: `742267.04` | liquidity: `364786.035636002`
-- Will the U.S. invade Iran before 2027? | 24h volume: `476656.908832` | liquidity: `198927.7466085`
-- Will China invade Taiwan by December 31, 2027? | 24h volume: `405217.86888` | liquidity: `237169.27937865`
+- Will the Iranian regime fall before 2027? | 24h volume: `1166541.639` | liquidity: `683535.419884002`
+- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `1131808.0375` | liquidity: `152164.966631416`
+- Will the U.S. invade Cuba in 2026? | 24h volume: `916007.739842` | liquidity: `151264.426982112`
+- Xi Jinping out before 2027? | 24h volume: `742267.04` | liquidity: `364813.115036002`
+- Will the U.S. invade Iran before 2027? | 24h volume: `476656.908832` | liquidity: `198968.2294885`
+- Will China invade Taiwan by December 31, 2027? | 24h volume: `405235.362214` | liquidity: `234920.81454473`
 - Will no Fed rate cuts happen in 2026? | 24h volume: `384072.847` | liquidity: `126496.965921952`
-- Will Chris Murphy win the 2028 Democratic presidential nomination? | 24h volume: `367054.711` | liquidity: `1269696.05053`
+- Will Chris Murphy win the 2028 Democratic presidential nomination? | 24h volume: `367054.711` | liquidity: `1270065.63774`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
