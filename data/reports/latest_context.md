@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T14:52:29.036147+00:00`
-- Market context score: `45.41`
-- News risk score: `38.62`
+- Generated: `2026-12-31T15:07:36.671661+00:00`
+- Market context score: `46.26`
+- News risk score: `37.38`
 - Macro risk score: `30.75`
-- Risk-on score: `22.92`
-- Articles: `24`
+- Risk-on score: `23.75`
+- Articles: `25`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T14:45:00+00:00`
+- Day/swing latest: `2026-12-31T15:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `0`
 - macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Crypto's center of gravity moves to New York (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes (BBC News)
 - [crypto] Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (Cointelegraph.com News)
 - [macro] From Gucci to Lululemon: How a boss's blunder can hurt a business (BBC News)
-- [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold (BBC News)
-- [macro] Tour bus crashes in Turkey, killing 23 and injuring 25 (BBC News)
