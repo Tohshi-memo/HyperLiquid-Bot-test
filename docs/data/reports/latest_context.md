@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T16:52:32.430156+00:00`
+- Generated: `2026-12-31T17:07:28.330198+00:00`
 - Market context score: `39.81`
 - News risk score: `44.13`
 - Macro risk score: `37.26`
 - Risk-on score: `17.58`
 - Articles: `29`
-- Polymarket markets: `393`
+- Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -17,8 +17,8 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:212, fx:6, index:27, metal:21, unknown:1524`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T16:45:00+00:00`
+- Day/swing records: `None`
+- Day/swing latest: `None`
 
 ## News Categories
 
@@ -28,12 +28,12 @@
 
 ## Headlines
 
+- [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [commodity] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (Energy)
 - [crypto] 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto for Advisors: Crypto is about to get boring, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US banned Chinese cars? (BBC News)
 - [macro] Why has the US banned Chinese cars? (BBC News)
-- [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [crypto] Crypto's center of gravity moves to New York (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
