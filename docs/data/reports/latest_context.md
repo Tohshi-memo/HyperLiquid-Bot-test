@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T18:52:29.975641+00:00`
+- Generated: `2026-12-31T19:07:34.491981+00:00`
 - Market context score: `41.73`
 - News risk score: `41.25`
 - Macro risk score: `36.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T18:45:00+00:00`
+- Day/swing latest: `2026-12-31T19:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
 - [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
 - [commodity] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (Energy)
@@ -37,4 +38,3 @@
 - [crypto] Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (Cointelegraph.com News)
 - [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [crypto] 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Crypto for Advisors: Crypto is about to get boring, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
