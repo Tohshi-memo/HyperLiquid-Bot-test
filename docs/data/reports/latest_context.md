@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T08:07:35.112616+00:00`
-- Market context score: `37.8`
-- News risk score: `44.66`
-- Macro risk score: `35.07`
-- Risk-on score: `12.73`
-- Articles: `20`
+- Generated: `2026-12-31T08:22:29.386615+00:00`
+- Market context score: `39.55`
+- News risk score: `42.91`
+- Macro risk score: `31.6`
+- Risk-on score: `13.85`
+- Articles: `22`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T08:00:00+00:00`
+- Day/swing latest: `2026-12-31T08:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `9`, risk hits `5`, risk headline rate `0.3333`, policy hits `2`
-- macro: articles `11`, risk hits `4`, risk headline rate `0.3636`, policy hits `0`
+- macro: articles `13`, risk hits `4`, risk headline rate `0.3077`, policy hits `0`
 
 ## Headlines
 
+- [macro] Household energy bills forecast to fall in spring - but by just 1% (BBC News)
+- [macro] Bet365 boss gets £276m payout but profits fall (BBC News)
 - [crypto] U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Trump signs legislation to ban Chinese cars from US market (BBC News)
 - [macro] Trump signs legislation to ban Chinese cars from US market (BBC News)
@@ -35,5 +37,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Bitcoin dev stands by Waystone compromise despite NSA warning (Cointelegraph.com News)
 - [crypto] Bitcoin jumps above $51,000, and ZEC and DASH steal the show (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] China's factory activity contracts for a third straight month (Economy)
-- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
