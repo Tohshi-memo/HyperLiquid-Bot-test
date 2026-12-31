@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T21:22:37.522187+00:00`
+- Generated: `2026-12-31T21:37:32.536421+00:00`
 - Market context score: `38.97`
 - News risk score: `42.75`
 - Macro risk score: `34.5`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T21:15:00+00:00`
+- Day/swing latest: `2026-12-31T21:30:00+00:00`
 
 ## News Categories
 
@@ -29,7 +29,7 @@
 ## Headlines
 
 - [macro] 'The toughest year for Cubans' - BBC reports from Havana (BBC News)
-- [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
+- [macro] Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations (BBC News)
 - [commodity] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (Energy)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
