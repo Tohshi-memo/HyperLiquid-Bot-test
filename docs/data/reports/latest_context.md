@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T12:22:42.731183+00:00`
-- Market context score: `49.19`
-- News risk score: `33.9`
+- Generated: `2026-12-31T12:37:33.012631+00:00`
+- Market context score: `49.73`
+- News risk score: `33.1`
 - Macro risk score: `30.95`
-- Risk-on score: `27.4`
-- Articles: `26`
+- Risk-on score: `27.93`
+- Articles: `27`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T12:15:00+00:00`
+- Day/swing latest: `2026-12-31T12:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- crypto: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
 - macro: articles `18`, risk hits `5`, risk headline rate `0.2778`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (Cointelegraph.com News)
 - [macro] From Gucci to Lululemon: How a boss's blunder can hurt a business (BBC News)
 - [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold (BBC News)
 - [macro] At least 28 dead and dozens missing after avalanche buries Kashmir village (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Nigerian singer surrenders to police after concert no-show sparks deadly rampage (BBC News)
 - [crypto] Bitcoin active addresses fall 11% in a week to lowest since 2019 (Cointelegraph.com News)
 - [macro] UK woman trafficked to Epstein ranch, New Mexico investigation alleges (BBC News)
-- [macro] Household energy bills forecast to fall in spring - but by just 1% (BBC News)
