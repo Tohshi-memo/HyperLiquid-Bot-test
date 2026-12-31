@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T01:52:31.973081+00:00`
+- Generated: `2026-12-31T02:07:37.289374+00:00`
 - Market context score: `45.9`
 - News risk score: `42.23`
 - Macro risk score: `29.76`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T01:45:00+00:00`
+- Day/swing latest: `2026-12-31T02:00:00+00:00`
 
 ## News Categories
 
@@ -29,8 +29,8 @@
 
 ## Headlines
 
-- [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
 - [macro] China's factory activity contracts for a third straight month (Economy)
+- [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [macro] Bishop says more than 30 Christians beheaded in Mozambique (BBC News)
 - [macro] Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on (BBC News)
