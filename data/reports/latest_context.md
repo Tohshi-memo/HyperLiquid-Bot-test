@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T20:07:44.379148+00:00`
-- Market context score: `43.65`
-- News risk score: `40.27`
-- Macro risk score: `32.0`
-- Risk-on score: `20.87`
-- Articles: `29`
+- Generated: `2026-12-31T20:22:29.617499+00:00`
+- Market context score: `43.05`
+- News risk score: `40.86`
+- Macro risk score: `33.18`
+- Risk-on score: `20.47`
+- Articles: `28`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T20:00:00+00:00`
+- Day/swing latest: `2026-12-31T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
 - crypto: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
-- macro: articles `15`, risk hits `4`, risk headline rate `0.2667`, policy hits `0`
+- macro: articles `14`, risk hits `4`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
 - [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
+- [commodity] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (Energy)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
 - [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Actor sues over Grand Theft Auto 6 character's resemblance to him (BBC News)
 - [commodity] Energy investing outlook for 2027: Four themes to watch (Energy)
 - [crypto] Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (Cointelegraph.com News)
-- [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
