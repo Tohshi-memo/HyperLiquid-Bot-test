@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T05:52:30.622196+00:00`
-- Market context score: `32.42`
-- News risk score: `51.48`
-- Macro risk score: `40.93`
-- Risk-on score: `8.75`
+- Generated: `2026-12-31T06:07:39.450983+00:00`
+- Market context score: `32.5`
+- News risk score: `50.91`
+- Macro risk score: `42.68`
+- Risk-on score: `9.13`
 - Articles: `28`
 - Polymarket markets: `393`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T05:45:00+00:00`
+- Day/swing latest: `2026-12-31T06:00:00+00:00`
 
 ## News Categories
 
-- crypto: articles `12`, risk hits `7`, risk headline rate `0.4167`, policy hits `4`
-- macro: articles `15`, risk hits `7`, risk headline rate `0.4667`, policy hits `0`
+- crypto: articles `13`, risk hits `7`, risk headline rate `0.3846`, policy hits `4`
+- macro: articles `14`, risk hits `7`, risk headline rate `0.5`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] Trump signs legislation to ban Chinese cars from US market (BBC News)
 - [macro] Trump signs legislation to ban Chinese cars from US market (BBC News)
 - [crypto] Bitcoin dev stands by Waystone compromise despite NSA warning (Cointelegraph.com News)
@@ -36,5 +37,4 @@
 - [macro] China's factory activity contracts for a third straight month (Economy)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (Cointelegraph.com News)
-- [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
 - [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
