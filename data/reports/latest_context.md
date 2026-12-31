@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T18:07:43.368134+00:00`
-- Market context score: `41.03`
-- News risk score: `42.27`
+- Generated: `2026-12-31T18:22:35.794786+00:00`
+- Market context score: `41.73`
+- News risk score: `41.25`
 - Macro risk score: `36.0`
-- Risk-on score: `18.26`
-- Articles: `31`
+- Risk-on score: `18.94`
+- Articles: `32`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T18:00:00+00:00`
+- Day/swing latest: `2026-12-31T18:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- crypto: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
+- crypto: articles `12`, risk hits `4`, risk headline rate `0.25`, policy hits `0`
 - macro: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
 - [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
 - [commodity] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (Energy)
 - [crypto] Bitcoin battles for $50K as US stocks fall in last 2026 trading session (Cointelegraph.com News)
@@ -36,5 +37,4 @@
 - [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [crypto] 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto for Advisors: Crypto is about to get boring, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Why has the US banned Chinese cars? (BBC News)
 - [macro] Why has the US banned Chinese cars? (BBC News)
