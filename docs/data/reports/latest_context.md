@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T02:07:37.289374+00:00`
-- Market context score: `45.9`
-- News risk score: `42.23`
-- Macro risk score: `29.76`
-- Risk-on score: `26.67`
-- Articles: `36`
+- Generated: `2026-12-31T02:22:32.461647+00:00`
+- Market context score: `45.55`
+- News risk score: `42.22`
+- Macro risk score: `31.65`
+- Risk-on score: `26.6`
+- Articles: `38`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,24 +18,24 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T02:00:00+00:00`
+- Day/swing latest: `2026-12-31T02:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `15`, risk hits `7`, risk headline rate `0.3333`, policy hits `6`
-- macro: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `0`
+- crypto: articles `16`, risk hits `7`, risk headline rate `0.3125`, policy hits `6`
+- macro: articles `19`, risk hits `5`, risk headline rate `0.2632`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
+- [crypto] Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (Cointelegraph.com News)
 - [macro] China's factory activity contracts for a third straight month (Economy)
 - [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
-- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
+- [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
 - [macro] Bishop says more than 30 Christians beheaded in Mozambique (BBC News)
 - [macro] Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on (BBC News)
 - [crypto] US agencies name cryptographic algorithms at risk from AI advances (Cointelegraph.com News)
 - [macro] The 'quiet' Indian films that made a mark in 2026 (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [crypto] Trump signs law banning war, death bets on US prediction markets: Report (Cointelegraph.com News)
-- [crypto] Fed officials float larger rate hikes as inflation progress stalls (Cointelegraph.com News)
