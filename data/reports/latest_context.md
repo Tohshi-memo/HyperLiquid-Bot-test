@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T19:52:32.111600+00:00`
+- Generated: `2026-12-31T20:07:44.379148+00:00`
 - Market context score: `43.65`
 - News risk score: `40.27`
 - Macro risk score: `32.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T19:45:00+00:00`
+- Day/swing latest: `2026-12-31T20:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
 - [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] Energy investing outlook for 2027: Four themes to watch (Energy)
 - [crypto] Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (Cointelegraph.com News)
 - [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
-- [crypto] 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
