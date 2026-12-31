@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T09:07:53.059003+00:00`
+- Generated: `2026-12-31T09:22:34.607821+00:00`
 - Market context score: `42.88`
 - News risk score: `42.04`
 - Macro risk score: `32.89`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T09:00:00+00:00`
+- Day/swing latest: `2026-12-31T09:15:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] Dozens feared dead after avalanche buries Kashmir village (BBC News)
 - [macro] Household energy bills forecast to fall in spring - but by just 1% (BBC News)
+- [macro] Dozens feared dead after avalanche buries Kashmir village (BBC News)
 - [commodity] Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [crypto] Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (Cointelegraph.com News)
 - [macro] Exhausted Cubans want lives to improve but question whether US strikes will help (BBC News)
