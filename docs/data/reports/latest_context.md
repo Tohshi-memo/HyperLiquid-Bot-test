@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T11:22:35.295472+00:00`
-- Market context score: `49.13`
-- News risk score: `33.1`
+- Generated: `2026-12-31T11:37:26.551342+00:00`
+- Market context score: `49.19`
+- News risk score: `33.9`
 - Macro risk score: `30.95`
-- Risk-on score: `26.6`
-- Articles: `27`
+- Risk-on score: `27.4`
+- Articles: `26`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T11:15:00+00:00`
+- Day/swing latest: `2026-12-31T11:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `8`, risk hits `1`, risk headline rate `0.125`, policy hits `0`
+- crypto: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
 - macro: articles `18`, risk hits `5`, risk headline rate `0.2778`, policy hits `0`
 
 ## Headlines
 
+- [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold (BBC News)
 - [macro] At least 28 dead and dozens missing after avalanche buries Kashmir village (BBC News)
 - [macro] Tour bus crashes in Turkey, killing 23 and injuring 25 (BBC News)
 - [macro] Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News)
@@ -37,4 +38,3 @@
 - [macro] UK woman trafficked to Epstein ranch, New Mexico investigation alleges (BBC News)
 - [macro] Household energy bills forecast to fall in spring - but by just 1% (BBC News)
 - [crypto] Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (Cointelegraph.com News)
-- [macro] Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help (BBC News)
