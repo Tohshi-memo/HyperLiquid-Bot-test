@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T12:52:46.418677+00:00`
+- Generated: `2026-12-31T13:07:30.553382+00:00`
 - Market context score: `45.11`
 - News risk score: `38.5`
 - Macro risk score: `33.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T12:45:00+00:00`
+- Day/swing latest: `2026-12-31T13:00:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [crypto] A serial hacker? Bittensor attacker’s wallets linked to 19 incidents (Cointelegraph.com News)
 - [macro] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes (BBC News)
 - [crypto] Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (Cointelegraph.com News)
@@ -36,5 +37,4 @@
 - [macro] At least 28 dead and dozens missing after avalanche buries Kashmir village (BBC News)
 - [macro] Tour bus crashes in Turkey, killing 23 and injuring 25 (BBC News)
 - [macro] Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News)
-- [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [macro] Nigerian singer surrenders to police after concert no-show sparks deadly rampage (BBC News)
