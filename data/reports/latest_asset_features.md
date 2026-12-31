@@ -2,8 +2,8 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2026-12-31T16:37:29.817009+00:00`
-- Observed: `2026-12-31T16:30:00+00:00`
+- Generated: `2026-12-31T16:52:32.430156+00:00`
+- Observed: `2026-12-31T16:45:00+00:00`
 - Assets: `2051`
 
 ## Top Activity
@@ -19,12 +19,12 @@ Individual asset screen for drilling down from class-level signals.
 - `#784630` unknown price `0.037005` 4h `-0.0135` vol `0.0` relationship `news_risk_high->#784630_24h`
 - `#784860` unknown price `0.5` 4h `0.0` vol `0.0` relationship `risk_on_high->#784860_24h`
 - `#14900` unknown price `0.075415` 4h `0.0` vol `0.0` relationship `risk_on_high->#14900_4h`
-- `#878021` unknown price `0.559305` 4h `1.6733` vol `0.0` relationship `risk_on_high->#878021_24h`
-- `#869691` unknown price `0.027165` 4h `0.0` vol `0.0` relationship `risk_on_high->#869691_24h`
+- `#878021` unknown price `0.561125` 4h `0.2483` vol `0.0` relationship `risk_on_high->#878021_24h`
+- `#869691` unknown price `0.037165` 4h `36.8121` vol `0.0` relationship `risk_on_high->#869691_24h`
 - `#583820` unknown price `0.31208` 4h `0.0` vol `0.0` relationship `news_risk_high->#583820_24h`
-- `#878041` unknown price `0.331145` 4h `12.2602` vol `0.0` relationship `risk_on_high->#878041_24h`
-- `#869661` unknown price `0.086` 4h `637.2482` vol `0.0` relationship `risk_on_high->#869661_24h`
+- `#878041` unknown price `0.331265` 4h `9.814` vol `0.0` relationship `risk_on_high->#878041_24h`
+- `#869661` unknown price `0.1305` 4h `1018.7312` vol `0.0` relationship `risk_on_high->#869661_24h`
 - `#539270` unknown price `0.02928` 4h `0.0` vol `0.0` relationship `risk_on_high->#539270_24h`
 - `#596520` unknown price `0.007095` 4h `-4.573` vol `0.0` relationship `news_risk_high->#596520_24h`
 - `#784890` unknown price `0.251665` 4h `0.0` vol `0.0` relationship `risk_on_high->#784890_4h`
-- `#877961` unknown price `0.48671` 4h `4.0601` vol `0.0` relationship `risk_on_high->#877961_24h`
+- `#877961` unknown price `0.492005` 4h `3.4569` vol `0.0` relationship `risk_on_high->#877961_24h`
