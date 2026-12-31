@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T02:37:53.287207+00:00`
+- Generated: `2026-12-31T02:52:34.620413+00:00`
 - Market context score: `45.55`
 - News risk score: `42.22`
 - Macro risk score: `31.65`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T02:30:00+00:00`
+- Day/swing latest: `2026-12-31T02:45:00+00:00`
 
 ## News Categories
 
@@ -29,9 +29,9 @@
 
 ## Headlines
 
+- [macro] China's factory activity contracts for a third straight month (Economy)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (Cointelegraph.com News)
-- [macro] China's factory activity contracts for a third straight month (Economy)
 - [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
 - [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
 - [macro] Bishop says more than 30 Christians beheaded in Mozambique (BBC News)
