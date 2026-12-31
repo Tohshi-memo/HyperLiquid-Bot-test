@@ -1,6 +1,6 @@
 # Latest HIP-4 Outcome Markets
 
-- Generated: `2026-12-31T07:22:34.071338+00:00`
+- Generated: `2026-12-31T07:37:39.328633+00:00`
 - Info endpoint: `https://api.hyperliquid.xyz/info`
 - Outcome markets: `466`
 - Outcome sides (rows): `932`
@@ -110,6 +110,6 @@
 
 ## Request Warnings
 
-- `outcomeState: 422 Client Error: Unprocessable Entity for url: https://api.hyperliquid.xyz/info`
+- `outcomeState: 429 Client Error: Too Many Requests for url: https://api.hyperliquid.xyz/info`
 
 Public output stores aggregate HIP-4 outcome data only. It is not a trade signal.
