@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T17:22:32.545282+00:00`
-- Market context score: `39.56`
-- News risk score: `44.13`
-- Macro risk score: `37.26`
-- Risk-on score: `17.02`
-- Articles: `29`
+- Generated: `2026-12-31T17:37:37.237030+00:00`
+- Market context score: `40.2`
+- News risk score: `43.5`
+- Macro risk score: `36.0`
+- Risk-on score: `17.44`
+- Articles: `30`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T17:15:00+00:00`
+- Day/swing latest: `2026-12-31T17:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
 - crypto: articles `10`, risk hits `4`, risk headline rate `0.3`, policy hits `0`
 - macro: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Energy investing outlook for 2027: Four themes to watch (Energy)
 - [crypto] Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (Cointelegraph.com News)
 - [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
 - [commodity] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (Energy)
@@ -37,4 +38,3 @@
 - [macro] Why has the US banned Chinese cars? (BBC News)
 - [crypto] Crypto's center of gravity moves to New York (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
-- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
