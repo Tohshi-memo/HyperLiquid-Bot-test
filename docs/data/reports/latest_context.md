@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T16:22:30.248307+00:00`
-- Market context score: `41.62`
-- News risk score: `41.94`
-- Macro risk score: `35.33`
-- Risk-on score: `19.04`
-- Articles: `29`
+- Generated: `2026-12-31T16:37:29.817009+00:00`
+- Market context score: `40.64`
+- News risk score: `42.9`
+- Macro risk score: `37.26`
+- Risk-on score: `18.4`
+- Articles: `30`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T16:15:00+00:00`
+- Day/swing latest: `2026-12-31T16:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
 - macro: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says (Energy)
 - [crypto] 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Crypto for Advisors: Crypto is about to get boring, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US banned Chinese cars? (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
