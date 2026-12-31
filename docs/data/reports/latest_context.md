@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T15:52:56.519122+00:00`
-- Market context score: `43.17`
-- News risk score: `39.67`
+- Generated: `2026-12-31T16:07:28.601497+00:00`
+- Market context score: `41.62`
+- News risk score: `41.94`
 - Macro risk score: `35.33`
-- Risk-on score: `20.56`
-- Articles: `27`
+- Risk-on score: `19.04`
+- Articles: `29`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T15:45:00+00:00`
+- Day/swing latest: `2026-12-31T16:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `0`
+- crypto: articles `11`, risk hits `4`, risk headline rate `0.2727`, policy hits `0`
 - macro: articles `17`, risk hits `6`, risk headline rate `0.3529`, policy hits `0`
 
 ## Headlines
 
+- [crypto] 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Crypto for Advisors: Crypto is about to get boring, and that's a good thing (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Why has the US banned Chinese cars? (BBC News)
 - [macro] Why has the US banned Chinese cars? (BBC News)
 - [commodity] Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (Energy)
@@ -36,5 +38,3 @@
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
-- [crypto] A serial hacker? Bittensor attacker’s wallets linked to 19 incidents (Cointelegraph.com News)
-- [macro] Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes (BBC News)
