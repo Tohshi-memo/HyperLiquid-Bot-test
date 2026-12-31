@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2026-12-31T01:37:31.687735+00:00`
-- Market context score: `47.34`
-- News risk score: `40.52`
-- Macro risk score: `28.2`
-- Risk-on score: `27.84`
-- Articles: `35`
+- Generated: `2026-12-31T01:52:31.973081+00:00`
+- Market context score: `45.9`
+- News risk score: `42.23`
+- Macro risk score: `29.76`
+- Risk-on score: `26.67`
+- Articles: `36`
 - Polymarket markets: `393`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2026-12-31T01:30:00+00:00`
+- Day/swing latest: `2026-12-31T01:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
-- crypto: articles `16`, risk hits `7`, risk headline rate `0.3125`, policy hits `6`
-- macro: articles `16`, risk hits `3`, risk headline rate `0.1875`, policy hits `0`
+- crypto: articles `15`, risk hits `7`, risk headline rate `0.3333`, policy hits `6`
+- macro: articles `18`, risk hits `4`, risk headline rate `0.2222`, policy hits `0`
 - policy: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `1`
 
 ## Headlines
 
+- [macro] Australian supermarket giant Woolworths says cyber-attack cost it $647m (BBC News)
+- [macro] China's factory activity contracts for a third straight month (Economy)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [macro] Bishop says more than 30 Christians beheaded in Mozambique (BBC News)
 - [macro] Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on (BBC News)
@@ -37,5 +39,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Trump signs law banning war, death bets on US prediction markets: Report (Cointelegraph.com News)
 - [crypto] Fed officials float larger rate hikes as inflation progress stalls (Cointelegraph.com News)
-- [crypto] 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Second 48-hour ceasefire between Ukraine and Russia takes effect (BBC News)
