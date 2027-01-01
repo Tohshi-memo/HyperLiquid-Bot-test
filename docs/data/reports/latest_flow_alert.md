@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2027-01-01T10:40:27.720904+00:00`
+- Generated: `2027-01-01T10:45:30.960375+00:00`
 - Flow alert score: `17.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `9923102.11`
-- Polymarket volume z-score: `-0.01`
+- Polymarket 24h volume: `9890672.3`
+- Polymarket volume z-score: `-0.02`
 
 ## Top Polymarket Markets
 
-- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `2515028.367936` | liquidity: `552466.611768019`
-- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `787770.761521` | liquidity: `1466264.30433425`
-- Israel x Iran ceasefire continues through January 1, 2027? | 24h volume: `468048.723562` | liquidity: `119275.32591537`
-- Will China invade Taiwan by December 31, 2027? | 24h volume: `423009.55519` | liquidity: `732194.0386784`
-- Israel x Iran ceasefire continues through January 2, 2027? | 24h volume: `380728.443763` | liquidity: `46632.6294734`
-- Cuban regime falls by January 31, 2027? | 24h volume: `339499.982971` | liquidity: `233004.500214054`
-- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `321577.913785` | liquidity: `309425.13161001`
-- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `292772.495327` | liquidity: `490075.307698`
+- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `2515475.122984` | liquidity: `551368.344108019`
+- Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | 24h volume: `767915.565207` | liquidity: `1460357.11303425`
+- Israel x Iran ceasefire continues through January 1, 2027? | 24h volume: `468104.973551` | liquidity: `102027.32907536`
+- Will China invade Taiwan by December 31, 2027? | 24h volume: `423209.55519` | liquidity: `735134.1820784`
+- Israel x Iran ceasefire continues through January 2, 2027? | 24h volume: `380503.932136` | liquidity: `73554.3406183`
+- Cuban regime falls by January 31, 2027? | 24h volume: `340760.982971` | liquidity: `239166.892074054`
+- Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `313624.821785` | liquidity: `309277.39969001`
+- Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | 24h volume: `289818.623327` | liquidity: `490091.303888`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
