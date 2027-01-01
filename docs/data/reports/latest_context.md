@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T02:52:28.677698+00:00`
-- Market context score: `36.31`
-- News risk score: `45.86`
-- Macro risk score: `37.71`
-- Risk-on score: `11.43`
+- Generated: `2027-01-01T03:07:34.083933+00:00`
+- Market context score: `35.14`
+- News risk score: `48.0`
+- Macro risk score: `36.0`
+- Risk-on score: `10.0`
 - Articles: `20`
 - Polymarket markets: `392`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T02:45:00+00:00`
+- Day/swing latest: `2027-01-01T03:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- crypto: articles `6`, risk hits `2`, risk headline rate `0.3333`, policy hits `0`
-- macro: articles `11`, risk hits `5`, risk headline rate `0.3636`, policy hits `0`
+- crypto: articles `5`, risk hits `2`, risk headline rate `0.4`, policy hits `0`
+- macro: articles `12`, risk hits `5`, risk headline rate `0.3333`, policy hits `0`
 
 ## Headlines
 
+- [macro] Tornado hits LA as powerful storm upends California New Year celebrations (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [macro] At least 60 dead after avalanche buries Kashmir village (BBC News)
 - [macro] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC News)
@@ -37,4 +38,3 @@
 - [macro] 'The toughest year for Cubans' - BBC reports from Havana (BBC News)
 - [macro] Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations (BBC News)
 - [commodity] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (Energy)
-- [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
