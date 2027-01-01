@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T05:22:24.788099+00:00`
-- Market context score: `45.5`
-- News risk score: `31.85`
-- Macro risk score: `39.69`
-- Risk-on score: `20.77`
-- Articles: `15`
+- Generated: `2027-01-01T05:37:29.033735+00:00`
+- Market context score: `44.72`
+- News risk score: `32.94`
+- Macro risk score: `41.56`
+- Risk-on score: `20.67`
+- Articles: `16`
 - Polymarket markets: `394`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T05:15:00+00:00`
+- Day/swing latest: `2027-01-01T05:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `2`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
+- commodity: articles `4`, risk hits `3`, risk headline rate `0.75`, policy hits `1`
+- crypto: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - macro: articles `11`, risk hits `6`, risk headline rate `0.3636`, policy hits `0`
 
 ## Headlines
 
+- [commodity] Will the Iran war end in 2027? Why experts see a prolonged standoff (Energy)
+- [commodity] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (Energy)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Tornado hits LA as powerful storm upends California New Year celebrations (BBC News)
@@ -36,5 +38,3 @@
 - [macro] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC News)
 - [macro] Fireworks, drones and bell tolling at new year celebrations across the world (BBC News)
 - [macro] Trump says US working to get stranded Americans out of Cuba (BBC News)
-- [macro] 'The toughest year for Cubans' - BBC reports from Havana (BBC News)
-- [macro] Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations (BBC News)
