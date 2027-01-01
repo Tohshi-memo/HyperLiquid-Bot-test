@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T14:37:44.855413+00:00`
-- Market context score: `36.67`
-- News risk score: `48.31`
-- Macro risk score: `27.32`
-- Risk-on score: `10.38`
-- Articles: `17`
+- Generated: `2027-01-01T14:52:28.616443+00:00`
+- Market context score: `33.5`
+- News risk score: `51.44`
+- Macro risk score: `33.56`
+- Risk-on score: `8.33`
+- Articles: `16`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T14:30:00+00:00`
+- Day/swing latest: `2027-01-01T14:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
 - crypto: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `11`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
+- macro: articles `10`, risk hits `5`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
+- [macro] As war drags on, what are Russians' hopes and fears for 2027? (BBC News)
 - [crypto] US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] News of Kashmir avalanche did not reach outside world for days, locals tell BBC (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Relay halts services as 2027 kicks off with suspected $11M exploit (Cointelegraph.com News)
 - [macro] Israeli strikes kill 13 Palestinians in Gaza, rescuers say (BBC News)
 - [macro] Energy bills rise for millions as price cap jumps by 26% (BBC News)
-- [macro] Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country (BBC News)
