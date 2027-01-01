@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T12:07:31.024126+00:00`
-- Market context score: `23.32`
-- News risk score: `70.99`
-- Macro risk score: `27.63`
+- Generated: `2027-01-01T12:22:26.705717+00:00`
+- Market context score: `23.73`
+- News risk score: `70.43`
+- Macro risk score: `26.52`
 - Risk-on score: `0`
-- Articles: `14`
+- Articles: `15`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T12:00:00+00:00`
+- Day/swing latest: `2027-01-01T12:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
 - crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `11`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
+- macro: articles `12`, risk hits `4`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [macro] 'A flood of emotions' - One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] More than 40 dead and dozens missing in Kashmir avalanche that buried village (BBC News)
 - [macro] In pictures: World rings in new year with spectacular celebrations (BBC News)
 - [crypto] Relay halts services as 2027 kicks off with suspected $11M exploit (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [commodity] Will the Iran war end in 2027? Why experts see a prolonged standoff (Energy)
 - [macro] 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes (BBC News)
 - [commodity] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (Energy)
-- [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
