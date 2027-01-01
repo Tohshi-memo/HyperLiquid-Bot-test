@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T21:37:55.371394+00:00`
-- Market context score: `41.59`
-- News risk score: `41.3`
-- Macro risk score: `24.86`
-- Risk-on score: `14.46`
+- Generated: `2027-01-01T21:52:33.786446+00:00`
+- Market context score: `43.77`
+- News risk score: `39.16`
+- Macro risk score: `20.57`
+- Risk-on score: `15.89`
 - Articles: `22`
 - Polymarket markets: `389`
 
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T21:30:00+00:00`
+- Day/swing latest: `2027-01-01T21:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
-- macro: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
+- macro: articles `13`, risk hits `2`, risk headline rate `0.1538`, policy hits `0`
 
 ## Headlines
 
+- [macro] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (BBC News)
 - [commodity] UK withdraws embassy staff from Iran as Trump weighs major military strikes (Energy)
 - [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
 - [macro] Truck explosion in New York City injures eight people (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
 - [macro] Inside Havana shipyard targeted by US strikes (BBC News)
-- [macro] Powerful storm threatens second tornado near Los Angeles (BBC News)
