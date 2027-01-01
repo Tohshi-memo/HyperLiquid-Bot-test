@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T11:37:28.748377+00:00`
-- Market context score: `60.14`
-- News risk score: `26.75`
-- Macro risk score: `29.08`
-- Risk-on score: `45.0`
-- Articles: `12`
+- Generated: `2027-01-01T11:52:27.000765+00:00`
+- Market context score: `22.85`
+- News risk score: `71.65`
+- Macro risk score: `28.92`
+- Risk-on score: `0`
+- Articles: `13`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T11:30:00+00:00`
+- Day/swing latest: `2027-01-01T11:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
+- crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - macro: articles `10`, risk hits `4`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Relay halts services as 2027 kicks off with suspected $11M exploit (Cointelegraph.com News)
 - [macro] Israeli strikes kill 13 Palestinians in Gaza, rescuers say (BBC News)
 - [macro] Energy bills rise for millions as price cap jumps by 26% (BBC News)
 - [macro] Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country (BBC News)
@@ -36,4 +38,3 @@
 - [commodity] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (Energy)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
-- [macro] Tornado hits LA as powerful storm upends California New Year celebrations (BBC News)
