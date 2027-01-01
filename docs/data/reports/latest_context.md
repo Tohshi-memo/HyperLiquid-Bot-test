@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T17:37:30.872560+00:00`
+- Generated: `2027-01-01T17:52:32.029710+00:00`
 - Market context score: `37.02`
 - News risk score: `45.78`
 - Macro risk score: `33.82`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T17:30:00+00:00`
+- Day/swing latest: `2027-01-01T17:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
 - [macro] Powerful storm threatens second tornado near Los Angeles (BBC News)
 - [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
@@ -37,4 +38,3 @@
 - [macro] 'Every step we take is a victory': One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] As war drags on, what are Russians' hopes and fears for 2027? (BBC News)
 - [crypto] US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph.com News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
