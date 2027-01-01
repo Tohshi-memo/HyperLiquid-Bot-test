@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T15:37:32.004193+00:00`
-- Market context score: `34.32`
-- News risk score: `50.61`
-- Macro risk score: `31.93`
-- Risk-on score: `8.85`
-- Articles: `17`
+- Generated: `2027-01-01T15:52:31.103334+00:00`
+- Market context score: `35.06`
+- News risk score: `48.37`
+- Macro risk score: `36.47`
+- Risk-on score: `10.31`
+- Articles: `18`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T15:30:00+00:00`
+- Day/swing latest: `2027-01-01T15:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
-- crypto: articles `4`, risk hits `2`, risk headline rate `0.5`, policy hits `0`
-- macro: articles `11`, risk hits `5`, risk headline rate `0.2727`, policy hits `0`
+- crypto: articles `5`, risk hits `2`, risk headline rate `0.4`, policy hits `0`
+- macro: articles `11`, risk hits `6`, risk headline rate `0.3636`, policy hits `0`
 
 ## Headlines
 
+- [crypto] 10 outrageous forecasts for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] 'Every step we take is a victory': One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] As war drags on, what are Russians' hopes and fears for 2027? (BBC News)
 - [crypto] US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph.com News)
@@ -36,5 +38,3 @@
 - [crypto] Bitcoin starts 2027 below $50K as economist warns of familiar risks (Cointelegraph.com News)
 - [macro] 'A flood of emotions' - One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] In pictures: World rings in new year with spectacular celebrations (BBC News)
-- [crypto] Relay halts services as 2027 kicks off with suspected $11M exploit (Cointelegraph.com News)
-- [macro] Israeli strikes kill 13 Palestinians in Gaza, rescuers say (BBC News)
