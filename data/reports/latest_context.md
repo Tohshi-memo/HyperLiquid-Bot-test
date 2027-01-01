@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T01:37:51.779680+00:00`
+- Generated: `2027-01-01T01:52:29.379406+00:00`
 - Market context score: `37.76`
 - News risk score: `43.71`
 - Macro risk score: `37.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T01:30:00+00:00`
+- Day/swing latest: `2027-01-01T01:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] At least 60 dead after avalanche buries Kashmir village (BBC News)
 - [macro] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC News)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Fireworks, drones and bell tolling at new year celebrations across the world (BBC News)
@@ -37,4 +38,3 @@
 - [commodity] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (Energy)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
-- [macro] At least 31 dead and dozens missing after avalanche buries Kashmir village (BBC News)
