@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T20:52:26.980057+00:00`
-- Market context score: `41.08`
-- News risk score: `41.8`
-- Macro risk score: `25.85`
-- Risk-on score: `14.13`
-- Articles: `21`
-- Polymarket markets: `390`
+- Generated: `2027-01-01T21:07:33.732408+00:00`
+- Market context score: `41.59`
+- News risk score: `41.3`
+- Macro risk score: `24.86`
+- Risk-on score: `14.46`
+- Articles: `22`
+- Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T20:45:00+00:00`
+- Day/swing latest: `2027-01-01T21:00:00+00:00`
 
 ## News Categories
 
+- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
 - macro: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
 
 ## Headlines
 
+- [commodity] UK withdraws embassy staff from Iran as Trump weighs major military strikes (Energy)
 - [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
 - [macro] Truck explosion in New York City injures eight people (BBC News)
 - [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
@@ -36,4 +38,3 @@
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
 - [macro] Inside Havana shipyard targeted by US strikes (BBC News)
 - [macro] Powerful storm threatens second tornado near Los Angeles (BBC News)
-- [crypto] Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (Cointelegraph.com News)
