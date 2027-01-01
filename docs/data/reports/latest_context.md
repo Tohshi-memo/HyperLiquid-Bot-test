@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T17:07:44.372417+00:00`
-- Market context score: `35.38`
-- News risk score: `48.19`
+- Generated: `2027-01-01T17:22:29.475034+00:00`
+- Market context score: `37.02`
+- News risk score: `45.78`
 - Macro risk score: `33.82`
-- Risk-on score: `9.87`
-- Articles: `18`
+- Risk-on score: `11.48`
+- Articles: `19`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T17:00:00+00:00`
+- Day/swing latest: `2027-01-01T17:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `7`, risk hits `4`, risk headline rate `0.4286`, policy hits `0`
+- crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
 - macro: articles `10`, risk hits `3`, risk headline rate `0.3`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
 - [macro] Powerful storm threatens second tornado near Los Angeles (BBC News)
 - [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [crypto] Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] As war drags on, what are Russians' hopes and fears for 2027? (BBC News)
 - [crypto] US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph.com News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
-- [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
