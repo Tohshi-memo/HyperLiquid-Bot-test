@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T04:07:23.576921+00:00`
+- Generated: `2027-01-01T04:22:30.055299+00:00`
 - Market context score: `37.18`
 - News risk score: `45.0`
 - Macro risk score: `36.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T04:00:00+00:00`
+- Day/swing latest: `2027-01-01T04:15:00+00:00`
 
 ## News Categories
 
@@ -28,12 +28,12 @@
 
 ## Headlines
 
+- [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
+- [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Tornado hits LA as powerful storm upends California New Year celebrations (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [macro] At least 60 dead after avalanche buries Kashmir village (BBC News)
 - [macro] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC News)
-- [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
-- [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Fireworks, drones and bell tolling at new year celebrations across the world (BBC News)
 - [macro] Trump says US working to get stranded Americans out of Cuba (BBC News)
 - [macro] 'The toughest year for Cubans' - BBC reports from Havana (BBC News)
