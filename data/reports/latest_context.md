@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T13:07:31.372884+00:00`
-- Market context score: `23.77`
-- News risk score: `70.37`
-- Macro risk score: `26.42`
+- Generated: `2027-01-01T13:22:26.926464+00:00`
+- Market context score: `23.37`
+- News risk score: `70.92`
+- Macro risk score: `27.51`
 - Risk-on score: `0`
-- Articles: `16`
+- Articles: `15`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,19 +18,19 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T13:00:00+00:00`
+- Day/swing latest: `2027-01-01T13:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
 - crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `12`, risk hits `4`, risk headline rate `0.1667`, policy hits `0`
+- macro: articles `11`, risk hits `4`, risk headline rate `0.1818`, policy hits `0`
 
 ## Headlines
 
+- [macro] News of Kashmir avalanche did not reach outside world for days, locals tell BBC (BBC News)
 - [crypto] Bitcoin starts 2027 below $50K as economist warns of familiar risks (Cointelegraph.com News)
 - [macro] 'A flood of emotions' - One year on from deadly Swiss ski resort fire (BBC News)
-- [macro] More than 40 dead and dozens missing in Kashmir avalanche that buried village (BBC News)
 - [macro] In pictures: World rings in new year with spectacular celebrations (BBC News)
 - [crypto] Relay halts services as 2027 kicks off with suspected $11M exploit (Cointelegraph.com News)
 - [macro] Israeli strikes kill 13 Palestinians in Gaza, rescuers say (BBC News)
