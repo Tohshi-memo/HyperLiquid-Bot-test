@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T23:37:35.249958+00:00`
-- Market context score: `43.44`
-- News risk score: `39.49`
-- Macro risk score: `21.23`
-- Risk-on score: `15.67`
-- Articles: `21`
+- Generated: `2027-01-01T23:52:31.958780+00:00`
+- Market context score: `45.78`
+- News risk score: `35.86`
+- Macro risk score: `22.0`
+- Risk-on score: `18.1`
+- Articles: `19`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T23:30:00+00:00`
+- Day/swing latest: `2027-01-01T23:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
-- macro: articles `12`, risk hits `2`, risk headline rate `0.1667`, policy hits `0`
+- crypto: articles `7`, risk hits `3`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `11`, risk hits `2`, risk headline rate `0.1818`, policy hits `0`
 
 ## Headlines
 
-- [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
+- [macro] Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC News)
 - [macro] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (BBC News)
 - [commodity] UK withdraws embassy staff from Iran as Trump weighs major military strikes (Energy)
