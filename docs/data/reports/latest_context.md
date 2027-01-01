@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T11:07:34.668067+00:00`
-- Market context score: `59.37`
-- News risk score: `27.55`
-- Macro risk score: `30.64`
-- Risk-on score: `44.55`
-- Articles: `11`
+- Generated: `2027-01-01T11:22:25.004787+00:00`
+- Market context score: `60.14`
+- News risk score: `26.75`
+- Macro risk score: `29.08`
+- Risk-on score: `45.0`
+- Articles: `12`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,15 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T11:00:00+00:00`
+- Day/swing latest: `2027-01-01T11:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
-- macro: articles `9`, risk hits `4`, risk headline rate `0.2222`, policy hits `0`
+- macro: articles `10`, risk hits `4`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [macro] Israeli strikes kill 13 Palestinians in Gaza, rescuers say (BBC News)
 - [macro] Energy bills rise for millions as price cap jumps by 26% (BBC News)
 - [macro] Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country (BBC News)
 - [macro] More than 40 dead and dozens missing in Kashmir avalanche that buried village (BBC News)
@@ -36,4 +37,3 @@
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Tornado hits LA as powerful storm upends California New Year celebrations (BBC News)
-- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
