@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T18:37:29.625883+00:00`
+- Generated: `2027-01-01T18:52:34.251267+00:00`
 - Market context score: `35.91`
 - News risk score: `46.88`
 - Macro risk score: `36.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T18:30:00+00:00`
+- Day/swing latest: `2027-01-01T18:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] Cuba says drones targeted in US strikes were for 'defensive' use (BBC News)
 - [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
 - [macro] Powerful storm threatens second tornado near Los Angeles (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] 10 outrageous forecasts for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] 'Every step we take is a victory': One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] As war drags on, what are Russians' hopes and fears for 2027? (BBC News)
-- [crypto] US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph.com News)
