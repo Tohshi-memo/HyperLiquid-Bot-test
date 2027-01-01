@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T09:22:30.775326+00:00`
+- Generated: `2027-01-01T09:37:46.222893+00:00`
 - Market context score: `60.14`
 - News risk score: `26.75`
 - Macro risk score: `29.08`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T09:15:00+00:00`
+- Day/swing latest: `2027-01-01T09:30:00+00:00`
 
 ## News Categories
 
@@ -27,7 +27,7 @@
 
 ## Headlines
 
-- [macro] Energy bills rise for millions as new price cap kicks in (BBC News)
+- [macro] Energy bills rise for millions as higher prices kick in (BBC News)
 - [commodity] Will the Iran war end in 2027? Why experts see a prolonged standoff (Energy)
 - [macro] More than 30 dead and dozens missing in Kashmir avalanche that buried village (BBC News)
 - [macro] Trump says US working to get stranded Americans out of Cuba (BBC News)
