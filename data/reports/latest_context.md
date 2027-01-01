@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T02:37:33.531338+00:00`
+- Generated: `2027-01-01T02:52:28.677698+00:00`
 - Market context score: `36.31`
 - News risk score: `45.86`
 - Macro risk score: `37.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T02:30:00+00:00`
+- Day/swing latest: `2027-01-01T02:45:00+00:00`
 
 ## News Categories
 
@@ -28,6 +28,7 @@
 
 ## Headlines
 
+- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [macro] At least 60 dead after avalanche buries Kashmir village (BBC News)
 - [macro] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC News)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
@@ -36,5 +37,4 @@
 - [macro] 'The toughest year for Cubans' - BBC reports from Havana (BBC News)
 - [macro] Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations (BBC News)
 - [commodity] Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes (Energy)
-- [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
 - [crypto] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027 (Cointelegraph.com News)
