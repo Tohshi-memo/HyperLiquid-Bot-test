@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T20:37:30.253125+00:00`
+- Generated: `2027-01-01T20:52:26.980057+00:00`
 - Market context score: `41.08`
 - News risk score: `41.8`
 - Macro risk score: `25.85`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T20:30:00+00:00`
+- Day/swing latest: `2027-01-01T20:45:00+00:00`
 
 ## News Categories
 
@@ -27,10 +27,10 @@
 
 ## Headlines
 
+- [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
+- [macro] Truck explosion in New York City injures eight people (BBC News)
 - [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt (BBC News)
-- [macro] Truck explosion in New York City injures eight people (BBC News)
-- [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
 - [macro] Cuba says drones targeted in US strikes were for 'defensive' use (BBC News)
 - [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
