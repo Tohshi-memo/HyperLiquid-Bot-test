@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T12:22:26.705717+00:00`
-- Market context score: `23.73`
-- News risk score: `70.43`
-- Macro risk score: `26.52`
+- Generated: `2027-01-01T12:37:31.212601+00:00`
+- Market context score: `23.77`
+- News risk score: `70.37`
+- Macro risk score: `26.42`
 - Risk-on score: `0`
-- Articles: `15`
+- Articles: `16`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T12:15:00+00:00`
+- Day/swing latest: `2027-01-01T12:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
-- crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
+- crypto: articles `2`, risk hits `2`, risk headline rate `1.0`, policy hits `0`
 - macro: articles `12`, risk hits `4`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin starts 2027 below $50K as economist warns of familiar risks (Cointelegraph.com News)
 - [macro] 'A flood of emotions' - One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] More than 40 dead and dozens missing in Kashmir avalanche that buried village (BBC News)
 - [macro] In pictures: World rings in new year with spectacular celebrations (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country (BBC News)
 - [commodity] Will the Iran war end in 2027? Why experts see a prolonged standoff (Energy)
 - [macro] 'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes (BBC News)
-- [commodity] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (Energy)
