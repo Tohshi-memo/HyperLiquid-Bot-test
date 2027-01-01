@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T16:22:26.900462+00:00`
+- Generated: `2027-01-01T16:37:52.072775+00:00`
 - Market context score: `37.61`
 - News risk score: `46.3`
 - Macro risk score: `29.75`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T16:15:00+00:00`
+- Day/swing latest: `2027-01-01T16:30:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [crypto] Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (Cointelegraph.com News)
 - [crypto] If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] 10 outrageous forecasts for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] 'Every step we take is a victory': One year on from deadly Swiss ski resort fire (BBC News)
 - [macro] As war drags on, what are Russians' hopes and fears for 2027? (BBC News)
 - [crypto] US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph.com News)
