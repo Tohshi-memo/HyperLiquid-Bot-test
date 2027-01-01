@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T22:52:26.616195+00:00`
+- Generated: `2027-01-01T23:07:26.109509+00:00`
 - Market context score: `43.44`
 - News risk score: `39.49`
 - Macro risk score: `21.23`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T22:45:00+00:00`
+- Day/swing latest: `2027-01-01T23:00:00+00:00`
 
 ## News Categories
 
@@ -28,10 +28,10 @@
 
 ## Headlines
 
+- [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
 - [macro] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (BBC News)
 - [commodity] UK withdraws embassy staff from Iran as Trump weighs major military strikes (Energy)
-- [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
 - [macro] Truck explosion in New York City injures eight people (BBC News)
 - [macro] Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt (BBC News)
 - [macro] Cuba says drones targeted in US strikes were for 'defensive' use (BBC News)
