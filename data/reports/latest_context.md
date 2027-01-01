@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T16:07:43.024816+00:00`
-- Market context score: `35.06`
-- News risk score: `48.37`
-- Macro risk score: `36.47`
-- Risk-on score: `10.31`
+- Generated: `2027-01-01T16:22:26.900462+00:00`
+- Market context score: `37.61`
+- News risk score: `46.3`
+- Macro risk score: `29.75`
+- Risk-on score: `11.69`
 - Articles: `18`
 - Polymarket markets: `388`
 
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T16:00:00+00:00`
+- Day/swing latest: `2027-01-01T16:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `1`
-- crypto: articles `5`, risk hits `2`, risk headline rate `0.4`, policy hits `0`
-- macro: articles `11`, risk hits `6`, risk headline rate `0.3636`, policy hits `0`
+- crypto: articles `7`, risk hits `4`, risk headline rate `0.4286`, policy hits `0`
+- macro: articles `9`, risk hits `2`, risk headline rate `0.2222`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (Cointelegraph.com News)
+- [crypto] If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] 10 outrageous forecasts for 2027 (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] 'Every step we take is a victory': One year on from deadly Swiss ski resort fire (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [macro] News of Kashmir avalanche did not reach outside world for days, locals tell BBC (BBC News)
 - [crypto] Bitcoin starts 2027 below $50K as economist warns of familiar risks (Cointelegraph.com News)
-- [macro] 'A flood of emotions' - One year on from deadly Swiss ski resort fire (BBC News)
-- [macro] In pictures: World rings in new year with spectacular celebrations (BBC News)
