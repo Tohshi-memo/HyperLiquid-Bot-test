@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T07:37:27.379529+00:00`
+- Generated: `2027-01-01T07:52:26.134473+00:00`
 - Market context score: `47.09`
 - News risk score: `30.69`
 - Macro risk score: `37.0`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T07:30:00+00:00`
+- Day/swing latest: `2027-01-01T07:45:00+00:00`
 
 ## News Categories
 
@@ -27,13 +27,13 @@
 
 ## Headlines
 
+- [macro] More than 30 dead and dozens missing in Kashmir avalanche that buried village (BBC News)
+- [macro] Trump says US working to get stranded Americans out of Cuba (BBC News)
 - [commodity] Will the Iran war end in 2027? Why experts see a prolonged standoff (Energy)
 - [commodity] The strongest El Niño in decades is set to push up shipping and food prices in 2027 (Energy)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Trump raises US auto tariffs on Canada in trade war escalation (BBC News)
 - [macro] Tornado hits LA as powerful storm upends California New Year celebrations (BBC News)
 - [macro] California's Rose Parade postponed for first time ever over relentless storm (BBC News)
-- [macro] At least 60 dead after avalanche buries Kashmir village (BBC News)
 - [macro] Actor Kiefer Sutherland facing charges in alleged assault on Uber driver (BBC News)
 - [macro] Fireworks, drones and bell tolling at new year celebrations across the world (BBC News)
-- [macro] Trump says US working to get stranded Americans out of Cuba (BBC News)
