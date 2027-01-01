@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-01T20:07:27.020241+00:00`
-- Market context score: `40.5`
-- News risk score: `42.38`
-- Macro risk score: `27.0`
-- Risk-on score: `13.75`
-- Articles: `20`
-- Polymarket markets: `389`
+- Generated: `2027-01-01T20:22:27.402255+00:00`
+- Market context score: `41.08`
+- News risk score: `41.8`
+- Macro risk score: `25.85`
+- Risk-on score: `14.13`
+- Articles: `21`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,15 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-01T20:00:00+00:00`
+- Day/swing latest: `2027-01-01T20:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `8`, risk hits `4`, risk headline rate `0.375`, policy hits `0`
-- macro: articles `12`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
+- macro: articles `13`, risk hits `3`, risk headline rate `0.2308`, policy hits `0`
 
 ## Headlines
 
+- [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
+- [macro] Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt (BBC News)
 - [macro] Truck explosion in New York City injures eight people (BBC News)
 - [macro] Staff temporarily pulled out of UK embassy in Iran, says Foreign Office (BBC News)
 - [macro] Cuba says drones targeted in US strikes were for 'defensive' use (BBC News)
@@ -34,6 +36,4 @@
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
 - [macro] Inside Havana shipyard targeted by US strikes (BBC News)
 - [macro] Powerful storm threatens second tornado near Los Angeles (BBC News)
-- [macro] Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [crypto] Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (Cointelegraph.com News)
-- [crypto] If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
