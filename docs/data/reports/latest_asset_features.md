@@ -2,29 +2,29 @@
 
 Individual asset screen for drilling down from class-level signals.
 
-- Generated: `2027-01-02T17:37:32.862949+00:00`
-- Observed: `2027-01-02T17:30:00+00:00`
+- Generated: `2027-01-02T17:52:26.700757+00:00`
+- Observed: `2027-01-02T17:45:00+00:00`
 - Assets: `2107`
 
 ## Top Activity
 
-- `#931891` unknown price `0.4855` 4h `77.1898` vol `0.0` relationship `news_risk_high->#931891_1h`
-- `#910360` unknown price `0.49488` 4h `679.4` vol `0.0` relationship `news_risk_high->#910360_1h`
-- `#14900` unknown price `0.0714` 4h `-0.5502` vol `0.0` relationship `risk_on_high->#14900_4h`
-- `#912430` unknown price `0.99885` 4h `272.8722` vol `0.0` relationship `news_risk_high->#912430_4h`
-- `#878021` unknown price `0.728765` 4h `1.8411` vol `0.0` relationship `risk_on_high->#878021_24h`
-- `#932081` unknown price `0.9845` 4h `158.6909` vol `0.0` relationship `news_risk_high->#932081_1h`
-- `#878041` unknown price `0.490545` 4h `4.6061` vol `0.0` relationship `risk_on_high->#878041_24h`
-- `#932090` unknown price `0.58852` 4h `166.4433` vol `0.0` relationship `news_risk_high->#932090_1h`
-- `#880240` unknown price `0.833835` 4h `-6.1763` vol `0.0` relationship `risk_on_high->#880240_24h`
-- `xyz:SSI` equity price `107.88` 4h `-1.8648` vol `604227.45` relationship `market_context_high->xyz:SSI_24h`
-- `#931900` unknown price `0.54936` 4h `196.9433` vol `0.0` relationship `news_risk_high->#931900_1h`
-- `#878010` unknown price `0.064795` 4h `2.6943` vol `0.0` relationship `risk_on_high->#878010_24h`
-- `#877961` unknown price `0.63992` 4h `0.9314` vol `0.0` relationship `risk_on_high->#877961_24h`
-- `#878030` unknown price `0.02349` 4h `-11.7249` vol `0.0` relationship `risk_on_high->#878030_24h`
-- `#880231` unknown price `0.92935` 4h `-0.5314` vol `0.0` relationship `risk_on_high->#880231_24h`
-- `#660610` unknown price `0.06555` 4h `-10.8406` vol `0.0` relationship `risk_on_high->#660610_24h`
-- `#932020` unknown price `0.990015` 4h `338.7586` vol `0.0` relationship `news_risk_high->#932020_4h`
-- `#877890` unknown price `0.043945` 4h `-1.9085` vol `0.0` relationship `risk_on_high->#877890_24h`
-- `io:GPRO` equity price `0.62466` 4h `0.3921` vol `84912.11` relationship `risk_on_high->io:GPRO_24h`
-- `#912451` unknown price `0.99` 4h `92.0894` vol `0.0` relationship `news_risk_high->#912451_4h`
+- `#14900` unknown price `0.07141` 4h `-0.5362` vol `0.0` relationship `risk_on_high->#14900_4h`
+- `#977560` unknown price `0.007505` 4h `0.0` vol `0.0` relationship `news_risk_high->#977560_1h`
+- `#878021` unknown price `0.725805` 4h `1.0005` vol `0.0` relationship `risk_on_high->#878021_24h`
+- `#932081` unknown price `0.9845` 4h `164.8641` vol `0.0` relationship `news_risk_high->#932081_1h`
+- `#878041` unknown price `0.487515` 4h `2.7407` vol `0.0` relationship `risk_on_high->#878041_24h`
+- `#932090` unknown price `0.58852` 4h `167.8927` vol `0.0` relationship `news_risk_high->#932090_1h`
+- `#880240` unknown price `0.835645` 4h `-6.2279` vol `0.0` relationship `risk_on_high->#880240_24h`
+- `xyz:SSI` equity price `106.765` 4h `-2.2209` vol `604904.7` relationship `market_context_high->xyz:SSI_24h`
+- `#878010` unknown price `0.064795` 4h `9.2388` vol `0.0` relationship `risk_on_high->#878010_24h`
+- `#932091` unknown price `0.41148` 4h `-47.2674` vol `0.0` relationship `news_risk_high->#932091_1h`
+- `#877961` unknown price `0.617745` 4h `-4.204` vol `0.0` relationship `risk_on_high->#877961_24h`
+- `#932020` unknown price `0.990015` 4h `381.5951` vol `0.0` relationship `news_risk_high->#932020_4h`
+- `#878030` unknown price `0.022215` 4h `-16.5163` vol `0.0` relationship `risk_on_high->#878030_24h`
+- `#880231` unknown price `0.93084` 4h `-0.5486` vol `0.0` relationship `risk_on_high->#880231_24h`
+- `#660610` unknown price `0.06555` 4h `-7.0411` vol `0.0` relationship `risk_on_high->#660610_24h`
+- `#877890` unknown price `0.04811` 4h `7.3884` vol `0.0` relationship `risk_on_high->#877890_24h`
+- `io:GPRO` equity price `0.62547` 4h `0.4513` vol `85079.12` relationship `risk_on_high->io:GPRO_24h`
+- `#877931` unknown price `0.47376` 4h `4.2457` vol `0.0` relationship `risk_on_high->#877931_24h`
+- `xyz:THINK` equity price `92.6395` 4h `-0.7175` vol `6694.69` relationship `market_context_high->xyz:THINK_24h`
+- `#910410` unknown price `0.952455` 4h `220.8324` vol `0.0` relationship `news_risk_high->#910410_4h`
