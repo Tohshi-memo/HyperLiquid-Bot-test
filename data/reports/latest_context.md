@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T11:37:29.565759+00:00`
-- Market context score: `26.11`
-- News risk score: `60.86`
-- Macro risk score: `37.71`
-- Risk-on score: `1.43`
+- Generated: `2027-01-02T11:52:28.175458+00:00`
+- Market context score: `22.38`
+- News risk score: `65.14`
+- Macro risk score: `46.29`
+- Risk-on score: `0`
 - Articles: `10`
 - Polymarket markets: `389`
 
@@ -18,17 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T11:30:00+00:00`
+- Day/swing latest: `2027-01-02T11:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- macro: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
+- macro: articles `6`, risk hits `4`, risk headline rate `0.5`, policy hits `0`
 
 ## Headlines
 
-- [macro] Why have the US and Israel launched fresh strikes on Iran? (BBC News)
+- [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [commodity] Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran (Energy)
 - [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
