@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2027-01-02T00:05:28.411216+00:00`
+- Generated: `2027-01-02T00:10:55.366356+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `26681570.6`
-- Polymarket volume z-score: `4.54`
+- Polymarket 24h volume: `26822564.73`
+- Polymarket volume z-score: `4.55`
 
 ## Top Polymarket Markets
 
-- Israel x Iran ceasefire continues through January 1, 2027? | 24h volume: `5480523.565435` | liquidity: `225781.35836102`
-- Israel x Iran ceasefire continues through January 2, 2027? | 24h volume: `4928508.609189` | liquidity: `454584.565231718`
-- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `3948610.858453` | liquidity: `842288.495539177`
-- Iran leadership change by January 31, 2027? | 24h volume: `987486.000521` | liquidity: `132667.950148694`
-- Will China invade Taiwan by December 31, 2027? | 24h volume: `974023.032512` | liquidity: `814215.66222423`
-- Israel x Iran ceasefire continues through January 3, 2027? | 24h volume: `744516.388097` | liquidity: `132275.15958124`
-- Will the US confirm that aliens exist before 2027? | 24h volume: `705723.865` | liquidity: `180094.60053`
-- US x Iran effective ceasefire continues through January 2, 2027? | 24h volume: `532005.764212` | liquidity: `70168.309769424`
+- Israel x Iran ceasefire continues through January 1, 2027? | 24h volume: `5525725.534843` | liquidity: `143995.189342802`
+- Israel x Iran ceasefire continues through January 2, 2027? | 24h volume: `4979325.749189` | liquidity: `446797.737201718`
+- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `3980074.041457` | liquidity: `848110.822266173`
+- Iran leadership change by January 31, 2027? | 24h volume: `1003618.993987` | liquidity: `128847.523361427`
+- Will China invade Taiwan by December 31, 2027? | 24h volume: `975202.667724` | liquidity: `827182.06810727`
+- Israel x Iran ceasefire continues through January 3, 2027? | 24h volume: `744272.178097` | liquidity: `128266.67330124`
+- Will the US confirm that aliens exist before 2027? | 24h volume: `705723.865` | liquidity: `189224.87773`
+- US x Iran effective ceasefire continues through January 2, 2027? | 24h volume: `525822.474523` | liquidity: `69642.242539424`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
