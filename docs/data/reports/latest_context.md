@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T20:07:28.348799+00:00`
-- Market context score: `43.71`
-- News risk score: `46.08`
-- Macro risk score: `47.85`
-- Risk-on score: `31.9`
-- Articles: `16`
+- Generated: `2027-01-02T20:22:28.218292+00:00`
+- Market context score: `39.11`
+- News risk score: `47.63`
+- Macro risk score: `50.97`
+- Risk-on score: `24.17`
+- Articles: `17`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T20:00:00+00:00`
+- Day/swing latest: `2027-01-02T20:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `0`
-- macro: articles `6`, risk hits `3`, risk headline rate `0.5`, policy hits `1`
+- macro: articles `7`, risk hits `4`, risk headline rate `0.5714`, policy hits `1`
 
 ## Headlines
 
+- [macro] One dead and others injured in firework-related incidents despite Dutch ban (BBC News)
 - [macro] Middle East conflict likely to renew pressure on energy prices (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
-- [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
