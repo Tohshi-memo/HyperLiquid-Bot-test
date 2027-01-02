@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T15:22:36.991655+00:00`
+- Generated: `2027-01-02T15:37:40.083680+00:00`
 - Market context score: `30.69`
 - News risk score: `58.68`
 - Macro risk score: `56.94`
@@ -11,14 +11,14 @@
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
 
-- Asset universe count: `2105`
+- Asset universe count: `2107`
 - Asset price history records: `672`
 
-- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:212, fx:6, index:27, metal:21, unknown:1578`
+- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:212, fx:6, index:27, metal:21, unknown:1580`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T15:15:00+00:00`
+- Day/swing latest: `2027-01-02T15:30:00+00:00`
 
 ## News Categories
 
