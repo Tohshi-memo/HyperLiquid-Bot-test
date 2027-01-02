@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T05:37:31.350797+00:00`
-- Market context score: `34.2`
-- News risk score: `66.75`
-- Macro risk score: `19.5`
-- Risk-on score: `17.5`
-- Articles: `9`
+- Generated: `2027-01-02T05:52:31.129343+00:00`
+- Market context score: `33.65`
+- News risk score: `67.29`
+- Macro risk score: `20.57`
+- Risk-on score: `17.14`
+- Articles: `8`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,13 +18,13 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T05:30:00+00:00`
+- Day/swing latest: `2027-01-02T05:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `7`, risk hits `1`, risk headline rate `0.1429`, policy hits `0`
+- macro: articles `6`, risk hits `1`, risk headline rate `0.1667`, policy hits `0`
 
 ## Headlines
 
@@ -36,4 +36,3 @@
 - [macro] Truck explosion in New York City injures eight people (BBC News)
 - [macro] Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt (BBC News)
 - [macro] Cuba says drones targeted in US strikes were for 'defensive' use (BBC News)
-- [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
