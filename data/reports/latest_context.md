@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T17:07:24.208048+00:00`
+- Generated: `2027-01-02T17:22:27.502869+00:00`
 - Market context score: `34.31`
 - News risk score: `53.36`
 - Macro risk score: `56.64`
 - Risk-on score: `20.48`
 - Articles: `14`
-- Polymarket markets: `389`
+- Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T17:00:00+00:00`
+- Day/swing latest: `2027-01-02T17:15:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
+- [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
