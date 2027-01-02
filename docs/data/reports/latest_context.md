@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T16:07:33.706348+00:00`
+- Generated: `2027-01-02T16:22:40.792230+00:00`
 - Market context score: `32.8`
 - News risk score: `55.58`
 - Macro risk score: `56.78`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T16:00:00+00:00`
+- Day/swing latest: `2027-01-02T16:15:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
-- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Oil surges 10% in weekend trading as U.S., Israel attack Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction (Cointelegraph.com News)
