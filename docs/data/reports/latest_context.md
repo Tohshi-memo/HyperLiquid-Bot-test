@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T06:52:29.146800+00:00`
-- Market context score: `30.37`
-- News risk score: `70.5`
-- Macro risk score: `27.0`
-- Risk-on score: `15.0`
-- Articles: `9`
+- Generated: `2027-01-02T07:07:25.771603+00:00`
+- Market context score: `31.22`
+- News risk score: `69.67`
+- Macro risk score: `25.33`
+- Risk-on score: `15.56`
+- Articles: `10`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T06:45:00+00:00`
+- Day/swing latest: `2027-01-02T07:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
+- macro: articles `8`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
 
 ## Headlines
 
+- [macro] Watch: Moment strikes hit Iran, sending clouds of smoke into sky (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] Analysis: Trump reignites Iran war and readies for fight with Congress (BBC News)
 - [macro] Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup (BBC News)
