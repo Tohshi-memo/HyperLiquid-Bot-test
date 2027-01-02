@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T06:22:26.342135+00:00`
-- Market context score: `32.92`
-- News risk score: `68.0`
-- Macro risk score: `22.0`
-- Risk-on score: `16.67`
-- Articles: `7`
+- Generated: `2027-01-02T06:37:32.032351+00:00`
+- Market context score: `30.37`
+- News risk score: `70.5`
+- Macro risk score: `27.0`
+- Risk-on score: `15.0`
+- Articles: `9`
 - Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
@@ -18,20 +18,22 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T06:15:00+00:00`
+- Day/swing latest: `2027-01-02T06:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
 - crypto: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- macro: articles `5`, risk hits `1`, risk headline rate `0.2`, policy hits `0`
+- macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
+- [macro] Analysis: Trump reignites Iran war and readies for fight with Congress (BBC News)
+- [macro] Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup (BBC News)
 - [crypto] Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC News)
+- [macro] 'Elbows up': How Carney's Canada is pushing back against Trump (BBC News)
 - [macro] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (BBC News)
 - [commodity] UK withdraws embassy staff from Iran as Trump weighs major military strikes (Energy)
-- [macro] Truck explosion in New York City injures eight people (BBC News)
 - [macro] Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt (BBC News)
