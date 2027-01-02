@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T10:12:36.682973+00:00`
-- Market context score: `23.92`
-- News risk score: `63.0`
-- Macro risk score: `42.0`
-- Risk-on score: `0`
-- Articles: `9`
+- Generated: `2027-01-02T10:22:25.132566+00:00`
+- Market context score: `26.98`
+- News risk score: `60.0`
+- Macro risk score: `36.0`
+- Risk-on score: `2.0`
+- Articles: `8`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T10:00:00+00:00`
+- Day/swing latest: `2027-01-02T10:15:00+00:00`
 
 ## News Categories
 
 - crypto: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
-- macro: articles `6`, risk hits `4`, risk headline rate `0.5`, policy hits `0`
+- macro: articles `5`, risk hits `3`, risk headline rate `0.4`, policy hits `0`
 
 ## Headlines
 
@@ -35,4 +35,3 @@
 - [macro] Analysis: Trump reignites Iran war and readies for fight with Congress (BBC News)
 - [macro] Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup (BBC News)
 - [crypto] Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say (BBC News)
