@@ -1,6 +1,6 @@
 # Latest Flow Alert
 
-- Generated: `2027-01-02T22:05:31.809930+00:00`
+- Generated: `2027-01-02T22:10:27.039968+00:00`
 - Flow alert score: `25.0`
 - Flow alert level: `baseline`
 - Large USDC inflow: `0`
@@ -8,18 +8,18 @@
 - Max transfer: `0.0`
 - Unique wallets: `0`
 - Inflow z-score: `0.0`
-- Polymarket 24h volume: `27856630.69`
-- Polymarket volume z-score: `2.44`
+- Polymarket 24h volume: `27797234.97`
+- Polymarket volume z-score: `2.43`
 
 ## Top Polymarket Markets
 
-- Iran leadership change by January 31, 2027? | 24h volume: `9303258.345375` | liquidity: `450015.28727379`
-- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `3789089.543668` | liquidity: `3289463.310531012`
-- Israel x Iran ceasefire continues through January 1, 2027? | 24h volume: `3203772.605691` | liquidity: `65455.40209004`
-- Will the Iranian regime fall by March 31, 2027? | 24h volume: `932074.024246` | liquidity: `457076.650337654`
-- Will China invade Taiwan by December 31, 2027? | 24h volume: `831038.019473` | liquidity: `816931.70542987`
-- Iran leadership change by December 31, 2027? | 24h volume: `801540.447235` | liquidity: `108572.585735504`
-- Iran leadership change by June 30, 2027? | 24h volume: `576495.520152` | liquidity: `79805.981166298`
-- Will the US confirm that aliens exist before 2027? | 24h volume: `501738.351` | liquidity: `503959.51424`
+- Iran leadership change by January 31, 2027? | 24h volume: `9303263.685375` | liquidity: `452697.62284379`
+- US x Iran effective ceasefire continues through December 31, 2026? | 24h volume: `3790089.543668` | liquidity: `3287776.602381012`
+- Israel x Iran ceasefire continues through January 1, 2027? | 24h volume: `3151719.578117` | liquidity: `65636.78520004`
+- Will the Iranian regime fall by March 31, 2027? | 24h volume: `932707.357579` | liquidity: `401667.053467654`
+- Will China invade Taiwan by December 31, 2027? | 24h volume: `830988.019473` | liquidity: `816931.94942987`
+- Iran leadership change by December 31, 2027? | 24h volume: `801629.320537` | liquidity: `106661.840055494`
+- Iran leadership change by June 30, 2027? | 24h volume: `577434.520152` | liquidity: `79170.487990072`
+- Will the US confirm that aliens exist before 2027? | 24h volume: `495638.351` | liquidity: `503840.17496`
 
 Public output stores aggregate flow data only. It is an attention signal, not proof of insider activity.
