@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T18:37:36.389002+00:00`
-- Market context score: `42.82`
-- News risk score: `47.39`
-- Macro risk score: `47.95`
-- Risk-on score: `31.07`
-- Articles: `15`
+- Generated: `2027-01-02T18:52:26.358267+00:00`
+- Market context score: `43.71`
+- News risk score: `46.08`
+- Macro risk score: `47.85`
+- Risk-on score: `31.9`
+- Articles: `16`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,12 +18,12 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T18:30:00+00:00`
+- Day/swing latest: `2027-01-02T18:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `9`, risk hits `3`, risk headline rate `0.2222`, policy hits `0`
 - macro: articles `6`, risk hits `3`, risk headline rate `0.5`, policy hits `1`
 
 ## Headlines
@@ -31,10 +31,10 @@
 - [crypto] AI meets crypto in 2027: Beyond the hype, where is the demand? (Cointelegraph.com News)
 - [macro] Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
+- [crypto] Ethereum’s push to guard against quantum threats could lock up about $470 million in ether (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Middle East conflict likely to renew pressure on energy prices (BBC News)
 - [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Oil surges 10% in weekend trading as U.S., Israel attack Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [crypto] Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction (Cointelegraph.com News)
