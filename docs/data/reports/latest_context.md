@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T09:22:49.273573+00:00`
+- Generated: `2027-01-02T09:37:29.320811+00:00`
 - Market context score: `26.11`
 - News risk score: `60.86`
 - Macro risk score: `37.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T09:15:00+00:00`
+- Day/swing latest: `2027-01-02T09:30:00+00:00`
 
 ## News Categories
 
@@ -27,8 +27,8 @@
 
 ## Headlines
 
-- [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
+- [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
 - [crypto] China proposes AI law requiring companies to keep systems under control (Cointelegraph.com News)
 - [macro] Watch: Moment strikes hit Iran, sending clouds of smoke into sky (BBC News)
 - [macro] David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge' (BBC News)
