@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T12:22:30.876142+00:00`
+- Generated: `2027-01-02T12:37:28.638091+00:00`
 - Market context score: `22.38`
 - News risk score: `65.14`
 - Macro risk score: `46.29`
@@ -11,14 +11,14 @@
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
 
-- Asset universe count: `2099`
+- Asset universe count: `2103`
 - Asset price history records: `672`
 
-- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:212, fx:6, index:27, metal:21, unknown:1572`
+- Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:212, fx:6, index:27, metal:21, unknown:1576`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `None`
-- Day/swing latest: `None`
+- Day/swing records: `12000`
+- Day/swing latest: `2027-01-02T12:30:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
+- [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
 - [commodity] Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran (Energy)
 - [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
 - [crypto] China proposes AI law requiring companies to keep systems under control (Cointelegraph.com News)
