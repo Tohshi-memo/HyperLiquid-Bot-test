@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T07:07:25.771603+00:00`
+- Generated: `2027-01-02T07:22:37.553347+00:00`
 - Market context score: `31.22`
 - News risk score: `69.67`
 - Macro risk score: `25.33`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T07:00:00+00:00`
+- Day/swing latest: `2027-01-02T07:15:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] Watch: Moment strikes hit Iran, sending clouds of smoke into sky (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
+- [macro] Watch: Moment strikes hit Iran, sending clouds of smoke into sky (BBC News)
 - [macro] Analysis: Trump reignites Iran war and readies for fight with Congress (BBC News)
 - [macro] Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup (BBC News)
 - [crypto] Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
