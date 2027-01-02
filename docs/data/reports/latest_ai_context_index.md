@@ -2,27 +2,27 @@
 
 Read this first to save AI quota. It tells the analysis which compact files are enough, and when a full JSON file is justified.
 
-- Updated: `2027-01-02T16:58:40.449687+00:00`
+- Updated: `2027-01-02T17:07:24.208048+00:00`
 - Asset price active records: `672`
 - Day/swing records: `12000`
 - Macro indicators: `11`
 - Flow-alert history records: `8640`
 - Correlation status: `ready`
-- Asset price archives: `data/archive/asset_price_history_2026-05.jsonl.gz`, `data/archive/asset_price_history_2026-06.jsonl.gz`
+- Asset price archives: `data/archive/asset_price_history_2026-05.jsonl.gz`, `data/archive/asset_price_history_2026-06.jsonl.gz`, `data/archive/asset_price_history_2026-12.jsonl.gz`
 - Polymarket outcome archives: `data/archive/polymarket_outcome_history_2026-05.jsonl.gz`, `data/archive/polymarket_outcome_history_2026-06.jsonl.gz`
 
 ## First Read Files
 
-- `data/reports/latest_ai_context_index.md` (2380 bytes): Human-readable map.
-- `data/processed/ai_context_index.json` (61753 bytes): Machine-readable map.
-- `data/reports/latest_canary_signals.md` (2418 bytes): Current canary signals.
-- `data/reports/latest_ai_analysis_brief.md` (878 bytes): BTC/ETH/HYPE/SOL compact stats.
+- `data/reports/latest_ai_context_index.md` (2327 bytes): Human-readable map.
+- `data/processed/ai_context_index.json` (61466 bytes): Machine-readable map.
+- `data/reports/latest_canary_signals.md` (2413 bytes): Current canary signals.
+- `data/reports/latest_ai_analysis_brief.md` (879 bytes): BTC/ETH/HYPE/SOL compact stats.
 - `data/reports/latest_macro_indicators.md` (1931 bytes): Macro rates, employment, inflation, dollar, and risk overview.
-- `data/processed/ai_analysis_pack.json` (50705 bytes): Compact strategy stats.
-- `data/reports/latest_asset_universe.md` (5632 bytes): Asset-class overview.
-- `data/reports/latest_asset_features.md` (2246 bytes): Individual asset screen.
-- `data/reports/latest_hip4_outcome.md` (10606 bytes): HIP-4 outcome market overview.
-- `data/reports/latest_relationship_scan.md` (3515 bytes): Mechanical relationship candidates.
+- `data/processed/ai_analysis_pack.json` (50681 bytes): Compact strategy stats.
+- `data/reports/latest_asset_universe.md` (5672 bytes): Asset-class overview.
+- `data/reports/latest_asset_features.md` (2251 bytes): Individual asset screen.
+- `data/reports/latest_hip4_outcome.md` (10575 bytes): HIP-4 outcome market overview.
+- `data/reports/latest_relationship_scan.md` (3518 bytes): Mechanical relationship candidates.
 - `data/reports/latest_sector_reactions.md` (4593 bytes): Delayed sector reaction overview.
 
 ## Asset Classes
@@ -38,7 +38,7 @@ Read this first to save AI quota. It tells the analysis which compact files are 
 
 ## Canary Snapshot
 
-- polymarket_volume_spike: score `2.63` - Polymarket crypto volume is unusually high.
+- polymarket_volume_spike: score `2.6` - Polymarket crypto volume is unusually high.
 
 ## Full JSON Rule
 
