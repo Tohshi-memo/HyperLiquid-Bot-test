@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T18:08:01.679285+00:00`
-- Market context score: `41.68`
-- News risk score: `49.07`
-- Macro risk score: `48.07`
-- Risk-on score: `30.0`
-- Articles: `14`
-- Polymarket markets: `390`
+- Generated: `2027-01-02T18:22:25.472204+00:00`
+- Market context score: `42.82`
+- News risk score: `47.39`
+- Macro risk score: `47.95`
+- Risk-on score: `31.07`
+- Articles: `15`
+- Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T18:00:00+00:00`
+- Day/swing latest: `2027-01-02T18:15:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `7`, risk hits `3`, risk headline rate `0.2857`, policy hits `0`
+- crypto: articles `8`, risk hits `3`, risk headline rate `0.25`, policy hits `0`
 - macro: articles `6`, risk hits `3`, risk headline rate `0.5`, policy hits `1`
 
 ## Headlines
 
+- [crypto] AI meets crypto in 2027: Beyond the hype, where is the demand? (Cointelegraph.com News)
 - [macro] Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] Middle East conflict likely to renew pressure on energy prices (BBC News)
@@ -37,4 +38,3 @@
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
 - [crypto] Oil surges 10% in weekend trading as U.S., Israel attack Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction (Cointelegraph.com News)
-- [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
