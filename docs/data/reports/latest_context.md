@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T21:22:47.865681+00:00`
-- Market context score: `42.27`
-- News risk score: `46.05`
-- Macro risk score: `56.52`
-- Risk-on score: `31.96`
-- Articles: `15`
-- Polymarket markets: `390`
+- Generated: `2027-01-02T21:36:17.584320+00:00`
+- Market context score: `45.05`
+- News risk score: `43.31`
+- Macro risk score: `51.06`
+- Risk-on score: `33.75`
+- Articles: `16`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -17,14 +17,14 @@
 - Asset classes: `commodity:13, crypto_alt:240, crypto_major:8, equity:212, fx:6, index:27, metal:21, unknown:1580`
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
-- Day/swing records: `None`
-- Day/swing latest: `None`
+- Day/swing records: `12000`
+- Day/swing latest: `2027-01-02T21:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `8`, risk hits `2`, risk headline rate `0.125`, policy hits `0`
-- macro: articles `6`, risk hits `4`, risk headline rate `0.6667`, policy hits `1`
+- macro: articles `7`, risk hits `4`, risk headline rate `0.5714`, policy hits `1`
 
 ## Headlines
 
@@ -36,5 +36,5 @@
 - [crypto] AI meets crypto in 2027: Beyond the hype, where is the demand? (Cointelegraph.com News)
 - [crypto] Ethereum’s push to guard against quantum threats could lock up about $470 million in ether (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [macro] Gracie Abrams announces engagement to actor Paul Mescal (BBC News)
 - [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
-- [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
