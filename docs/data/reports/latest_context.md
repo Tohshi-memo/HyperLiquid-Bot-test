@@ -1,12 +1,12 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T08:52:26.173763+00:00`
-- Market context score: `45.67`
-- News risk score: `48.0`
-- Macro risk score: `27.0`
-- Risk-on score: `30.0`
+- Generated: `2027-01-02T09:07:28.374373+00:00`
+- Market context score: `30.48`
+- News risk score: `56.57`
+- Macro risk score: `29.14`
+- Risk-on score: `4.29`
 - Articles: `10`
-- Polymarket markets: `390`
+- Polymarket markets: `391`
 
 - Sector reaction price records: `6500`
 - Sector reaction patterns: `612`
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T08:45:00+00:00`
+- Day/swing latest: `2027-01-02T09:00:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `2`, risk hits `1`, risk headline rate `0.5`, policy hits `0`
+- crypto: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
 - macro: articles `7`, risk hits `2`, risk headline rate `0.2857`, policy hits `0`
 
 ## Headlines
 
+- [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [crypto] China proposes AI law requiring companies to keep systems under control (Cointelegraph.com News)
 - [macro] Watch: Moment strikes hit Iran, sending clouds of smoke into sky (BBC News)
@@ -37,4 +37,3 @@
 - [macro] 'Elbows up': How Carney's Canada is pushing back against Trump (BBC News)
 - [macro] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (BBC News)
-- [commodity] UK withdraws embassy staff from Iran as Trump weighs major military strikes (Energy)
