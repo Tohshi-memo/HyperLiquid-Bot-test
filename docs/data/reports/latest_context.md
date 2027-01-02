@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T15:52:28.925884+00:00`
-- Market context score: `30.69`
-- News risk score: `58.68`
-- Macro risk score: `56.94`
-- Risk-on score: `17.05`
-- Articles: `12`
+- Generated: `2027-01-02T16:07:33.706348+00:00`
+- Market context score: `32.8`
+- News risk score: `55.58`
+- Macro risk score: `56.78`
+- Risk-on score: `19.05`
+- Articles: `13`
 - Polymarket markets: `388`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T15:45:00+00:00`
+- Day/swing latest: `2027-01-02T16:00:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `5`, risk hits `3`, risk headline rate `0.4`, policy hits `0`
+- crypto: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
 - macro: articles `6`, risk hits `7`, risk headline rate `0.6667`, policy hits `1`
 
 ## Headlines
 
+- [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [crypto] Here’s what happened in crypto today (Cointelegraph.com News)
@@ -37,4 +38,3 @@
 - [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
 - [macro] Middle East conflict could tip world closer to recession, economist warns (BBC News)
 - [commodity] Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran (Energy)
-- [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
