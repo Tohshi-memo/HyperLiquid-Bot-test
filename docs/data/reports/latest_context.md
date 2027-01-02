@@ -1,10 +1,10 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T22:22:27.851220+00:00`
-- Market context score: `45.05`
-- News risk score: `43.31`
-- Macro risk score: `51.06`
-- Risk-on score: `33.75`
+- Generated: `2027-01-02T22:37:53.358962+00:00`
+- Market context score: `48.87`
+- News risk score: `39.56`
+- Macro risk score: `43.56`
+- Risk-on score: `36.25`
 - Articles: `16`
 - Polymarket markets: `390`
 
@@ -18,16 +18,16 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T22:15:00+00:00`
+- Day/swing latest: `2027-01-02T22:30:00+00:00`
 
 ## News Categories
 
-- commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
 - crypto: articles `8`, risk hits `2`, risk headline rate `0.125`, policy hits `0`
-- macro: articles `7`, risk hits `4`, risk headline rate `0.5714`, policy hits `1`
+- macro: articles `8`, risk hits `4`, risk headline rate `0.5`, policy hits `1`
 
 ## Headlines
 
+- [macro] Car insurance firms could face action over higher fees for monthly payments (BBC News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] One dead and others injured in firework-related incidents despite Dutch ban (BBC News)
 - [macro] Middle East conflict likely to renew pressure on energy prices (BBC News)
@@ -37,4 +37,3 @@
 - [crypto] Ethereum’s push to guard against quantum threats could lock up about $470 million in ether (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Gracie Abrams announces engagement to actor Paul Mescal (BBC News)
-- [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
