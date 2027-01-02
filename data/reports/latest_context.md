@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T13:37:30.180245+00:00`
-- Market context score: `21.22`
-- News risk score: `66.75`
+- Generated: `2027-01-02T13:52:48.415337+00:00`
+- Market context score: `28.14`
+- News risk score: `63.75`
 - Macro risk score: `49.5`
-- Risk-on score: `0`
-- Articles: `11`
+- Risk-on score: `12.83`
+- Articles: `13`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,18 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T13:30:00+00:00`
+- Day/swing latest: `2027-01-02T13:45:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `3`, risk hits `2`, risk headline rate `0.6667`, policy hits `0`
+- crypto: articles `5`, risk hits `4`, risk headline rate `0.6`, policy hits `0`
 - macro: articles `7`, risk hits `7`, risk headline rate `0.5714`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Oil surges 10% in weekend trading as U.S., Israel attack Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
+- [crypto] Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction (Cointelegraph.com News)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
 - [macro] Middle East conflict could tip world closer to recession, economist warns (BBC News)
@@ -36,5 +38,3 @@
 - [crypto] China proposes AI law requiring companies to keep systems under control (Cointelegraph.com News)
 - [macro] Watch: Moment strikes hit Iran, sending clouds of smoke into sky (BBC News)
 - [macro] David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge' (BBC News)
-- [macro] Analysis: Trump reignites Iran war and readies for fight with Congress (BBC News)
-- [macro] Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup (BBC News)
