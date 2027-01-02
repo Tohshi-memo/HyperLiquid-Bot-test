@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T16:52:27.285505+00:00`
-- Market context score: `32.8`
-- News risk score: `55.58`
-- Macro risk score: `56.78`
-- Risk-on score: `19.05`
-- Articles: `13`
+- Generated: `2027-01-02T16:58:40.449687+00:00`
+- Market context score: `34.31`
+- News risk score: `53.36`
+- Macro risk score: `56.64`
+- Risk-on score: `20.48`
+- Articles: `14`
 - Polymarket markets: `389`
 
 - Sector reaction price records: `6500`
@@ -23,11 +23,12 @@
 ## News Categories
 
 - commodity: articles `1`, risk hits `1`, risk headline rate `1.0`, policy hits `0`
-- crypto: articles `6`, risk hits `3`, risk headline rate `0.3333`, policy hits `0`
+- crypto: articles `7`, risk hits `3`, risk headline rate `0.2857`, policy hits `0`
 - macro: articles `6`, risk hits `7`, risk headline rate `0.6667`, policy hits `1`
 
 ## Headlines
 
+- [crypto] French crypto holders can cut tax penalties by disclosing wallets despite privacy fears (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [crypto] Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] What is the 'Mother of All Bombs' and how powerful is this US weapon? (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't (BBC News)
 - [macro] How fresh attacks on Iran by US and Israel have unfolded (BBC News)
 - [macro] Middle East conflict could tip world closer to recession, economist warns (BBC News)
-- [commodity] Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran (Energy)
