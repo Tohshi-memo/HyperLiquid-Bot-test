@@ -1,11 +1,11 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T02:22:27.168959+00:00`
-- Market context score: `46.41`
-- News risk score: `34.7`
+- Generated: `2027-01-02T02:37:26.692048+00:00`
+- Market context score: `41.82`
+- News risk score: `41.45`
 - Macro risk score: `22.91`
-- Risk-on score: `18.86`
-- Articles: `15`
+- Risk-on score: `14.36`
+- Articles: `16`
 - Polymarket markets: `390`
 
 - Sector reaction price records: `6500`
@@ -18,16 +18,17 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T02:15:00+00:00`
+- Day/swing latest: `2027-01-02T02:30:00+00:00`
 
 ## News Categories
 
 - commodity: articles `1`, risk hits `0`, risk headline rate `0.0`, policy hits `0`
-- crypto: articles `4`, risk hits `2`, risk headline rate `0.25`, policy hits `0`
+- crypto: articles `5`, risk hits `3`, risk headline rate `0.4`, policy hits `0`
 - macro: articles `10`, risk hits `2`, risk headline rate `0.2`, policy hits `0`
 
 ## Headlines
 
+- [crypto] Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [macro] Burnham urged alternative to Iran strikes in Trump call, No 10 says (BBC News)
 - [macro] Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say (BBC News)
 - [macro] Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (BBC News)
@@ -37,4 +38,3 @@
 - [macro] Cuba says drones targeted in US strikes were for 'defensive' use (BBC News)
 - [macro] Kashmir villagers tell BBC they dug for avalanche survivors for days (BBC News)
 - [crypto] Where crypto’s biggest predictions went wrong in 2026 (Cointelegraph.com News)
-- [macro] Inside Havana shipyard targeted by US strikes (BBC News)
