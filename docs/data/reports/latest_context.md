@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T11:07:45.934216+00:00`
+- Generated: `2027-01-02T11:22:27.164944+00:00`
 - Market context score: `26.11`
 - News risk score: `60.86`
 - Macro risk score: `37.71`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T11:00:00+00:00`
+- Day/swing latest: `2027-01-02T11:15:00+00:00`
 
 ## News Categories
 
@@ -28,8 +28,8 @@
 
 ## Headlines
 
-- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] Why have the US and Israel launched fresh strikes on Iran? (BBC News)
+- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [commodity] Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran (Energy)
 - [crypto] December crypto hack losses fall 25% to $206M, PeckShield says (Cointelegraph.com News)
 - [crypto] China proposes AI law requiring companies to keep systems under control (Cointelegraph.com News)
