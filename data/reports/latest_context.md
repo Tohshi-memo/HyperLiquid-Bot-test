@@ -1,6 +1,6 @@
 # Latest Crypto Context
 
-- Generated: `2027-01-02T22:07:30.196888+00:00`
+- Generated: `2027-01-02T22:22:27.851220+00:00`
 - Market context score: `45.05`
 - News risk score: `43.31`
 - Macro risk score: `51.06`
@@ -18,7 +18,7 @@
 - HIP-3 dexes: `abcd, cash, flx, hyna, io, km, mkts, para, vntl, xyz`
 
 - Day/swing records: `12000`
-- Day/swing latest: `2027-01-02T22:00:00+00:00`
+- Day/swing latest: `2027-01-02T22:15:00+00:00`
 
 ## News Categories
 
@@ -28,9 +28,9 @@
 
 ## Headlines
 
+- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] One dead and others injured in firework-related incidents despite Dutch ban (BBC News)
 - [macro] Middle East conflict likely to renew pressure on energy prices (BBC News)
-- [macro] What we know about US and Israel's latest strikes on Iran (BBC News)
 - [macro] Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't (BBC News)
 - [crypto] Anthropic CEO backs new China chip curbs while incoming House speaker calls for pause on advanced AI (CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data)
 - [crypto] AI meets crypto in 2027: Beyond the hype, where is the demand? (Cointelegraph.com News)
